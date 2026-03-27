@@ -11,7 +11,6 @@ UdpServer::UdpServer(QObject *parent) :
 {
     udpSocket = new QUdpSocket(this);
     
-    // Connect the readyRead signal to our handler
     connect(udpSocket, &QUdpSocket::readyRead, 
             this, &UdpServer::readPendingDatagrams);
 }
@@ -32,7 +31,13 @@ bool UdpServer::startServer(quint16 port)
 void UdpServer::sayHello()
 {
     QByteArray data;
-    data.append("Hello from UDP land");
+    QClipboard *clipboard = QApplication::clipboard();
+
+    QString clipboardText = clipboard->text();
+
+    // data.append(clipboardText);
+
+    data = clipboardText.toUtf8(); 
     
     // Send to localhost on port 1234
     udpSocket->writeDatagram(data, QHostAddress::LocalHost, 1234);
@@ -40,7 +45,7 @@ void UdpServer::sayHello()
     // For broadcasting, you would use:
     // udpSocket->writeDatagram(data, QHostAddress::Broadcast, 1234);
     
-    qDebug() << "Sent hello message";
+    qDebug() << "Sent message";
 }
 
 void copyToClipboard(const QString &text) {

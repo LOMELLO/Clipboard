@@ -10,6 +10,7 @@
 #include <QThread>
 #include <QDateTime>
 #include "WindowEffects.h"
+#include <unistd.h>
 #include "backend.h"
 #include "server.h"
 #include <QUdpSocket>
@@ -137,27 +138,17 @@ public:
         QDateTime endTime = QDateTime::currentDateTime();
         int elapsedMs = startTime.msecsTo(endTime);
         
-        qDebug() << "\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━";
-        qDebug() << " SCAN COMPLETE";
-        qDebug() << " Time elapsed:" << (elapsedMs / 1000) << "seconds";
         qDebug() << " Active devices found:" << aliveIPs.count();
-        qDebug() << "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n";
         
         if (aliveIPs.isEmpty()) {
-            qDebug() << "  No devices found. Possible reasons:";
-            qDebug() << "   Firewall blocking ICMP (ping)";
-            qDebug() << "   Devices in sleep mode";
-            qDebug() << "   Wrong network interface";
+            qDebug() << "  No devices found";
         } else {
             qDebug() << " Found" << aliveIPs.count() << "active device(s):";
             for (const QString& ip : aliveIPs) {
                 qDebug().noquote() << "   →" << ip;
             }
         }
-        
-        qDebug() << "\n============================================================\n";
     }
-    
 
 };
 
@@ -165,22 +156,13 @@ int main(int argc, char *argv[]) {
     qputenv("QT_QUICK_CONTROLS_STYLE", "Basic");
     
     QGuiApplication app(argc, argv);
+    UdpServer server;
+
     
     // NetworkScanner scanner;
     // scanner.scanNetwork();
 
-    UdpServer server;
-    
-    server.startServer(1234);
-    server.sayHello();
-
-    // QClipboard *clipbr = app.clipboard();
-
-    // clipbr -> setText("test");
-
-    // if (! text.isEmpty()) {
-    //     qDebug() << text;
-    // }
+    QClipboard *clipbr = app.clipboard();
 
     QQmlApplicationEngine engine;
     WindowEffects windowEffects;
@@ -211,6 +193,37 @@ int main(int argc, char *argv[]) {
         windowEffects.applyEffects(window);
         window->show();
     }
+    
+    server.startServer(1234);
+
+    // clipbr -> clear();
+
+    QString text = clipbr -> text();
+
+    QObject::connect(clipbr, &QClipboard::dataChanged, [clipbr]() {
+        QString text = clipbr->text();
+        qDebug() << "UPDATE >>>>>>>>" << text;
+    });
+
+    // if (! text.isEmpty()) {
+    //     bool flag = 0;
+
+    //     if (flag == 0) {
+    //         qDebug() << text;
+    //         server.sayHello();
+    
+    //         clipbr -> clear();
+    //         flag = 1;
+    //     }
+
+    //     else {
+    //         QString text_new = clipbr -> text();
+    //         qDebug() << text_new;
+    //         server.sayHello();
+
+    //         clipbr -> clear();
+    //     }
+    // }
 
     return app.exec();
 }
