@@ -1,0 +1,13 @@
+# Hashes of file build rules.
+8044b8f52649df428404879ecdb02344 .rcc/qmlcache/ClipboardApp_MyButton_qml.cpp
+33aea76d3198e1f4c6f850a82528136c .rcc/qmlcache/ClipboardApp_main_qml.cpp
+ad4cf05710679aba3e4918760e33a0ea .rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp
+cd899c9ed3e559bac1173f965614c062 .rcc/qmlcache/ClipboardApp_settings_qml.cpp
+86b599b0c501bef687f662a76fc7dc7f .rcc/qrc_ClipboardApp_raw_qml_0.cpp
+0261e5f9dfd6c63830be59d2335843e8 .rcc/qrc_qmake_Clipboard.cpp
+6b5fa4ddda17eb5ac133daa33d4c3f92 Clipboard/MyButton.qml
+c5dc70fdc02da31aa5ce5ba5c5601051 Clipboard/main.qml
+7de8558d8c52f85436c214ef9ba5408e Clipboard/settings.qml
+ac64c0f6331a807fa60d71b01d400df5 ClipboardApp_autogen/timestamp
+6a1050c8d493e7d6d6ae4b58810143e7 clipboardapp_qmltyperegistrations.cpp
+e065fc68776d66b56821c1b6cc7deb86 meta_types/qt6clipboardapp_metatypes.json.gen

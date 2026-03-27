@@ -1,0 +1,24 @@
+{
+    "classes": [
+        {
+            "className": "UdpServer",
+            "object": true,
+            "qualifiedClassName": "UdpServer",
+            "slots": [
+                {
+                    "access": "private",
+                    "name": "readPendingDatagrams",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "server.h",
+    "outputRevision": 68
+}

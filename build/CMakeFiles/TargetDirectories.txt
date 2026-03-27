@@ -1,0 +1,13 @@
+/home/danil/Documents/Clipboard/build/CMakeFiles/ClipboardApp.dir
+/home/danil/Documents/Clipboard/build/CMakeFiles/ClipboardApp_qmltyperegistration.dir
+/home/danil/Documents/Clipboard/build/CMakeFiles/all_qmltyperegistrations.dir
+/home/danil/Documents/Clipboard/build/CMakeFiles/ClipboardApp_other_files.dir
+/home/danil/Documents/Clipboard/build/CMakeFiles/ClipboardApp_qmllint.dir
+/home/danil/Documents/Clipboard/build/CMakeFiles/ClipboardApp_qmllint_json.dir
+/home/danil/Documents/Clipboard/build/CMakeFiles/all_qmllint.dir
+/home/danil/Documents/Clipboard/build/CMakeFiles/all_qmllint_json.dir
+/home/danil/Documents/Clipboard/build/CMakeFiles/ClipboardApp_tooling.dir
+/home/danil/Documents/Clipboard/build/CMakeFiles/edit_cache.dir
+/home/danil/Documents/Clipboard/build/CMakeFiles/rebuild_cache.dir
+/home/danil/Documents/Clipboard/build/CMakeFiles/ClipboardApp_autogen_timestamp_deps.dir
+/home/danil/Documents/Clipboard/build/CMakeFiles/ClipboardApp_autogen.dir

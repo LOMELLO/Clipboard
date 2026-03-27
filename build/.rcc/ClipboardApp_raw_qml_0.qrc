@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/Clipboard/">
+    <file alias="main.qml">/home/danil/Documents/Clipboard/main.qml</file>
+    <file alias="settings.qml">/home/danil/Documents/Clipboard/settings.qml</file>
+    <file alias="MyButton.qml">/home/danil/Documents/Clipboard/MyButton.qml</file>
+  </qresource>
+</RCC>
+
