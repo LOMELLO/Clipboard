@@ -3,13 +3,17 @@
 
 #include <QObject>
 
-class WindowEffects : public QObject {
+class WindowEffects : public QObject
+{
     Q_OBJECT
+
 public:
     explicit WindowEffects(QObject *parent = nullptr);
-
-    Q_INVOKABLE void applyEffects(QObject *window);
+    Q_INVOKABLE void applyEffects(QObject *rootObject);
+    
+private:
+    bool isSystemDarkTheme(); 
 };
 
-#endif
+#endif 
 
