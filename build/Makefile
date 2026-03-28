@@ -512,6 +512,30 @@ clipboardapp_qmltyperegistrations.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.s
 .PHONY : clipboardapp_qmltyperegistrations.cpp.s
 
+ip.o: ip.cpp.o
+.PHONY : ip.o
+
+# target to build an object file
+ip.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/ip.cpp.o
+.PHONY : ip.cpp.o
+
+ip.i: ip.cpp.i
+.PHONY : ip.i
+
+# target to preprocess a source file
+ip.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/ip.cpp.i
+.PHONY : ip.cpp.i
+
+ip.s: ip.cpp.s
+.PHONY : ip.s
+
+# target to generate assembly for a file
+ip.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/ip.cpp.s
+.PHONY : ip.cpp.s
+
 main.o: main.cpp.o
 .PHONY : main.o
 
@@ -634,6 +658,9 @@ help:
 	@echo "... clipboardapp_qmltyperegistrations.o"
 	@echo "... clipboardapp_qmltyperegistrations.i"
 	@echo "... clipboardapp_qmltyperegistrations.s"
+	@echo "... ip.o"
+	@echo "... ip.i"
+	@echo "... ip.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"

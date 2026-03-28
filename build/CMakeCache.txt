@@ -270,15 +270,6 @@ ClipboardApp_IS_TOP_LEVEL:STATIC=ON
 //Value Computed by CMake
 ClipboardApp_SOURCE_DIR:STATIC=/home/danil/Documents/Clipboard
 
-//Value Computed by CMake
-ClipboardProject_BINARY_DIR:STATIC=/home/danil/Documents/Clipboard/build
-
-//Value Computed by CMake
-ClipboardProject_IS_TOP_LEVEL:STATIC=ON
-
-//Value Computed by CMake
-ClipboardProject_SOURCE_DIR:STATIC=/home/danil/Documents/Clipboard
-
 //Path to a file.
 OPENGL_EGL_INCLUDE_DIR:PATH=/usr/include
 
@@ -366,12 +357,6 @@ Qt6QmlTools_DIR:PATH=/usr/lib/x86_64-linux-gnu/cmake/Qt6QmlTools
 
 //The directory containing a CMake configuration file for Qt6Qml.
 Qt6Qml_DIR:PATH=/usr/lib/x86_64-linux-gnu/cmake/Qt6Qml
-
-//The directory containing a CMake configuration file for Qt6QuickControls2.
-Qt6QuickControls2_DIR:PATH=/usr/lib/x86_64-linux-gnu/cmake/Qt6QuickControls2
-
-//The directory containing a CMake configuration file for Qt6QuickTemplates2.
-Qt6QuickTemplates2_DIR:PATH=/usr/lib/x86_64-linux-gnu/cmake/Qt6QuickTemplates2
 
 //The directory containing a CMake configuration file for Qt6Quick.
 Qt6Quick_DIR:PATH=/usr/lib/x86_64-linux-gnu/cmake/Qt6Quick
@@ -1225,28 +1210,6 @@ QT_FEATURE_quick_tableview:INTERNAL=ON
 QT_FEATURE_quick_treeview:INTERNAL=ON
 //Qt feature: quick_viewtransitions (from target Qt6::Quick)
 QT_FEATURE_quick_viewtransitions:INTERNAL=ON
-//Qt feature: quickcontrols2_basic (from target Qt6::QuickControls2)
-QT_FEATURE_quickcontrols2_basic:INTERNAL=ON
-//Qt feature: quickcontrols2_fusion (from target Qt6::QuickControls2)
-QT_FEATURE_quickcontrols2_fusion:INTERNAL=ON
-//Qt feature: quickcontrols2_imagine (from target Qt6::QuickControls2)
-QT_FEATURE_quickcontrols2_imagine:INTERNAL=ON
-//Qt feature: quickcontrols2_ios (from target Qt6::QuickControls2)
-QT_FEATURE_quickcontrols2_ios:INTERNAL=ON
-//Qt feature: quickcontrols2_macos (from target Qt6::QuickControls2)
-QT_FEATURE_quickcontrols2_macos:INTERNAL=ON
-//Qt feature: quickcontrols2_material (from target Qt6::QuickControls2)
-QT_FEATURE_quickcontrols2_material:INTERNAL=ON
-//Qt feature: quickcontrols2_universal (from target Qt6::QuickControls2)
-QT_FEATURE_quickcontrols2_universal:INTERNAL=ON
-//Qt feature: quickcontrols2_windows (from target Qt6::QuickControls2)
-QT_FEATURE_quickcontrols2_windows:INTERNAL=ON
-//Qt feature: quicktemplates2_calendar (from target Qt6::QuickTemplates2)
-QT_FEATURE_quicktemplates2_calendar:INTERNAL=ON
-//Qt feature: quicktemplates2_hover (from target Qt6::QuickTemplates2)
-QT_FEATURE_quicktemplates2_hover:INTERNAL=ON
-//Qt feature: quicktemplates2_multitouch (from target Qt6::QuickTemplates2)
-QT_FEATURE_quicktemplates2_multitouch:INTERNAL=ON
 //Qt feature: radiobutton (from target Qt6::Widgets)
 QT_FEATURE_radiobutton:INTERNAL=ON
 //Qt feature: raster_64bit (from target Qt6::Gui)

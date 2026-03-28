@@ -9,6 +9,8 @@ ClipboardApp_autogen/timestamp: \
 	/home/danil/Documents/Clipboard/build/CMakeFiles/3.28.3/CMakeCXXCompiler.cmake \
 	/home/danil/Documents/Clipboard/build/CMakeFiles/3.28.3/CMakeSystem.cmake \
 	/home/danil/Documents/Clipboard/build/ClipboardApp_autogen/moc_predefs.h \
+	/home/danil/Documents/Clipboard/ip.cpp \
+	/home/danil/Documents/Clipboard/ip.h \
 	/home/danil/Documents/Clipboard/main.cpp \
 	/home/danil/Documents/Clipboard/serv.cpp \
 	/home/danil/Documents/Clipboard/server.h \

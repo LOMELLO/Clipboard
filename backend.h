@@ -14,6 +14,7 @@
 #include <QDir>
 #include <QStandardPaths>
 #include <QDateTime>
+#include <server.h>
 
 class Backend : public QObject {
     Q_OBJECT
@@ -27,8 +28,8 @@ public slots:
     void onClipboardChanged();
 
 public:
-    explicit Backend(QObject *parent = nullptr);
-    ~Backend();
+    ~Backend();    explicit Backend(UdpServer *server, QObject *parent = nullptr);
+
     QVariantList history() const { return m_history; }
     Q_INVOKABLE void copyToClip(QVariant data);
     void checkClipboardNative();

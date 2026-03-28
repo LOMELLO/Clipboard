@@ -61,6 +61,8 @@ void UdpServer::readPendingDatagrams()
         // Create a buffer big enough to hold the incoming datagram
         QByteArray buffer;
         buffer.resize(udpSocket->pendingDatagramSize());
+
+        QClipboard *clipboard = QApplication::clipboard();
         
         QHostAddress sender;
         quint16 senderPort;
@@ -73,7 +75,8 @@ void UdpServer::readPendingDatagrams()
                  << "port:" << senderPort;
         qDebug() << "Data:" << buffer;
 
-        copyToClipboard(buffer);
+        if (clipboard -> text() == buffer) {} 
+        else {copyToClipboard(buffer); }
         
         // Optional: Echo back to sender
         // udpSocket->writeDatagram("Received: " + buffer, sender, senderPort);

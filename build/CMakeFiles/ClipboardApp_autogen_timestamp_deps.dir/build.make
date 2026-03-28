@@ -67,9 +67,9 @@ include CMakeFiles/ClipboardApp_autogen_timestamp_deps.dir/compiler_depend.make
 include CMakeFiles/ClipboardApp_autogen_timestamp_deps.dir/progress.make
 
 CMakeFiles/ClipboardApp_autogen_timestamp_deps: .rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp
-CMakeFiles/ClipboardApp_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Quick.so.6.4.2
 CMakeFiles/ClipboardApp_autogen_timestamp_deps: /usr/lib/qt6/libexec/moc
 CMakeFiles/ClipboardApp_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
+CMakeFiles/ClipboardApp_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Quick.so.6.4.2
 CMakeFiles/ClipboardApp_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Network.so.6.4.2
 CMakeFiles/ClipboardApp_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
 

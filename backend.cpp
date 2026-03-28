@@ -1,18 +1,27 @@
 #include "backend.h"
+#include <server.h>
 
-Backend::Backend(QObject *parent) : QObject(parent) 
+Backend::Backend(UdpServer *server, QObject *parent) : QObject(parent) 
 {
+    qDebug() << "tt>>>>>>>>>>>>>";
+
     QString tempPath = QStandardPaths::writableLocation(QStandardPaths::TempLocation);
     m_cacheDir = tempPath + "/ClipboardHistory_Cache";
     QDir().mkpath(m_cacheDir);
 
+    qDebug() << tempPath;
+
     QClipboard *clipboard = QGuiApplication::clipboard();
     connect(clipboard, &QClipboard::dataChanged, this, &Backend::onClipboardChanged);
 
+    QObject::connect(clipboard, &QClipboard::dataChanged, [server]() {
+        server->sayHello();
+    });
+
     #ifdef Q_OS_MAC
-    QTimer *timer = new QTimer(this);
-    connect(timer, &QTimer::timeout, this, &Backend::checkClipboardNative);
-    timer->start(500);
+        QTimer *timer = new QTimer(this);
+        connect(timer, &QTimer::timeout, this, &Backend::checkClipboardNative);
+        timer->start(500);
     #endif
 }
 
@@ -24,8 +33,9 @@ Backend::~Backend() {
     }
 }
 
-
 void Backend::copyToClip(QVariant itemData) {
+    qDebug() << "tdt>>>>>>>>>>>>>";
+
     QVariantMap map = itemData.toMap();
     QClipboard *clipboard = QGuiApplication::clipboard();
     QMimeData *mimeData = new QMimeData();
@@ -38,15 +48,22 @@ void Backend::copyToClip(QVariant itemData) {
             QList<QUrl> urls;
             urls << QUrl::fromLocalFile(path);
             mimeData->setUrls(urls);
+
+            qDebug() << urls << mimeData;
         }
     } 
     else {
         mimeData->setText(map["data"].toString());
+
+        qDebug() << mimeData;
     }
     clipboard->setMimeData(mimeData);
 }
 
 void Backend::onClipboardChanged() {
+    qDebug() << "tedt>>>>>>>>>>>>>";
+    UdpServer server;
+
     QClipboard *clipboard = QGuiApplication::clipboard();
     const QMimeData *mimeData = clipboard->mimeData();
     QVariantMap item;
@@ -61,6 +78,10 @@ void Backend::onClipboardChanged() {
                     item["type"] = "image";
                     item["data"] = localPath;
                     item["preview"] = QUrl::fromLocalFile(localPath).toString();
+
+                    qDebug() <<  "1" << item["type"] <<  item["data"] <<  item["preview"];
+
+                    // server.sayHello(item["data"]);
                 }
             }
         }
@@ -82,6 +103,10 @@ void Backend::onClipboardChanged() {
                 item["type"] = "image";
                 item["data"] = path;
                 item["preview"] = QUrl::fromLocalFile(path).toString();
+                
+                qDebug() <<  "2" << item["type"] <<  item["data"] <<  item["preview"];
+
+                // server.sayHello(item["data"]);
             }
         }
     }
@@ -92,11 +117,17 @@ void Backend::onClipboardChanged() {
         item["type"] = "text";
         item["data"] = text;
         item["preview"] = text.left(100).simplified();
+        qDebug() << "3" << item["type"] << "\n" <<  item["data"] << "\n" << item["preview"];
+
+        // bool flag = 0;
+        // if (flag == 0) {
+        //     server.sayHello();
+        //     flag = 1;
+        // }
     }
 
     if (!item.isEmpty()) {
         QString newData = item["data"].toString();
-
 
         for (int i = 0; i < m_history.size(); ++i) {
             if (m_history.at(i).toMap()["data"].toString() == newData) {

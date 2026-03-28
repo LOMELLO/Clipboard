@@ -1,4 +1,4 @@
 /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/include/../EWIEGA46WW/moc_WindowEffects.cpp.json
 /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/include/../EWIEGA46WW/moc_backend.cpp.json
+/home/danil/Documents/Clipboard/build/ClipboardApp_autogen/include/../EWIEGA46WW/moc_ip.cpp.json
 /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/include/../EWIEGA46WW/moc_server.cpp.json
-/home/danil/Documents/Clipboard/build/ClipboardApp_autogen/include/main.moc.json

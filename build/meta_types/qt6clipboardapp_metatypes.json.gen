@@ -103,6 +103,23 @@
     {
         "classes": [
             {
+                "className": "NetworkScanner",
+                "object": true,
+                "qualifiedClassName": "NetworkScanner",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "ip.h",
+        "outputRevision": 68
+    },
+    {
+        "classes": [
+            {
                 "className": "UdpServer",
                 "object": true,
                 "qualifiedClassName": "UdpServer",
@@ -122,23 +139,6 @@
             }
         ],
         "inputFile": "server.h",
-        "outputRevision": 68
-    },
-    {
-        "classes": [
-            {
-                "className": "NetworkScanner",
-                "object": true,
-                "qualifiedClassName": "NetworkScanner",
-                "superClasses": [
-                    {
-                        "access": "public",
-                        "name": "QObject"
-                    }
-                ]
-            }
-        ],
-        "inputFile": "main.cpp",
         "outputRevision": 68
     }
 ]

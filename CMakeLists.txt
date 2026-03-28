@@ -105,6 +105,7 @@ set(SOURCES
     backend.cpp
     WindowEffects.cpp
     serv.cpp
+    ip.cpp
     socket.cpp
 )
 
@@ -112,6 +113,7 @@ set(HEADERS
     backend.h
     server.h
     WindowEffects.h
+    ip.h
 )
 
 add_executable(ClipboardApp ${SOURCES} ${HEADERS})
@@ -152,3 +154,5 @@ target_link_libraries(ClipboardApp
 )
 
 target_include_directories(ClipboardApp PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
+
+

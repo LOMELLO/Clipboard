@@ -28,6 +28,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.o.d"
   "CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.o"
   "CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.o.d"
+  "CMakeFiles/ClipboardApp.dir/ip.cpp.o"
+  "CMakeFiles/ClipboardApp.dir/ip.cpp.o.d"
   "CMakeFiles/ClipboardApp.dir/main.cpp.o"
   "CMakeFiles/ClipboardApp.dir/main.cpp.o.d"
   "CMakeFiles/ClipboardApp.dir/serv.cpp.o"
