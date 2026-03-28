@@ -1076,4 +1076,65 @@ CMakeFiles/ClipboardApp.dir/socket.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qwidget.h \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qwidgetaction.h \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qwizard.h \
- /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtwidgetsversion.h
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtwidgetsversion.h \
+ /home/danil/Documents/Clipboard/ip.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtGui/QGuiApplication \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/QQmlApplicationEngine \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qqmlapplicationengine.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qqmlengine.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qjsengine.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qjsvalue.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qtqmlglobal.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qtqml-config.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qtqmlexports.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qjsmanagedvalue.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qjsprimitivevalue.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qjsnumbercoercion.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qqmldebug.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qqml.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qqmlprivate.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qqmlparserstatus.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qqmllist.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qqmlpropertyvaluesource.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qqmlregistration.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQmlIntegration/qqmlintegration.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qqmlerror.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qqmlabstracturlinterceptor.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/QQmlContext \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qqmlcontext.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQuick/QQuickWindow \
+ /usr/include/x86_64-linux-gnu/qt6/QtQuick/qquickwindow.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQuick/qtquickglobal.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQuick/qtquick-config.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQuick/qtquickexports.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQuick/qsgrendererinterface.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQuick/qsgnode.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQuick/qsggeometry.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QRectF \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/float.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtQml/qqmlinfo.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QDebug \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QFile \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QProcess \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QRegularExpression \
+ /usr/include/x86_64-linux-gnu/qt6/QtNetwork/QNetworkInterface \
+ /usr/include/x86_64-linux-gnu/qt6/QtNetwork/qnetworkinterface.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QThread \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QDateTime \
+ /home/danil/Documents/Clipboard/WindowEffects.h /usr/include/unistd.h \
+ /usr/include/x86_64-linux-gnu/bits/posix_opt.h \
+ /usr/include/x86_64-linux-gnu/bits/environments.h \
+ /usr/include/x86_64-linux-gnu/bits/confname.h \
+ /usr/include/x86_64-linux-gnu/bits/getopt_posix.h \
+ /usr/include/x86_64-linux-gnu/bits/getopt_core.h \
+ /usr/include/x86_64-linux-gnu/bits/unistd_ext.h \
+ /usr/include/linux/close_range.h \
+ /home/danil/Documents/Clipboard/backend.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QTimer \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QMimeData \
+ /usr/include/x86_64-linux-gnu/qt6/QtGui/QImage \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QUrl \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QFileInfo \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QDir \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QStandardPaths \
+ /home/danil/Documents/Clipboard/server.h

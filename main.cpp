@@ -118,9 +118,12 @@ int main(int argc, char *argv[]) {
     qputenv("QT_QUICK_CONTROLS_STYLE", "Basic");
     QGuiApplication app(argc, argv);
     
-    UdpServer server;
+    // NetworkScanner scanner;
+    // QStringList ips = scanner.scanNetwork();
 
-    server.startServer(1234);
+    UdpServer server(nullptr);
+
+    server.startServer(1234);    
 
     QQmlApplicationEngine engine;
     WindowEffects windowEffects;

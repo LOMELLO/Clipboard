@@ -62,7 +62,7 @@ void Backend::copyToClip(QVariant itemData) {
 
 void Backend::onClipboardChanged() {
     qDebug() << "tedt>>>>>>>>>>>>>";
-    UdpServer server;
+    UdpServer server(nullptr);
 
     QClipboard *clipboard = QGuiApplication::clipboard();
     const QMimeData *mimeData = clipboard->mimeData();
@@ -137,7 +137,7 @@ void Backend::onClipboardChanged() {
     
         m_history.prepend(item);
 
-        emit itemAdded(item); 
+        // emit itemAdded(item); 
 
         if (m_history.size() > 50) m_history.removeLast();
     }

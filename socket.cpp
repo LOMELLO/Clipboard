@@ -4,12 +4,15 @@
 #include <QClipboard>
 #include <QtWidgets>
 #include <QClipboard>
+#include <ip.h>
 
 
-UdpServer::UdpServer(QObject *parent) : 
+UdpServer::UdpServer(QStringList *ipadresses = nullptr, QObject *parent): 
     QObject(parent)
 {
     udpSocket = new QUdpSocket(this);
+
+    ips = ipadresses;
     
     connect(udpSocket, &QUdpSocket::readyRead, 
             this, &UdpServer::readPendingDatagrams);
@@ -28,6 +31,10 @@ bool UdpServer::startServer(quint16 port)
     return result;
 }
 
+QStringList *UdpServer::Setup() {
+    return ips;
+}
+
 void UdpServer::sayHello()
 {
     QByteArray data;
@@ -39,12 +46,23 @@ void UdpServer::sayHello()
 
     data = clipboardText.toUtf8(); 
     
-    // Send to localhost on port 1234
     udpSocket->writeDatagram(data, QHostAddress::LocalHost, 1234);
 
-    // For broadcasting, you would use:
-    // udpSocket->writeDatagram(data, QHostAddress::Broadcast, 1234);
-    
+    // for localhosts
+    // for (QString ip : *Setup()) {
+    //     // QHostAddress destinationAddress(ip);
+    //     // quint16 destinationPort = 1234;
+
+    //     // udpSocket -> writeDatagram(data, destinationAddress, destinationPort);
+    // }
+
+    // for all ips
+
+    // QHostAddress destinationAddress(ip);
+    // quint16 destinationPort = 45354;
+
+    // udpSocket -> writeDatagram(data, destinationAddress, destinationPort);
+
     qDebug() << "Sent message";
 }
 
@@ -58,7 +76,6 @@ void UdpServer::readPendingDatagrams()
     char string[1024];
 
     while (udpSocket->hasPendingDatagrams()) {
-        // Create a buffer big enough to hold the incoming datagram
         QByteArray buffer;
         buffer.resize(udpSocket->pendingDatagramSize());
 
@@ -67,7 +84,6 @@ void UdpServer::readPendingDatagrams()
         QHostAddress sender;
         quint16 senderPort;
         
-        // Read the datagram
         udpSocket->readDatagram(buffer.data(), buffer.size(),
                                 &sender, &senderPort);
         
@@ -78,7 +94,5 @@ void UdpServer::readPendingDatagrams()
         if (clipboard -> text() == buffer) {} 
         else {copyToClipboard(buffer); }
         
-        // Optional: Echo back to sender
-        // udpSocket->writeDatagram("Received: " + buffer, sender, senderPort);
     }
 }

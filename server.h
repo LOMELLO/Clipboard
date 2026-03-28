@@ -8,15 +8,18 @@ class UdpServer : public QObject
 {
     Q_OBJECT
 public:
-    explicit UdpServer(QObject *parent = nullptr);
+    explicit UdpServer(QStringList *ips, QObject *parent = nullptr);
     bool startServer(quint16 port);
-    void sayHello();  // Added this method
+    void sayHello(); 
 
 private slots:
-    void readPendingDatagrams();  // Renamed from readyRead for clarity
+    void readPendingDatagrams();
 
 private:
     QUdpSocket *udpSocket;
+    QStringList *ips;
+    QStringList *Setup(); 
+
 };
 
 #endif

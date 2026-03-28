@@ -75,32 +75,30 @@ QString NetworkScanner::getHostname(const QString& ip) {
     QHostAddress address(ip);
     QString hostname = address.toString();
     
-    #ifndef Q_OS_WIN
-        QProcess arp;
-        arp.start("arp", QStringList() << "-n" << ip);
-        arp.waitForFinished(500);
-        QString output = arp.readAllStandardOutput();
+    // #ifndef Q_OS_WIN
+    //     QProcess arp;
+    //     arp.start("arp", QStringList() << "-n" << ip);
+    //     arp.waitForFinished(500);
+    //     QString output = arp.readAllStandardOutput();
         
-        QRegularExpression regex("\\s+([0-9a-fA-F:]{17})");
-        QRegularExpressionMatch match = regex.match(output);
-        if (match.hasMatch()) {
-            QString mac = match.captured(1);
-            return mac;
-        }
-    #endif
+    //     QRegularExpression regex("\\s+([0-9a-fA-F:]{17})");
+    //     QRegularExpressionMatch match = regex.match(output);
+    //     if (match.hasMatch()) {
+    //         QString mac = match.captured(1);
+    //         return mac;
+    //     }
+    // #endif
     
     return hostname;
 }
 
-void NetworkScanner::scanNetwork() {
+QStringList NetworkScanner::scanNetwork() {
 
     QString networkPrefix = getNetworkPrefix();
     if (networkPrefix.isEmpty()) {
         qDebug() << " Could not determine local network!";
-        return;
     }
     
-    qDebug() << "\nNetwork:" << networkPrefix + ".0/24";
     qDebug() << " Scanning IPs from" << networkPrefix + ".1 to" << networkPrefix + ".254";
     
     QDateTime startTime = QDateTime::currentDateTime();
@@ -111,7 +109,7 @@ void NetworkScanner::scanNetwork() {
         QString ip = QString("%1.%2").arg(networkPrefix).arg(i);
         
         if (i % 10 == 0) {
-            qDebug() << " Progress:" << i << "/254 IPs scanned...";
+            qDebug() << i << " in 254 ";
             // QCoreApplication::processEvents();
         }
         
@@ -122,26 +120,25 @@ void NetworkScanner::scanNetwork() {
 
             qDebug() << hostname;
 
-            
-            qDebug().quote() << QString("[%1] %2").arg(ip, 15)
-                                << "deviceType"
-                                << hostname;
+            qDebug().quote() << QString("[%1] %2").arg(ip, 15) << hostname;
         }
     }
     
-    QDateTime endTime = QDateTime::currentDateTime();
-    int elapsedMs = startTime.msecsTo(endTime);
+    // QDateTime endTime = QDateTime::currentDateTime();
+    // int elapsedMs = startTime.msecsTo(endTime);
     
-    qDebug() << " Active devices found:" << aliveIPs.count();
+    qDebug() << " devices found:" << aliveIPs.count();
     
     if (aliveIPs.isEmpty()) {
         qDebug() << "  No devices found";
     } else {
-        qDebug() << " Found" << aliveIPs.count() << "active device(s):";
+        qDebug() << " Found" << aliveIPs.count();
         for (const QString& ip : aliveIPs) {
             qDebug().noquote() << ">>>>>>>>>>>" << ip;
         }
     }
+
+    return aliveIPs;
 }
 
 
