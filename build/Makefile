@@ -512,6 +512,30 @@ clipboardapp_qmltyperegistrations.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.s
 .PHONY : clipboardapp_qmltyperegistrations.cpp.s
 
+examplethreads.o: examplethreads.cpp.o
+.PHONY : examplethreads.o
+
+# target to build an object file
+examplethreads.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/examplethreads.cpp.o
+.PHONY : examplethreads.cpp.o
+
+examplethreads.i: examplethreads.cpp.i
+.PHONY : examplethreads.i
+
+# target to preprocess a source file
+examplethreads.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/examplethreads.cpp.i
+.PHONY : examplethreads.cpp.i
+
+examplethreads.s: examplethreads.cpp.s
+.PHONY : examplethreads.s
+
+# target to generate assembly for a file
+examplethreads.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/examplethreads.cpp.s
+.PHONY : examplethreads.cpp.s
+
 ip.o: ip.cpp.o
 .PHONY : ip.o
 
@@ -658,6 +682,9 @@ help:
 	@echo "... clipboardapp_qmltyperegistrations.o"
 	@echo "... clipboardapp_qmltyperegistrations.i"
 	@echo "... clipboardapp_qmltyperegistrations.s"
+	@echo "... examplethreads.o"
+	@echo "... examplethreads.i"
+	@echo "... examplethreads.s"
 	@echo "... ip.o"
 	@echo "... ip.i"
 	@echo "... ip.s"

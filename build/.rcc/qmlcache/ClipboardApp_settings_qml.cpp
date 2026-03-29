@@ -2027,11 +2027,11 @@ return;
 Q_UNUSED(aotContext)
 Q_UNUSED(argumentsPtr)
 double r7_1;
-double r2_3;
-QObject *r2_1;
 bool r2_4;
-QVariant r2_2;
 QString r2_5;
+QObject *r2_1;
+double r2_3;
+QVariant r2_2;
 // generate_LoadQmlContextPropertyLookup
 while (!aotContext->loadScopeObjectPropertyLookup(9, &r2_1)) {
 aotContext->setInstructionPointer(2);
@@ -2365,8 +2365,8 @@ Q_UNUSED(argumentsPtr)
 double r11_1;
 QObject *r7_1;
 double r13_1;
-QVariant r2_2;
 QObject *r2_1;
+QVariant r2_2;
 double r10_1;
 double r12_1;
 // generate_LoadQmlContextPropertyLookup

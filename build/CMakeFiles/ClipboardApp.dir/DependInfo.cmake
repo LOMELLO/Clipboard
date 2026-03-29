@@ -19,6 +19,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/danil/Documents/Clipboard/build/.rcc/qrc_ClipboardApp_raw_qml_0.cpp" "CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_ClipboardApp_raw_qml_0.cpp.o" "gcc" "CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_ClipboardApp_raw_qml_0.cpp.o.d"
   "/home/danil/Documents/Clipboard/build/.rcc/qrc_qmake_Clipboard.cpp" "CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.o" "gcc" "CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.o.d"
   "/home/danil/Documents/Clipboard/build/clipboardapp_qmltyperegistrations.cpp" "CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.o" "gcc" "CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.o.d"
+  "/home/danil/Documents/Clipboard/examplethreads.cpp" "CMakeFiles/ClipboardApp.dir/examplethreads.cpp.o" "gcc" "CMakeFiles/ClipboardApp.dir/examplethreads.cpp.o.d"
   "/home/danil/Documents/Clipboard/ip.cpp" "CMakeFiles/ClipboardApp.dir/ip.cpp.o" "gcc" "CMakeFiles/ClipboardApp.dir/ip.cpp.o.d"
   "/home/danil/Documents/Clipboard/main.cpp" "CMakeFiles/ClipboardApp.dir/main.cpp.o" "gcc" "CMakeFiles/ClipboardApp.dir/main.cpp.o.d"
   "/home/danil/Documents/Clipboard/serv.cpp" "CMakeFiles/ClipboardApp.dir/serv.cpp.o" "gcc" "CMakeFiles/ClipboardApp.dir/serv.cpp.o.d"

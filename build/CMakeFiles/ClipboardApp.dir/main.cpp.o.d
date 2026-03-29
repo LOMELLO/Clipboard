@@ -488,4 +488,5 @@ CMakeFiles/ClipboardApp.dir/main.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/QUdpSocket \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/qudpsocket.h \
  /home/danil/Documents/Clipboard/server.h \
- /home/danil/Documents/Clipboard/ip.h
+ /home/danil/Documents/Clipboard/ip.h \
+ /home/danil/Documents/Clipboard/examplethreads.h
