@@ -112,6 +112,8 @@
 #include <QUdpSocket>
 #include <QClipboard>
 #include <ip.h>
+#include <QThread>
+#include "examplethreads.h"
 
 
 int main(int argc, char *argv[]) {
@@ -128,6 +130,10 @@ int main(int argc, char *argv[]) {
     QQmlApplicationEngine engine;
     WindowEffects windowEffects;
     Backend backend(&server);
+
+    ExampleThreads threadA("thread A"); 
+
+    threadA.start();   
 
     engine.rootContext()->setContextProperty("windowEffects", &windowEffects);
     engine.rootContext()->setContextProperty("backend", &backend);
