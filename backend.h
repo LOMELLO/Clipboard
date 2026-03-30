@@ -28,7 +28,8 @@ public slots:
     void onClipboardChanged();
 
 public:
-    ~Backend();    explicit Backend(UdpServer *server, QObject *parent = nullptr);
+    ~Backend();    
+    explicit Backend(UdpServer *server, QObject *parent = nullptr);
 
     QVariantList history() const { return m_history; }
     Q_INVOKABLE void copyToClip(QVariant data);

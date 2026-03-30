@@ -32,7 +32,7 @@ class NetworkScanner : public QObject {
 
     public:
         explicit NetworkScanner();
-        QStringList scanNetwork();
+        QStringList scanNetwork(int number);
 
 };
 

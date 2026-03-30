@@ -15,8 +15,13 @@
 #include "server.h"
 #include <QUdpSocket>
 #include <QClipboard>
+#include <fstream>
+#include <examplethreads.h>
 #include <ip.h>
+#include <reciver.h>
 
+
+using namespace std;
 
 NetworkScanner::NetworkScanner() {
     foundDevices.clear();
@@ -92,7 +97,7 @@ QString NetworkScanner::getHostname(const QString& ip) {
     return hostname;
 }
 
-QStringList NetworkScanner::scanNetwork() {
+QStringList NetworkScanner::scanNetwork(int number) {
 
     QString networkPrefix = getNetworkPrefix();
     if (networkPrefix.isEmpty()) {
@@ -105,11 +110,11 @@ QStringList NetworkScanner::scanNetwork() {
     
     QList<QString> aliveIPs;
     
-    for (int i = 1; i <= 254; i++) {
+    for (int i = number - 5; i <= number; i++) {
         QString ip = QString("%1.%2").arg(networkPrefix).arg(i);
         
         if (i % 10 == 0) {
-            qDebug() << i << " in 254 ";
+            qDebug() << i;
             // QCoreApplication::processEvents();
         }
         
@@ -137,6 +142,18 @@ QStringList NetworkScanner::scanNetwork() {
             qDebug().noquote() << ">>>>>>>>>>>" << ip;
         }
     }
+
+    // ofstream out("/home/danil/Documents/Clipboard/ips.txt");
+
+    //     if (out.is_open()) {
+    //         for (QString &ip : aliveIPs)
+    //         out << ip.toStdString() << endl;
+    //     }
+    // out.close();
+
+    qDebug() << "delete";
+
+    emit DataHub::instance().dataReceived(aliveIPs);
 
     return aliveIPs;
 }

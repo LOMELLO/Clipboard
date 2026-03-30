@@ -114,6 +114,10 @@
 #include <ip.h>
 #include <QThread>
 #include "examplethreads.h"
+#include <reciver.h>
+#include <fstream>
+
+using namespace std;
 
 
 int main(int argc, char *argv[]) {
@@ -122,18 +126,41 @@ int main(int argc, char *argv[]) {
     
     // NetworkScanner scanner;
     // QStringList ips = scanner.scanNetwork();
+    
+    ExampleThreads threadA("test"); 
 
-    UdpServer server(nullptr);
+    QStringList IPS;
+    
+    UdpServer server(&IPS);
 
     server.startServer(1234);    
+
+    QObject::connect(&DataHub::instance(), &DataHub::dataReceived, [&IPS](QStringList ips) {
+        qDebug() << "Получено в main:" << ips;
+        IPS.append(ips);
+    });
+
+    QObject::connect(&threadA, &QThread::finished, [&IPS, &server]() {
+        qDebug() << "Поток threadA завершён";
+
+        qDebug() << IPS;
+        server.Recive(IPS);
+
+        ofstream out("/home/danil/Documents/Clipboard/ips.txt");
+    
+        if (out.is_open()) {
+            for (QString &ip : IPS)
+            out << ip.toStdString() << endl;
+        }
+    
+        out.close();
+    });
+
+    threadA.start();   
 
     QQmlApplicationEngine engine;
     WindowEffects windowEffects;
     Backend backend(&server);
-
-    ExampleThreads threadA("thread A"); 
-
-    threadA.start();   
 
     engine.rootContext()->setContextProperty("windowEffects", &windowEffects);
     engine.rootContext()->setContextProperty("backend", &backend);

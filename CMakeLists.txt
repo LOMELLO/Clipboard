@@ -98,7 +98,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 
-find_package(Qt6 REQUIRED COMPONENTS Core Gui Qml Quick Network Widgets )
+find_package(Qt6 REQUIRED COMPONENTS Core Gui Qml Quick Network Widgets Concurrent)
 
 set(SOURCES
     main.cpp
@@ -108,6 +108,7 @@ set(SOURCES
     ip.cpp
     socket.cpp
     examplethreads.cpp
+    reciver.cpp
 )
 
 set(HEADERS
@@ -116,6 +117,7 @@ set(HEADERS
     WindowEffects.h
     ip.h
     examplethreads.h
+    reciver.h
 )
 
 add_executable(ClipboardApp ${SOURCES} ${HEADERS})
@@ -153,6 +155,7 @@ target_link_libraries(ClipboardApp
         Qt6::Quick
         Qt6::Widgets
         Qt6::Network
+        Qt6::Concurrent
 )
 
 target_include_directories(ClipboardApp PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})

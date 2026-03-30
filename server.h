@@ -11,13 +11,14 @@ public:
     explicit UdpServer(QStringList *ips, QObject *parent = nullptr);
     bool startServer(quint16 port);
     void sayHello(); 
-
+    void Recive(QStringList data);
+    QStringList *ips;
+    
 private slots:
     void readPendingDatagrams();
-
-private:
+    
+protected:
     QUdpSocket *udpSocket;
-    QStringList *ips;
     QStringList *Setup(); 
 
 };
