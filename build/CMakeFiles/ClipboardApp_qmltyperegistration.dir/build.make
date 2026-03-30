@@ -80,6 +80,7 @@ clipboardapp_qmltyperegistrations.cpp: /usr/lib/x86_64-linux-gnu/metatypes/qt6qu
 clipboardapp_qmltyperegistrations.cpp: /usr/lib/x86_64-linux-gnu/metatypes/qt6qmlmodels_none_metatypes.json
 clipboardapp_qmltyperegistrations.cpp: /usr/lib/x86_64-linux-gnu/metatypes/qt6opengl_none_metatypes.json
 clipboardapp_qmltyperegistrations.cpp: /usr/lib/x86_64-linux-gnu/metatypes/qt6widgets_none_metatypes.json
+clipboardapp_qmltyperegistrations.cpp: /usr/lib/x86_64-linux-gnu/metatypes/qt6concurrent_none_metatypes.json
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic QML type registration for target ClipboardApp"
 	/usr/lib/qt6/libexec/qmltyperegistrar --generate-qmltypes=/home/danil/Documents/Clipboard/build/Clipboard/ClipboardApp.qmltypes --import-name=Clipboard --major-version=1 --minor-version=0 @/home/danil/Documents/Clipboard/build/qmltypes/ClipboardApp_foreign_types.txt -o /home/danil/Documents/Clipboard/build/clipboardapp_qmltyperegistrations.cpp /home/danil/Documents/Clipboard/build/meta_types/qt6clipboardapp_metatypes.json
 	/usr/bin/cmake -E make_directory /home/danil/Documents/Clipboard/build/.generated

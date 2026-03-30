@@ -459,6 +459,15 @@
 		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Widgets/Qt6WidgetsAdditionalTargetInfo.cmake",
 		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Widgets/Qt6WidgetsVersionlessTargets.cmake",
 		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Widgets/Qt6WidgetsMacros.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Concurrent/Qt6ConcurrentConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Concurrent/Qt6ConcurrentConfigVersionImpl.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Concurrent/Qt6ConcurrentConfig.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeFindDependencyMacro.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Concurrent/Qt6ConcurrentDependencies.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Concurrent/Qt6ConcurrentTargets.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Concurrent/Qt6ConcurrentTargets-none.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Concurrent/Qt6ConcurrentAdditionalTargetInfo.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Concurrent/Qt6ConcurrentVersionlessTargets.cmake",
 		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Core/Qt6CoreConfigureFileTemplate.in",
 		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Core/Qt6CoreConfigureFileTemplate.in",
 		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Qml/Qt6qmldirTemplate.cmake.in"
@@ -493,6 +502,12 @@
 			null
 		],
 		[
+			"/home/danil/Documents/Clipboard/reciver.h",
+			"Mu",
+			"EWIEGA46WW/moc_reciver.cpp",
+			null
+		],
+		[
 			"/home/danil/Documents/Clipboard/server.h",
 			"Mu",
 			"EWIEGA46WW/moc_server.cpp",
@@ -504,6 +519,7 @@
 	"MOC_COMPILATION_FILE" : "/home/danil/Documents/Clipboard/build/ClipboardApp_autogen/mocs_compilation.cpp",
 	"MOC_DEFINITIONS" : 
 	[
+		"QT_CONCURRENT_LIB",
 		"QT_CORE_LIB",
 		"QT_GUI_LIB",
 		"QT_NETWORK_LIB",
@@ -540,6 +556,7 @@
 		"/usr/include/x86_64-linux-gnu/qt6/QtQmlModels",
 		"/usr/include/x86_64-linux-gnu/qt6/QtOpenGL",
 		"/usr/include/x86_64-linux-gnu/qt6/QtWidgets",
+		"/usr/include/x86_64-linux-gnu/qt6/QtConcurrent",
 		"/usr/include",
 		"/usr/include/c++/13",
 		"/usr/include/x86_64-linux-gnu/c++/13",
@@ -598,6 +615,7 @@
 		[ "/home/danil/Documents/Clipboard/examplethreads.cpp", "Mu", null ],
 		[ "/home/danil/Documents/Clipboard/ip.cpp", "Mu", null ],
 		[ "/home/danil/Documents/Clipboard/main.cpp", "Mu", null ],
+		[ "/home/danil/Documents/Clipboard/reciver.cpp", "Mu", null ],
 		[ "/home/danil/Documents/Clipboard/serv.cpp", "Mu", null ],
 		[ "/home/danil/Documents/Clipboard/socket.cpp", "Mu", null ]
 	],

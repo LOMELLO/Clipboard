@@ -96,12 +96,12 @@ CMakeFiles/ClipboardApp.dir/all: CMakeFiles/ClipboardApp_autogen_timestamp_deps.
 CMakeFiles/ClipboardApp.dir/all: CMakeFiles/ClipboardApp_autogen.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25 "Built target ClipboardApp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26 "Built target ClipboardApp"
 .PHONY : CMakeFiles/ClipboardApp.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/ClipboardApp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/danil/Documents/Clipboard/build/CMakeFiles 31
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/danil/Documents/Clipboard/build/CMakeFiles 32
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/ClipboardApp.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/danil/Documents/Clipboard/build/CMakeFiles 0
 .PHONY : CMakeFiles/ClipboardApp.dir/rule
@@ -122,7 +122,7 @@ CMakeFiles/ClipboardApp.dir/clean:
 CMakeFiles/ClipboardApp_automoc_json_extraction.dir/all: CMakeFiles/ClipboardApp_autogen.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp_automoc_json_extraction.dir/build.make CMakeFiles/ClipboardApp_automoc_json_extraction.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp_automoc_json_extraction.dir/build.make CMakeFiles/ClipboardApp_automoc_json_extraction.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=28 "Built target ClipboardApp_automoc_json_extraction"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=29 "Built target ClipboardApp_automoc_json_extraction"
 .PHONY : CMakeFiles/ClipboardApp_automoc_json_extraction.dir/all
 
 # Build rule for subdir invocation for target.
@@ -148,7 +148,7 @@ CMakeFiles/ClipboardApp_automoc_json_extraction.dir/clean:
 CMakeFiles/ClipboardApp_qmltyperegistration.dir/all: CMakeFiles/ClipboardApp_automoc_json_extraction.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp_qmltyperegistration.dir/build.make CMakeFiles/ClipboardApp_qmltyperegistration.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp_qmltyperegistration.dir/build.make CMakeFiles/ClipboardApp_qmltyperegistration.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=29,30 "Built target ClipboardApp_qmltyperegistration"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=30,31 "Built target ClipboardApp_qmltyperegistration"
 .PHONY : CMakeFiles/ClipboardApp_qmltyperegistration.dir/all
 
 # Build rule for subdir invocation for target.
@@ -330,7 +330,7 @@ CMakeFiles/all_qmllint_json.dir/clean:
 CMakeFiles/ClipboardApp_tooling.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp_tooling.dir/build.make CMakeFiles/ClipboardApp_tooling.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp_tooling.dir/build.make CMakeFiles/ClipboardApp_tooling.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=31,32,33 "Built target ClipboardApp_tooling"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=32,33,34 "Built target ClipboardApp_tooling"
 .PHONY : CMakeFiles/ClipboardApp_tooling.dir/all
 
 # Build rule for subdir invocation for target.
@@ -356,7 +356,7 @@ CMakeFiles/ClipboardApp_tooling.dir/clean:
 CMakeFiles/ClipboardApp_autogen_timestamp_deps.dir/all: CMakeFiles/ClipboardApp_tooling.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp_autogen_timestamp_deps.dir/build.make CMakeFiles/ClipboardApp_autogen_timestamp_deps.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp_autogen_timestamp_deps.dir/build.make CMakeFiles/ClipboardApp_autogen_timestamp_deps.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=27 "Built target ClipboardApp_autogen_timestamp_deps"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=28 "Built target ClipboardApp_autogen_timestamp_deps"
 .PHONY : CMakeFiles/ClipboardApp_autogen_timestamp_deps.dir/all
 
 # Build rule for subdir invocation for target.
@@ -383,7 +383,7 @@ CMakeFiles/ClipboardApp_autogen.dir/all: CMakeFiles/ClipboardApp_tooling.dir/all
 CMakeFiles/ClipboardApp_autogen.dir/all: CMakeFiles/ClipboardApp_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp_autogen.dir/build.make CMakeFiles/ClipboardApp_autogen.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp_autogen.dir/build.make CMakeFiles/ClipboardApp_autogen.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=26 "Built target ClipboardApp_autogen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=27 "Built target ClipboardApp_autogen"
 .PHONY : CMakeFiles/ClipboardApp_autogen.dir/all
 
 # Build rule for subdir invocation for target.

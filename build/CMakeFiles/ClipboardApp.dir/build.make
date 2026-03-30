@@ -89,6 +89,7 @@ clipboardapp_qmltyperegistrations.cpp: /usr/lib/x86_64-linux-gnu/metatypes/qt6qu
 clipboardapp_qmltyperegistrations.cpp: /usr/lib/x86_64-linux-gnu/metatypes/qt6qmlmodels_none_metatypes.json
 clipboardapp_qmltyperegistrations.cpp: /usr/lib/x86_64-linux-gnu/metatypes/qt6opengl_none_metatypes.json
 clipboardapp_qmltyperegistrations.cpp: /usr/lib/x86_64-linux-gnu/metatypes/qt6widgets_none_metatypes.json
+clipboardapp_qmltyperegistrations.cpp: /usr/lib/x86_64-linux-gnu/metatypes/qt6concurrent_none_metatypes.json
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Automatic QML type registration for target ClipboardApp"
 	/usr/lib/qt6/libexec/qmltyperegistrar --generate-qmltypes=/home/danil/Documents/Clipboard/build/Clipboard/ClipboardApp.qmltypes --import-name=Clipboard --major-version=1 --minor-version=0 @/home/danil/Documents/Clipboard/build/qmltypes/ClipboardApp_foreign_types.txt -o /home/danil/Documents/Clipboard/build/clipboardapp_qmltyperegistrations.cpp /home/danil/Documents/Clipboard/build/meta_types/qt6clipboardapp_metatypes.json
 	/usr/bin/cmake -E make_directory /home/danil/Documents/Clipboard/build/.generated
@@ -266,10 +267,24 @@ CMakeFiles/ClipboardApp.dir/examplethreads.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ClipboardApp.dir/examplethreads.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/danil/Documents/Clipboard/examplethreads.cpp -o CMakeFiles/ClipboardApp.dir/examplethreads.cpp.s
 
+CMakeFiles/ClipboardApp.dir/reciver.cpp.o: CMakeFiles/ClipboardApp.dir/flags.make
+CMakeFiles/ClipboardApp.dir/reciver.cpp.o: /home/danil/Documents/Clipboard/reciver.cpp
+CMakeFiles/ClipboardApp.dir/reciver.cpp.o: CMakeFiles/ClipboardApp.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/ClipboardApp.dir/reciver.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ClipboardApp.dir/reciver.cpp.o -MF CMakeFiles/ClipboardApp.dir/reciver.cpp.o.d -o CMakeFiles/ClipboardApp.dir/reciver.cpp.o -c /home/danil/Documents/Clipboard/reciver.cpp
+
+CMakeFiles/ClipboardApp.dir/reciver.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ClipboardApp.dir/reciver.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/danil/Documents/Clipboard/reciver.cpp > CMakeFiles/ClipboardApp.dir/reciver.cpp.i
+
+CMakeFiles/ClipboardApp.dir/reciver.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ClipboardApp.dir/reciver.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/danil/Documents/Clipboard/reciver.cpp -o CMakeFiles/ClipboardApp.dir/reciver.cpp.s
+
 CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.o: CMakeFiles/ClipboardApp.dir/flags.make
 CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.o: clipboardapp_qmltyperegistrations.cpp
 CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.o: CMakeFiles/ClipboardApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.o -MF CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.o.d -o CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.o -c /home/danil/Documents/Clipboard/build/clipboardapp_qmltyperegistrations.cpp
 
 CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.i: cmake_force
@@ -283,7 +298,7 @@ CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.s: cmake_force
 CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.o: CMakeFiles/ClipboardApp.dir/flags.make
 CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.o: .rcc/qrc_qmake_Clipboard.cpp
 CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.o: CMakeFiles/ClipboardApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.o -MF CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.o.d -o CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.o -c /home/danil/Documents/Clipboard/build/.rcc/qrc_qmake_Clipboard.cpp
 
 CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.i: cmake_force
@@ -297,7 +312,7 @@ CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.s: cmake_force
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.o: CMakeFiles/ClipboardApp.dir/flags.make
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.o: .rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.o: CMakeFiles/ClipboardApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.o -MF CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.o.d -o CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.o -c /home/danil/Documents/Clipboard/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp
 
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.i: cmake_force
@@ -311,7 +326,7 @@ CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.o: CMakeFiles/ClipboardApp.dir/flags.make
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.o: .rcc/qmlcache/ClipboardApp_main_qml.cpp
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.o: CMakeFiles/ClipboardApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.o -MF CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.o.d -o CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.o -c /home/danil/Documents/Clipboard/build/.rcc/qmlcache/ClipboardApp_main_qml.cpp
 
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.i: cmake_force
@@ -325,7 +340,7 @@ CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.s: cma
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.o: CMakeFiles/ClipboardApp.dir/flags.make
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.o: .rcc/qmlcache/ClipboardApp_settings_qml.cpp
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.o: CMakeFiles/ClipboardApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.o -MF CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.o.d -o CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.o -c /home/danil/Documents/Clipboard/build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp
 
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.i: cmake_force
@@ -339,7 +354,7 @@ CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.s:
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.o: CMakeFiles/ClipboardApp.dir/flags.make
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.o: .rcc/qmlcache/ClipboardApp_MyButton_qml.cpp
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.o: CMakeFiles/ClipboardApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.o -MF CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.o.d -o CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.o -c /home/danil/Documents/Clipboard/build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp
 
 CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.i: cmake_force
@@ -353,7 +368,7 @@ CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.s:
 CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_ClipboardApp_raw_qml_0.cpp.o: CMakeFiles/ClipboardApp.dir/flags.make
 CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_ClipboardApp_raw_qml_0.cpp.o: .rcc/qrc_ClipboardApp_raw_qml_0.cpp
 CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_ClipboardApp_raw_qml_0.cpp.o: CMakeFiles/ClipboardApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_ClipboardApp_raw_qml_0.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_ClipboardApp_raw_qml_0.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_ClipboardApp_raw_qml_0.cpp.o -MF CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_ClipboardApp_raw_qml_0.cpp.o.d -o CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_ClipboardApp_raw_qml_0.cpp.o -c /home/danil/Documents/Clipboard/build/.rcc/qrc_ClipboardApp_raw_qml_0.cpp
 
 CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_ClipboardApp_raw_qml_0.cpp.i: cmake_force
@@ -374,6 +389,7 @@ ClipboardApp_OBJECTS = \
 "CMakeFiles/ClipboardApp.dir/ip.cpp.o" \
 "CMakeFiles/ClipboardApp.dir/socket.cpp.o" \
 "CMakeFiles/ClipboardApp.dir/examplethreads.cpp.o" \
+"CMakeFiles/ClipboardApp.dir/reciver.cpp.o" \
 "CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.o" \
 "CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.o" \
 "CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.o" \
@@ -393,6 +409,7 @@ ClipboardApp: CMakeFiles/ClipboardApp.dir/serv.cpp.o
 ClipboardApp: CMakeFiles/ClipboardApp.dir/ip.cpp.o
 ClipboardApp: CMakeFiles/ClipboardApp.dir/socket.cpp.o
 ClipboardApp: CMakeFiles/ClipboardApp.dir/examplethreads.cpp.o
+ClipboardApp: CMakeFiles/ClipboardApp.dir/reciver.cpp.o
 ClipboardApp: CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.o
 ClipboardApp: CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_qmake_Clipboard.cpp.o
 ClipboardApp: CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.o
@@ -403,16 +420,17 @@ ClipboardApp: CMakeFiles/ClipboardApp.dir/build/.rcc/qrc_ClipboardApp_raw_qml_0.
 ClipboardApp: CMakeFiles/ClipboardApp.dir/build.make
 ClipboardApp: /usr/lib/x86_64-linux-gnu/libQt6Quick.so.6.4.2
 ClipboardApp: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
+ClipboardApp: /usr/lib/x86_64-linux-gnu/libQt6Concurrent.so.6.4.2
 ClipboardApp: /usr/lib/x86_64-linux-gnu/libQt6QmlModels.so.6.4.2
 ClipboardApp: /usr/lib/x86_64-linux-gnu/libQt6Qml.so.6.4.2
 ClipboardApp: /usr/lib/x86_64-linux-gnu/libQt6Network.so.6.4.2
 ClipboardApp: /usr/lib/x86_64-linux-gnu/libQt6OpenGL.so.6.4.2
 ClipboardApp: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
-ClipboardApp: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
 ClipboardApp: /usr/lib/x86_64-linux-gnu/libGLX.so
 ClipboardApp: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+ClipboardApp: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
 ClipboardApp: CMakeFiles/ClipboardApp.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Linking CXX executable ClipboardApp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Linking CXX executable ClipboardApp"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/ClipboardApp.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

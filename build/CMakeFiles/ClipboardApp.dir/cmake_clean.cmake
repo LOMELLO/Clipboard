@@ -34,6 +34,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/ClipboardApp.dir/ip.cpp.o.d"
   "CMakeFiles/ClipboardApp.dir/main.cpp.o"
   "CMakeFiles/ClipboardApp.dir/main.cpp.o.d"
+  "CMakeFiles/ClipboardApp.dir/reciver.cpp.o"
+  "CMakeFiles/ClipboardApp.dir/reciver.cpp.o.d"
   "CMakeFiles/ClipboardApp.dir/serv.cpp.o"
   "CMakeFiles/ClipboardApp.dir/serv.cpp.o.d"
   "CMakeFiles/ClipboardApp.dir/socket.cpp.o"

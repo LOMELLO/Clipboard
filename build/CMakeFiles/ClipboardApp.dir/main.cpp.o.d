@@ -489,4 +489,11 @@ CMakeFiles/ClipboardApp.dir/main.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/qudpsocket.h \
  /home/danil/Documents/Clipboard/server.h \
  /home/danil/Documents/Clipboard/ip.h \
- /home/danil/Documents/Clipboard/examplethreads.h
+ /home/danil/Documents/Clipboard/examplethreads.h \
+ /home/danil/Documents/Clipboard/reciver.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QStringList \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qstringlist.h \
+ /usr/include/c++/13/fstream \
+ /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
+ /usr/include/c++/13/bits/fstream.tcc

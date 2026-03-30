@@ -393,6 +393,18 @@ CMakeFiles/ClipboardApp.dir/ClipboardApp_autogen/mocs_compilation.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/qtnetworkexports.h \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/qabstractsocket.h \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/qhostaddress.h \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/moc_examplethreads.cpp \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../examplethreads.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QThread \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qthread.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qdeadlinetimer.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qelapsedtimer.h \
+ /usr/include/c++/13/future /usr/include/c++/13/mutex \
+ /usr/include/c++/13/bits/std_mutex.h \
+ /usr/include/c++/13/bits/unique_lock.h \
+ /usr/include/c++/13/condition_variable \
+ /usr/include/c++/13/bits/atomic_futex.h \
+ /usr/include/c++/13/bits/std_thread.h \
  /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/moc_ip.cpp \
  /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../ip.h \
  /usr/include/x86_64-linux-gnu/qt6/QtQml/QQmlApplicationEngine \
@@ -479,16 +491,6 @@ CMakeFiles/ClipboardApp.dir/ClipboardApp_autogen/mocs_compilation.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qregularexpression.h \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/QNetworkInterface \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/qnetworkinterface.h \
- /usr/include/x86_64-linux-gnu/qt6/QtCore/QThread \
- /usr/include/x86_64-linux-gnu/qt6/QtCore/qthread.h \
- /usr/include/x86_64-linux-gnu/qt6/QtCore/qdeadlinetimer.h \
- /usr/include/x86_64-linux-gnu/qt6/QtCore/qelapsedtimer.h \
- /usr/include/c++/13/future /usr/include/c++/13/mutex \
- /usr/include/c++/13/bits/std_mutex.h \
- /usr/include/c++/13/bits/unique_lock.h \
- /usr/include/c++/13/condition_variable \
- /usr/include/c++/13/bits/atomic_futex.h \
- /usr/include/c++/13/bits/std_thread.h \
  /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../WindowEffects.h \
  /usr/include/unistd.h /usr/include/x86_64-linux-gnu/bits/posix_opt.h \
  /usr/include/x86_64-linux-gnu/bits/environments.h \
@@ -499,5 +501,9 @@ CMakeFiles/ClipboardApp.dir/ClipboardApp_autogen/mocs_compilation.cpp.o: \
  /usr/include/linux/close_range.h \
  /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../backend.h \
  /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../server.h \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/moc_reciver.cpp \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../reciver.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QStringList \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qstringlist.h \
  /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/moc_server.cpp \
  /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../server.h

@@ -22,6 +22,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/danil/Documents/Clipboard/examplethreads.cpp" "CMakeFiles/ClipboardApp.dir/examplethreads.cpp.o" "gcc" "CMakeFiles/ClipboardApp.dir/examplethreads.cpp.o.d"
   "/home/danil/Documents/Clipboard/ip.cpp" "CMakeFiles/ClipboardApp.dir/ip.cpp.o" "gcc" "CMakeFiles/ClipboardApp.dir/ip.cpp.o.d"
   "/home/danil/Documents/Clipboard/main.cpp" "CMakeFiles/ClipboardApp.dir/main.cpp.o" "gcc" "CMakeFiles/ClipboardApp.dir/main.cpp.o.d"
+  "/home/danil/Documents/Clipboard/reciver.cpp" "CMakeFiles/ClipboardApp.dir/reciver.cpp.o" "gcc" "CMakeFiles/ClipboardApp.dir/reciver.cpp.o.d"
   "/home/danil/Documents/Clipboard/serv.cpp" "CMakeFiles/ClipboardApp.dir/serv.cpp.o" "gcc" "CMakeFiles/ClipboardApp.dir/serv.cpp.o.d"
   "/home/danil/Documents/Clipboard/socket.cpp" "CMakeFiles/ClipboardApp.dir/socket.cpp.o" "gcc" "CMakeFiles/ClipboardApp.dir/socket.cpp.o.d"
   )

@@ -584,6 +584,30 @@ main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/main.cpp.s
 .PHONY : main.cpp.s
 
+reciver.o: reciver.cpp.o
+.PHONY : reciver.o
+
+# target to build an object file
+reciver.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/reciver.cpp.o
+.PHONY : reciver.cpp.o
+
+reciver.i: reciver.cpp.i
+.PHONY : reciver.i
+
+# target to preprocess a source file
+reciver.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/reciver.cpp.i
+.PHONY : reciver.cpp.i
+
+reciver.s: reciver.cpp.s
+.PHONY : reciver.s
+
+# target to generate assembly for a file
+reciver.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/reciver.cpp.s
+.PHONY : reciver.cpp.s
+
 serv.o: serv.cpp.o
 .PHONY : serv.o
 
@@ -691,6 +715,9 @@ help:
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
+	@echo "... reciver.o"
+	@echo "... reciver.i"
+	@echo "... reciver.s"
 	@echo "... serv.o"
 	@echo "... serv.i"
 	@echo "... serv.s"

@@ -103,6 +103,36 @@
     {
         "classes": [
             {
+                "className": "ExampleThreads",
+                "object": true,
+                "qualifiedClassName": "ExampleThreads",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "ips",
+                                "type": "QStringList"
+                            }
+                        ],
+                        "name": "Data",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QThread"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "examplethreads.h",
+        "outputRevision": 68
+    },
+    {
+        "classes": [
+            {
                 "className": "NetworkScanner",
                 "object": true,
                 "qualifiedClassName": "NetworkScanner",
@@ -115,6 +145,36 @@
             }
         ],
         "inputFile": "ip.h",
+        "outputRevision": 68
+    },
+    {
+        "classes": [
+            {
+                "className": "DataHub",
+                "object": true,
+                "qualifiedClassName": "DataHub",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "ips",
+                                "type": "QStringList"
+                            }
+                        ],
+                        "name": "dataReceived",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "reciver.h",
         "outputRevision": 68
     },
     {
