@@ -47,7 +47,7 @@ QString NetworkScanner::getNetworkPrefix() {
                 
                 QString ipString = ip.toString();
                 
-                if (ipString.startsWith("192.168.")) {
+                if (ipString.startsWith("10.116.")) {
 
                     QStringList parts = ipString.split('.');
                     parts.removeLast();
@@ -150,6 +150,8 @@ QStringList NetworkScanner::scanNetwork(int number) {
     //         out << ip.toStdString() << endl;
     //     }
     // out.close();
+
+
 
     qDebug() << "delete";
 

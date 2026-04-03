@@ -131,7 +131,7 @@ int main(int argc, char *argv[]) {
 
     QStringList IPS;
     
-    UdpServer server(&IPS);
+    UdpServer server;
 
     server.startServer(1234);    
 
@@ -141,7 +141,7 @@ int main(int argc, char *argv[]) {
     });
 
     QObject::connect(&threadA, &QThread::finished, [&IPS, &server]() {
-        qDebug() << "Поток threadA завершён";
+        qDebug() << "поток завершен";
 
         qDebug() << IPS;
         server.Recive(IPS);

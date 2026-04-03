@@ -7,14 +7,19 @@
 #include <ip.h>
 
 
-UdpServer::UdpServer(QStringList *ipadresses = nullptr, QObject *parent): 
+UdpServer::UdpServer(QObject *parent): 
     QObject(parent)
 {
     udpSocket = new QUdpSocket(this);
 
-    ips = ipadresses;
+    // if (ipadresses != nullptr){
+    //     ips = ipadresses;
+    //     qDebug() << "Tets" << ips;
+    // }   
     
-    // qDebug() << ips;
+    ips;
+
+    // qDebug() << "IPS!" << *ips << "IPSADRESS" << ips;
 
     connect(udpSocket, &QUdpSocket::readyRead, 
             this, &UdpServer::readPendingDatagrams);
@@ -34,10 +39,13 @@ bool UdpServer::startServer(quint16 port)
 }
 
 void UdpServer::Recive(QStringList IpAdresses) {
-    ips = &IpAdresses;
+    ips = IpAdresses;
+
+    qDebug() << ips;
 }
 
-QStringList *UdpServer::Setup() {
+QStringList UdpServer::Setup() {
+
     return ips;
 }
 
@@ -52,18 +60,21 @@ void UdpServer::sayHello()
 
     data = clipboardText.toUtf8(); 
     
-    udpSocket->writeDatagram(data, QHostAddress::LocalHost, 1234);
+    qDebug() << ips;
+
+    // udpSocket->writeDatagram(data, QHostAddress::LocalHost, 1234);
 
     // for localhosts
     // for (QString ip : *Setup()) {
-        QHostAddress destinationAddress("192.168.1.1");
+
+    for (QString ip : ips) {
+        qDebug() << ip;   
+    
+        QHostAddress destinationAddress(ip);
         quint16 destinationPort = 1234;
 
         udpSocket -> writeDatagram(data, destinationAddress, destinationPort);
-    
-    // for (QString ip : *Setup()) {
-    //     qDebug() << ip << "\n";
-    // }
+    }
 
     // for all ips
 

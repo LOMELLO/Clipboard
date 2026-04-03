@@ -129,7 +129,7 @@ endif()
 
 if(APPLE)
     enable_language(OBJCXX)
-    target_sources(ClipboardApp PRIVATE windoweffects mac.mm)
+    target_sources(ClipboardApp PRIVATE windoweffects_mac.mm)
     target_link_libraries(ClipboardApp PRIVATE "-framework AppKit")
     set_target_properties(ClipboardApp PROPERTIES
         MACOSX_BUNDLE BUNDLE_IDENTIFIER "com.clipboard.app"
