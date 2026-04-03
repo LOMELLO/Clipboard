@@ -1,0 +1,30 @@
+{
+    "classes": [
+        {
+            "className": "ExampleThreads",
+            "object": true,
+            "qualifiedClassName": "ExampleThreads",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ips",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "name": "Data",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QThread"
+                }
+            ]
+        }
+    ],
+    "inputFile": "examplethreads.h",
+    "outputRevision": 68
+}

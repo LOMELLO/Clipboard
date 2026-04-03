@@ -293,7 +293,6 @@
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qarraydataops.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qarraydatapointer.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qatomic.h
- mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qatomic_cxx11.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbasicatomic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbindingstorage.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbytearray.h
@@ -313,7 +312,6 @@
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qdebug.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qflags.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qforeach.h
- mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qgenericatomic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qglobal.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qglobalstatic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qhash.h
@@ -376,9 +374,15 @@
  mdp:/usr/include/x86_64-linux-gnu/sys/select.h
  mdp:/usr/include/x86_64-linux-gnu/sys/syscall.h
  mdp:/usr/include/x86_64-linux-gnu/sys/types.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stdbool.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stddef.h
 /home/danil/Documents/Clipboard/examplethreads.h
  mmc:Q_OBJECT
  mdp:/home/danil/Documents/Clipboard/build/ClipboardApp_autogen/moc_predefs.h
@@ -668,7 +672,6 @@
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qarraydataops.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qarraydatapointer.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qatomic.h
- mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qatomic_cxx11.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbasicatomic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbindingstorage.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbytearray.h
@@ -688,7 +691,6 @@
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qelapsedtimer.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qflags.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qforeach.h
- mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qgenericatomic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qglobal.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qglobalstatic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qhashfunctions.h
@@ -734,9 +736,15 @@
  mdp:/usr/include/x86_64-linux-gnu/sys/select.h
  mdp:/usr/include/x86_64-linux-gnu/sys/syscall.h
  mdp:/usr/include/x86_64-linux-gnu/sys/types.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stdbool.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stddef.h
 /home/danil/Documents/Clipboard/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp
 /home/danil/Documents/Clipboard/WindowEffects.cpp
 /home/danil/Documents/Clipboard/examplethreads.cpp
@@ -1033,7 +1041,6 @@
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qarraydataops.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qarraydatapointer.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qatomic.h
- mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qatomic_cxx11.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbasicatomic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbindingstorage.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbytearray.h
@@ -1051,7 +1058,6 @@
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qdatastream.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qflags.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qforeach.h
- mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qgenericatomic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qglobal.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qglobalstatic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qhashfunctions.h
@@ -1096,9 +1102,15 @@
  mdp:/usr/include/x86_64-linux-gnu/sys/select.h
  mdp:/usr/include/x86_64-linux-gnu/sys/syscall.h
  mdp:/usr/include/x86_64-linux-gnu/sys/types.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stdbool.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stddef.h
 /home/danil/Documents/Clipboard/backend.h
  mmc:Q_OBJECT
  mdp:/home/danil/Documents/Clipboard/backend.h
@@ -1422,7 +1434,6 @@
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qarraydataops.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qarraydatapointer.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qatomic.h
- mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qatomic_cxx11.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbasicatomic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbasictimer.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbindingstorage.h
@@ -1453,7 +1464,6 @@
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qfileinfo.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qflags.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qforeach.h
- mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qgenericatomic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qglobal.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qglobalstatic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qhash.h
@@ -1548,9 +1558,15 @@
  mdp:/usr/include/x86_64-linux-gnu/sys/select.h
  mdp:/usr/include/x86_64-linux-gnu/sys/syscall.h
  mdp:/usr/include/x86_64-linux-gnu/sys/types.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stdbool.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stddef.h
 /home/danil/Documents/Clipboard/ip.h
  mmc:Q_OBJECT
  mdp:/home/danil/Documents/Clipboard/WindowEffects.h
@@ -1889,7 +1905,6 @@
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qarraydataops.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qarraydatapointer.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qatomic.h
- mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qatomic_cxx11.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbasicatomic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbasictimer.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbindingstorage.h
@@ -1922,7 +1937,6 @@
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qfileinfo.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qflags.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qforeach.h
- mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qgenericatomic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qglobal.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qglobalstatic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qhash.h
@@ -2079,10 +2093,16 @@
  mdp:/usr/include/x86_64-linux-gnu/sys/select.h
  mdp:/usr/include/x86_64-linux-gnu/sys/syscall.h
  mdp:/usr/include/x86_64-linux-gnu/sys/types.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/float.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/float.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stdbool.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stddef.h
 /home/danil/Documents/Clipboard/reciver.h
  mmc:Q_OBJECT
  mdp:/home/danil/Documents/Clipboard/build/ClipboardApp_autogen/moc_predefs.h
@@ -2372,7 +2392,6 @@
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qarraydataops.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qarraydatapointer.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qatomic.h
- mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qatomic_cxx11.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbasicatomic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbindingstorage.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qbytearray.h
@@ -2390,7 +2409,6 @@
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qdatastream.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qflags.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qforeach.h
- mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qgenericatomic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qglobal.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qglobalstatic.h
  mdp:/usr/include/x86_64-linux-gnu/qt6/QtCore/qhashfunctions.h
@@ -2435,7 +2453,13 @@
  mdp:/usr/include/x86_64-linux-gnu/sys/select.h
  mdp:/usr/include/x86_64-linux-gnu/sys/syscall.h
  mdp:/usr/include/x86_64-linux-gnu/sys/types.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h
- mdp:/usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stdbool.h
+ mdp:/usr/lib/llvm-18/lib/clang/18/include/stddef.h
 /home/danil/Documents/Clipboard/backend.cpp

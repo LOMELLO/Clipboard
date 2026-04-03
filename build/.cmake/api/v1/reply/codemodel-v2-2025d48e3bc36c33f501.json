@@ -1,0 +1,150 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ClipboardApp",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ClipboardApp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ClipboardApp-Debug-cf228f1bb7c57c62228f.json",
+					"name" : "ClipboardApp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ClipboardApp_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ClipboardApp_autogen-Debug-1dd94902b0283d9bdf87.json",
+					"name" : "ClipboardApp_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ClipboardApp_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ClipboardApp_autogen_timestamp_deps-Debug-af05716bc5a2e10dffc6.json",
+					"name" : "ClipboardApp_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ClipboardApp_other_files::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ClipboardApp_other_files-Debug-7e9c0f9f59553008d475.json",
+					"name" : "ClipboardApp_other_files",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ClipboardApp_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ClipboardApp_qmllint-Debug-a0787ceccf24574aa283.json",
+					"name" : "ClipboardApp_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ClipboardApp_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ClipboardApp_qmllint_json-Debug-88787823f09fa898ae53.json",
+					"name" : "ClipboardApp_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ClipboardApp_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ClipboardApp_qmltyperegistration-Debug-852f227a016a90e35687.json",
+					"name" : "ClipboardApp_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ClipboardApp_tooling::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ClipboardApp_tooling-Debug-ef93aa0b24ddfb252a50.json",
+					"name" : "ClipboardApp_tooling",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-d5ec0701644ae011b4fa.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-0c99372b2edf25e07aa7.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-f1436f7897bffae110fa.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/danil/Documents/Clipboard/build",
+		"source" : "/home/danil/Documents/Clipboard"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
