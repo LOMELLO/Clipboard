@@ -5,21 +5,21 @@
 #include <QtCore/qstring.h>
 
 namespace QmlCacheGeneratedCode {
-namespace _0x5f_Clipboard_main_qml { 
+namespace _0x5f_Clipboard_ui_main_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _0x5f_Clipboard_settings_qml { 
+namespace _0x5f_Clipboard_ui_settings_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _0x5f_Clipboard_MyButton_qml { 
+namespace _0x5f_Clipboard_ui_components_MyButton_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
@@ -40,9 +40,9 @@ Q_GLOBAL_STATIC(Registry, unitRegistry)
 
 
 Registry::Registry() {
-    resourcePathToCachedUnit.insert(QStringLiteral("/Clipboard/main.qml"), &QmlCacheGeneratedCode::_0x5f_Clipboard_main_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/Clipboard/settings.qml"), &QmlCacheGeneratedCode::_0x5f_Clipboard_settings_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/Clipboard/MyButton.qml"), &QmlCacheGeneratedCode::_0x5f_Clipboard_MyButton_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/Clipboard/ui/main.qml"), &QmlCacheGeneratedCode::_0x5f_Clipboard_ui_main_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/Clipboard/ui/settings.qml"), &QmlCacheGeneratedCode::_0x5f_Clipboard_ui_settings_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/Clipboard/ui/components/MyButton.qml"), &QmlCacheGeneratedCode::_0x5f_Clipboard_ui_components_MyButton_qml::unit);
     QQmlPrivate::RegisterQmlUnitCacheHook registration;
     registration.structVersion = 0;
     registration.lookupCachedQmlUnit = &lookupCachedUnit;

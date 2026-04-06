@@ -454,7 +454,7 @@ CMakeFiles/ClipboardApp.dir/main.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QDateTime \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qdatetime.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qcalendar.h \
- /home/danil/Documents/Clipboard/WindowEffects.h \
+ /home/danil/Documents/Clipboard/backend/window_effects/WindowEffects.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QObject /usr/include/unistd.h \
  /usr/include/x86_64-linux-gnu/bits/posix_opt.h \
  /usr/include/x86_64-linux-gnu/bits/environments.h \
@@ -463,7 +463,7 @@ CMakeFiles/ClipboardApp.dir/main.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/getopt_core.h \
  /usr/include/x86_64-linux-gnu/bits/unistd_ext.h \
  /usr/include/linux/close_range.h \
- /home/danil/Documents/Clipboard/backend.h \
+ /home/danil/Documents/Clipboard/backend/backend.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QTimer \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qtimer.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qbasictimer.h \
@@ -484,13 +484,14 @@ CMakeFiles/ClipboardApp.dir/main.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qfileinfo.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QStandardPaths \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qstandardpaths.h \
- /home/danil/Documents/Clipboard/server.h \
+ /home/danil/Documents/Clipboard/backend/server.h \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/QUdpSocket \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/qudpsocket.h \
- /home/danil/Documents/Clipboard/server.h \
- /home/danil/Documents/Clipboard/ip.h \
- /home/danil/Documents/Clipboard/examplethreads.h \
- /home/danil/Documents/Clipboard/reciver.h \
+ /home/danil/Documents/Clipboard/backend/ip.h \
+ /home/danil/Documents/Clipboard/backend/backend.h \
+ /home/danil/Documents/Clipboard/backend/server.h \
+ /home/danil/Documents/Clipboard/backend/examplethreads.h \
+ /home/danil/Documents/Clipboard/backend/reciver.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QStringList \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qstringlist.h \
  /usr/include/c++/13/fstream \

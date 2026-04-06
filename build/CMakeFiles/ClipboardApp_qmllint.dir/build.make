@@ -67,10 +67,10 @@ include CMakeFiles/ClipboardApp_qmllint.dir/compiler_depend.make
 include CMakeFiles/ClipboardApp_qmllint.dir/progress.make
 
 CMakeFiles/ClipboardApp_qmllint: /usr/lib/qt6/bin/qmllint
-CMakeFiles/ClipboardApp_qmllint: /home/danil/Documents/Clipboard/main.qml
-CMakeFiles/ClipboardApp_qmllint: /home/danil/Documents/Clipboard/settings.qml
-CMakeFiles/ClipboardApp_qmllint: /home/danil/Documents/Clipboard/MyButton.qml
-	cd /home/danil/Documents/Clipboard && /usr/lib/qt6/bin/qmllint --bare -I /home/danil/Documents/Clipboard/build -I /usr/lib/x86_64-linux-gnu/qt6/qml --resource /home/danil/Documents/Clipboard/build/.rcc/qmake_Clipboard.qrc --resource /home/danil/Documents/Clipboard/build/.rcc/ClipboardApp_raw_qml_0.qrc /home/danil/Documents/Clipboard/main.qml /home/danil/Documents/Clipboard/settings.qml /home/danil/Documents/Clipboard/MyButton.qml
+CMakeFiles/ClipboardApp_qmllint: /home/danil/Documents/Clipboard/ui/main.qml
+CMakeFiles/ClipboardApp_qmllint: /home/danil/Documents/Clipboard/ui/settings.qml
+CMakeFiles/ClipboardApp_qmllint: /home/danil/Documents/Clipboard/ui/components/MyButton.qml
+	cd /home/danil/Documents/Clipboard && /usr/lib/qt6/bin/qmllint --bare -I /home/danil/Documents/Clipboard/build -I /usr/lib/x86_64-linux-gnu/qt6/qml --resource /home/danil/Documents/Clipboard/build/.rcc/qmake_Clipboard.qrc --resource /home/danil/Documents/Clipboard/build/.rcc/ClipboardApp_raw_qml_0.qrc /home/danil/Documents/Clipboard/ui/main.qml /home/danil/Documents/Clipboard/ui/settings.qml /home/danil/Documents/Clipboard/ui/components/MyButton.qml
 
 ClipboardApp_qmllint: CMakeFiles/ClipboardApp_qmllint
 ClipboardApp_qmllint: CMakeFiles/ClipboardApp_qmllint.dir/build.make

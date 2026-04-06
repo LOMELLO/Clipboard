@@ -1,3 +1,3 @@
-/Clipboard/main.qml
-/Clipboard/settings.qml
-/Clipboard/MyButton.qml
+/Clipboard/ui/main.qml
+/Clipboard/ui/settings.qml
+/Clipboard/ui/components/MyButton.qml

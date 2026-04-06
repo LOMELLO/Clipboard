@@ -296,101 +296,173 @@ ClipboardApp_autogen/mocs_compilation.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/ClipboardApp_autogen/mocs_compilation.cpp.s
 .PHONY : ClipboardApp_autogen/mocs_compilation.cpp.s
 
-WindowEffects.o: WindowEffects.cpp.o
-.PHONY : WindowEffects.o
+backend/backend.o: backend/backend.cpp.o
+.PHONY : backend/backend.o
 
 # target to build an object file
-WindowEffects.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/WindowEffects.cpp.o
-.PHONY : WindowEffects.cpp.o
+backend/backend.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/backend.cpp.o
+.PHONY : backend/backend.cpp.o
 
-WindowEffects.i: WindowEffects.cpp.i
-.PHONY : WindowEffects.i
+backend/backend.i: backend/backend.cpp.i
+.PHONY : backend/backend.i
 
 # target to preprocess a source file
-WindowEffects.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/WindowEffects.cpp.i
-.PHONY : WindowEffects.cpp.i
+backend/backend.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/backend.cpp.i
+.PHONY : backend/backend.cpp.i
 
-WindowEffects.s: WindowEffects.cpp.s
-.PHONY : WindowEffects.s
+backend/backend.s: backend/backend.cpp.s
+.PHONY : backend/backend.s
 
 # target to generate assembly for a file
-WindowEffects.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/WindowEffects.cpp.s
-.PHONY : WindowEffects.cpp.s
+backend/backend.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/backend.cpp.s
+.PHONY : backend/backend.cpp.s
 
-backend.o: backend.cpp.o
-.PHONY : backend.o
+backend/examplethreads.o: backend/examplethreads.cpp.o
+.PHONY : backend/examplethreads.o
 
 # target to build an object file
-backend.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend.cpp.o
-.PHONY : backend.cpp.o
+backend/examplethreads.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/examplethreads.cpp.o
+.PHONY : backend/examplethreads.cpp.o
 
-backend.i: backend.cpp.i
-.PHONY : backend.i
+backend/examplethreads.i: backend/examplethreads.cpp.i
+.PHONY : backend/examplethreads.i
 
 # target to preprocess a source file
-backend.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend.cpp.i
-.PHONY : backend.cpp.i
+backend/examplethreads.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/examplethreads.cpp.i
+.PHONY : backend/examplethreads.cpp.i
 
-backend.s: backend.cpp.s
-.PHONY : backend.s
+backend/examplethreads.s: backend/examplethreads.cpp.s
+.PHONY : backend/examplethreads.s
 
 # target to generate assembly for a file
-backend.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend.cpp.s
-.PHONY : backend.cpp.s
+backend/examplethreads.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/examplethreads.cpp.s
+.PHONY : backend/examplethreads.cpp.s
 
-build/.rcc/qmlcache/ClipboardApp_MyButton_qml.o: build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.o
-.PHONY : build/.rcc/qmlcache/ClipboardApp_MyButton_qml.o
+backend/ip.o: backend/ip.cpp.o
+.PHONY : backend/ip.o
 
 # target to build an object file
-build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.o
-.PHONY : build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.o
+backend/ip.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/ip.cpp.o
+.PHONY : backend/ip.cpp.o
 
-build/.rcc/qmlcache/ClipboardApp_MyButton_qml.i: build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.i
-.PHONY : build/.rcc/qmlcache/ClipboardApp_MyButton_qml.i
+backend/ip.i: backend/ip.cpp.i
+.PHONY : backend/ip.i
 
 # target to preprocess a source file
-build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.i
-.PHONY : build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.i
+backend/ip.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/ip.cpp.i
+.PHONY : backend/ip.cpp.i
 
-build/.rcc/qmlcache/ClipboardApp_MyButton_qml.s: build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.s
-.PHONY : build/.rcc/qmlcache/ClipboardApp_MyButton_qml.s
+backend/ip.s: backend/ip.cpp.s
+.PHONY : backend/ip.s
 
 # target to generate assembly for a file
-build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.s
-.PHONY : build/.rcc/qmlcache/ClipboardApp_MyButton_qml.cpp.s
+backend/ip.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/ip.cpp.s
+.PHONY : backend/ip.cpp.s
 
-build/.rcc/qmlcache/ClipboardApp_main_qml.o: build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.o
-.PHONY : build/.rcc/qmlcache/ClipboardApp_main_qml.o
+backend/reciver.o: backend/reciver.cpp.o
+.PHONY : backend/reciver.o
 
 # target to build an object file
-build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.o
-.PHONY : build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.o
+backend/reciver.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/reciver.cpp.o
+.PHONY : backend/reciver.cpp.o
 
-build/.rcc/qmlcache/ClipboardApp_main_qml.i: build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.i
-.PHONY : build/.rcc/qmlcache/ClipboardApp_main_qml.i
+backend/reciver.i: backend/reciver.cpp.i
+.PHONY : backend/reciver.i
 
 # target to preprocess a source file
-build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.i
-.PHONY : build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.i
+backend/reciver.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/reciver.cpp.i
+.PHONY : backend/reciver.cpp.i
 
-build/.rcc/qmlcache/ClipboardApp_main_qml.s: build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.s
-.PHONY : build/.rcc/qmlcache/ClipboardApp_main_qml.s
+backend/reciver.s: backend/reciver.cpp.s
+.PHONY : backend/reciver.s
 
 # target to generate assembly for a file
-build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.s
-.PHONY : build/.rcc/qmlcache/ClipboardApp_main_qml.cpp.s
+backend/reciver.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/reciver.cpp.s
+.PHONY : backend/reciver.cpp.s
+
+backend/serv.o: backend/serv.cpp.o
+.PHONY : backend/serv.o
+
+# target to build an object file
+backend/serv.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/serv.cpp.o
+.PHONY : backend/serv.cpp.o
+
+backend/serv.i: backend/serv.cpp.i
+.PHONY : backend/serv.i
+
+# target to preprocess a source file
+backend/serv.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/serv.cpp.i
+.PHONY : backend/serv.cpp.i
+
+backend/serv.s: backend/serv.cpp.s
+.PHONY : backend/serv.s
+
+# target to generate assembly for a file
+backend/serv.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/serv.cpp.s
+.PHONY : backend/serv.cpp.s
+
+backend/socket.o: backend/socket.cpp.o
+.PHONY : backend/socket.o
+
+# target to build an object file
+backend/socket.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/socket.cpp.o
+.PHONY : backend/socket.cpp.o
+
+backend/socket.i: backend/socket.cpp.i
+.PHONY : backend/socket.i
+
+# target to preprocess a source file
+backend/socket.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/socket.cpp.i
+.PHONY : backend/socket.cpp.i
+
+backend/socket.s: backend/socket.cpp.s
+.PHONY : backend/socket.s
+
+# target to generate assembly for a file
+backend/socket.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/socket.cpp.s
+.PHONY : backend/socket.cpp.s
+
+backend/window_effects/WindowEffects.o: backend/window_effects/WindowEffects.cpp.o
+.PHONY : backend/window_effects/WindowEffects.o
+
+# target to build an object file
+backend/window_effects/WindowEffects.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/window_effects/WindowEffects.cpp.o
+.PHONY : backend/window_effects/WindowEffects.cpp.o
+
+backend/window_effects/WindowEffects.i: backend/window_effects/WindowEffects.cpp.i
+.PHONY : backend/window_effects/WindowEffects.i
+
+# target to preprocess a source file
+backend/window_effects/WindowEffects.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/window_effects/WindowEffects.cpp.i
+.PHONY : backend/window_effects/WindowEffects.cpp.i
+
+backend/window_effects/WindowEffects.s: backend/window_effects/WindowEffects.cpp.s
+.PHONY : backend/window_effects/WindowEffects.s
+
+# target to generate assembly for a file
+backend/window_effects/WindowEffects.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/backend/window_effects/WindowEffects.cpp.s
+.PHONY : backend/window_effects/WindowEffects.cpp.s
 
 build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.o: build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.o
 .PHONY : build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.o
@@ -416,29 +488,77 @@ build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.s
 .PHONY : build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp.s
 
-build/.rcc/qmlcache/ClipboardApp_settings_qml.o: build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.o
-.PHONY : build/.rcc/qmlcache/ClipboardApp_settings_qml.o
+build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.o: build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.o
 
 # target to build an object file
-build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.o
-.PHONY : build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.o
+build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.cpp.o
 
-build/.rcc/qmlcache/ClipboardApp_settings_qml.i: build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.i
-.PHONY : build/.rcc/qmlcache/ClipboardApp_settings_qml.i
+build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.i: build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.i
 
 # target to preprocess a source file
-build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.i
-.PHONY : build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.i
+build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.cpp.i
 
-build/.rcc/qmlcache/ClipboardApp_settings_qml.s: build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.s
-.PHONY : build/.rcc/qmlcache/ClipboardApp_settings_qml.s
+build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.s: build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.s
 
 # target to generate assembly for a file
-build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.s
-.PHONY : build/.rcc/qmlcache/ClipboardApp_settings_qml.cpp.s
+build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.cpp.s
+
+build/.rcc/qmlcache/ClipboardApp_ui/main_qml.o: build/.rcc/qmlcache/ClipboardApp_ui/main_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/main_qml.o
+
+# target to build an object file
+build/.rcc/qmlcache/ClipboardApp_ui/main_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_ui/main_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/main_qml.cpp.o
+
+build/.rcc/qmlcache/ClipboardApp_ui/main_qml.i: build/.rcc/qmlcache/ClipboardApp_ui/main_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/main_qml.i
+
+# target to preprocess a source file
+build/.rcc/qmlcache/ClipboardApp_ui/main_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_ui/main_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/main_qml.cpp.i
+
+build/.rcc/qmlcache/ClipboardApp_ui/main_qml.s: build/.rcc/qmlcache/ClipboardApp_ui/main_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/main_qml.s
+
+# target to generate assembly for a file
+build/.rcc/qmlcache/ClipboardApp_ui/main_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_ui/main_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/main_qml.cpp.s
+
+build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.o: build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.o
+
+# target to build an object file
+build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.cpp.o
+
+build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.i: build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.i
+
+# target to preprocess a source file
+build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.cpp.i
+
+build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.s: build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.s
+
+# target to generate assembly for a file
+build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.cpp.s
 
 build/.rcc/qrc_ClipboardApp_raw_qml_0.o: build/.rcc/qrc_ClipboardApp_raw_qml_0.cpp.o
 .PHONY : build/.rcc/qrc_ClipboardApp_raw_qml_0.o
@@ -512,54 +632,6 @@ clipboardapp_qmltyperegistrations.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/clipboardapp_qmltyperegistrations.cpp.s
 .PHONY : clipboardapp_qmltyperegistrations.cpp.s
 
-examplethreads.o: examplethreads.cpp.o
-.PHONY : examplethreads.o
-
-# target to build an object file
-examplethreads.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/examplethreads.cpp.o
-.PHONY : examplethreads.cpp.o
-
-examplethreads.i: examplethreads.cpp.i
-.PHONY : examplethreads.i
-
-# target to preprocess a source file
-examplethreads.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/examplethreads.cpp.i
-.PHONY : examplethreads.cpp.i
-
-examplethreads.s: examplethreads.cpp.s
-.PHONY : examplethreads.s
-
-# target to generate assembly for a file
-examplethreads.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/examplethreads.cpp.s
-.PHONY : examplethreads.cpp.s
-
-ip.o: ip.cpp.o
-.PHONY : ip.o
-
-# target to build an object file
-ip.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/ip.cpp.o
-.PHONY : ip.cpp.o
-
-ip.i: ip.cpp.i
-.PHONY : ip.i
-
-# target to preprocess a source file
-ip.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/ip.cpp.i
-.PHONY : ip.cpp.i
-
-ip.s: ip.cpp.s
-.PHONY : ip.s
-
-# target to generate assembly for a file
-ip.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/ip.cpp.s
-.PHONY : ip.cpp.s
-
 main.o: main.cpp.o
 .PHONY : main.o
 
@@ -584,78 +656,6 @@ main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/main.cpp.s
 .PHONY : main.cpp.s
 
-reciver.o: reciver.cpp.o
-.PHONY : reciver.o
-
-# target to build an object file
-reciver.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/reciver.cpp.o
-.PHONY : reciver.cpp.o
-
-reciver.i: reciver.cpp.i
-.PHONY : reciver.i
-
-# target to preprocess a source file
-reciver.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/reciver.cpp.i
-.PHONY : reciver.cpp.i
-
-reciver.s: reciver.cpp.s
-.PHONY : reciver.s
-
-# target to generate assembly for a file
-reciver.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/reciver.cpp.s
-.PHONY : reciver.cpp.s
-
-serv.o: serv.cpp.o
-.PHONY : serv.o
-
-# target to build an object file
-serv.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/serv.cpp.o
-.PHONY : serv.cpp.o
-
-serv.i: serv.cpp.i
-.PHONY : serv.i
-
-# target to preprocess a source file
-serv.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/serv.cpp.i
-.PHONY : serv.cpp.i
-
-serv.s: serv.cpp.s
-.PHONY : serv.s
-
-# target to generate assembly for a file
-serv.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/serv.cpp.s
-.PHONY : serv.cpp.s
-
-socket.o: socket.cpp.o
-.PHONY : socket.o
-
-# target to build an object file
-socket.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/socket.cpp.o
-.PHONY : socket.cpp.o
-
-socket.i: socket.cpp.i
-.PHONY : socket.i
-
-# target to preprocess a source file
-socket.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/socket.cpp.i
-.PHONY : socket.cpp.i
-
-socket.s: socket.cpp.s
-.PHONY : socket.s
-
-# target to generate assembly for a file
-socket.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ClipboardApp.dir/build.make CMakeFiles/ClipboardApp.dir/socket.cpp.s
-.PHONY : socket.cpp.s
-
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -679,24 +679,39 @@ help:
 	@echo "... ClipboardApp_autogen/mocs_compilation.o"
 	@echo "... ClipboardApp_autogen/mocs_compilation.i"
 	@echo "... ClipboardApp_autogen/mocs_compilation.s"
-	@echo "... WindowEffects.o"
-	@echo "... WindowEffects.i"
-	@echo "... WindowEffects.s"
-	@echo "... backend.o"
-	@echo "... backend.i"
-	@echo "... backend.s"
-	@echo "... build/.rcc/qmlcache/ClipboardApp_MyButton_qml.o"
-	@echo "... build/.rcc/qmlcache/ClipboardApp_MyButton_qml.i"
-	@echo "... build/.rcc/qmlcache/ClipboardApp_MyButton_qml.s"
-	@echo "... build/.rcc/qmlcache/ClipboardApp_main_qml.o"
-	@echo "... build/.rcc/qmlcache/ClipboardApp_main_qml.i"
-	@echo "... build/.rcc/qmlcache/ClipboardApp_main_qml.s"
+	@echo "... backend/backend.o"
+	@echo "... backend/backend.i"
+	@echo "... backend/backend.s"
+	@echo "... backend/examplethreads.o"
+	@echo "... backend/examplethreads.i"
+	@echo "... backend/examplethreads.s"
+	@echo "... backend/ip.o"
+	@echo "... backend/ip.i"
+	@echo "... backend/ip.s"
+	@echo "... backend/reciver.o"
+	@echo "... backend/reciver.i"
+	@echo "... backend/reciver.s"
+	@echo "... backend/serv.o"
+	@echo "... backend/serv.i"
+	@echo "... backend/serv.s"
+	@echo "... backend/socket.o"
+	@echo "... backend/socket.i"
+	@echo "... backend/socket.s"
+	@echo "... backend/window_effects/WindowEffects.o"
+	@echo "... backend/window_effects/WindowEffects.i"
+	@echo "... backend/window_effects/WindowEffects.s"
 	@echo "... build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.o"
 	@echo "... build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.i"
 	@echo "... build/.rcc/qmlcache/ClipboardApp_qmlcache_loader.s"
-	@echo "... build/.rcc/qmlcache/ClipboardApp_settings_qml.o"
-	@echo "... build/.rcc/qmlcache/ClipboardApp_settings_qml.i"
-	@echo "... build/.rcc/qmlcache/ClipboardApp_settings_qml.s"
+	@echo "... build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.o"
+	@echo "... build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.i"
+	@echo "... build/.rcc/qmlcache/ClipboardApp_ui/components/MyButton_qml.s"
+	@echo "... build/.rcc/qmlcache/ClipboardApp_ui/main_qml.o"
+	@echo "... build/.rcc/qmlcache/ClipboardApp_ui/main_qml.i"
+	@echo "... build/.rcc/qmlcache/ClipboardApp_ui/main_qml.s"
+	@echo "... build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.o"
+	@echo "... build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.i"
+	@echo "... build/.rcc/qmlcache/ClipboardApp_ui/settings_qml.s"
 	@echo "... build/.rcc/qrc_ClipboardApp_raw_qml_0.o"
 	@echo "... build/.rcc/qrc_ClipboardApp_raw_qml_0.i"
 	@echo "... build/.rcc/qrc_ClipboardApp_raw_qml_0.s"
@@ -706,24 +721,9 @@ help:
 	@echo "... clipboardapp_qmltyperegistrations.o"
 	@echo "... clipboardapp_qmltyperegistrations.i"
 	@echo "... clipboardapp_qmltyperegistrations.s"
-	@echo "... examplethreads.o"
-	@echo "... examplethreads.i"
-	@echo "... examplethreads.s"
-	@echo "... ip.o"
-	@echo "... ip.i"
-	@echo "... ip.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
-	@echo "... reciver.o"
-	@echo "... reciver.i"
-	@echo "... reciver.s"
-	@echo "... serv.o"
-	@echo "... serv.i"
-	@echo "... serv.s"
-	@echo "... socket.o"
-	@echo "... socket.i"
-	@echo "... socket.s"
 .PHONY : help
 
 

@@ -1,7 +1,7 @@
 CMakeFiles/ClipboardApp.dir/ClipboardApp_autogen/mocs_compilation.cpp.o: \
  /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/mocs_compilation.cpp \
  /usr/include/stdc-predef.h \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/moc_WindowEffects.cpp \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/FVSNT77ZGO/moc_backend.cpp \
  /usr/include/c++/13/memory /usr/include/c++/13/bits/memoryfwd.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -116,7 +116,7 @@ CMakeFiles/ClipboardApp.dir/ClipboardApp_autogen/mocs_compilation.cpp.o: \
  /usr/include/c++/13/backward/auto_ptr.h \
  /usr/include/c++/13/pstl/glue_memory_defs.h \
  /usr/include/c++/13/pstl/execution_defs.h \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../WindowEffects.h \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/FVSNT77ZGO/../../../backend/backend.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QObject \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qobject.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qobjectdefs.h \
@@ -285,8 +285,6 @@ CMakeFiles/ClipboardApp.dir/ClipboardApp_autogen/mocs_compilation.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qbindingstorage.h \
  /usr/include/c++/13/chrono /usr/include/c++/13/bits/chrono.h \
  /usr/include/c++/13/ratio /usr/include/c++/13/ctime \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/moc_backend.cpp \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../backend.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QTimer \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qtimer.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qbasictimer.h \
@@ -385,7 +383,7 @@ CMakeFiles/ClipboardApp.dir/ClipboardApp_autogen/mocs_compilation.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qstandardpaths.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QDateTime \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qdatetime.h \
- /home/danil/Documents/Clipboard/server.h \
+ /home/danil/Documents/Clipboard/backend/server.h \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/QUdpSocket \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/qudpsocket.h \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/qtnetworkglobal.h \
@@ -393,8 +391,8 @@ CMakeFiles/ClipboardApp.dir/ClipboardApp_autogen/mocs_compilation.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/qtnetworkexports.h \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/qabstractsocket.h \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/qhostaddress.h \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/moc_examplethreads.cpp \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../examplethreads.h \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/FVSNT77ZGO/moc_examplethreads.cpp \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/FVSNT77ZGO/../../../backend/examplethreads.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QThread \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qthread.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qdeadlinetimer.h \
@@ -405,8 +403,8 @@ CMakeFiles/ClipboardApp.dir/ClipboardApp_autogen/mocs_compilation.cpp.o: \
  /usr/include/c++/13/condition_variable \
  /usr/include/c++/13/bits/atomic_futex.h \
  /usr/include/c++/13/bits/std_thread.h \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/moc_ip.cpp \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../ip.h \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/FVSNT77ZGO/moc_ip.cpp \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/FVSNT77ZGO/../../../backend/ip.h \
  /usr/include/x86_64-linux-gnu/qt6/QtQml/QQmlApplicationEngine \
  /usr/include/x86_64-linux-gnu/qt6/QtQml/qqmlapplicationengine.h \
  /usr/include/x86_64-linux-gnu/qt6/QtQml/qqmlengine.h \
@@ -491,7 +489,7 @@ CMakeFiles/ClipboardApp.dir/ClipboardApp_autogen/mocs_compilation.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qregularexpression.h \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/QNetworkInterface \
  /usr/include/x86_64-linux-gnu/qt6/QtNetwork/qnetworkinterface.h \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../WindowEffects.h \
+ /home/danil/Documents/Clipboard/backend/window_effects/WindowEffects.h \
  /usr/include/unistd.h /usr/include/x86_64-linux-gnu/bits/posix_opt.h \
  /usr/include/x86_64-linux-gnu/bits/environments.h \
  /usr/include/x86_64-linux-gnu/bits/confname.h \
@@ -499,11 +497,13 @@ CMakeFiles/ClipboardApp.dir/ClipboardApp_autogen/mocs_compilation.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/getopt_core.h \
  /usr/include/x86_64-linux-gnu/bits/unistd_ext.h \
  /usr/include/linux/close_range.h \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../backend.h \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../server.h \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/moc_reciver.cpp \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../reciver.h \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/FVSNT77ZGO/../../../backend/backend.h \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/FVSNT77ZGO/../../../backend/server.h \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/FVSNT77ZGO/moc_reciver.cpp \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/FVSNT77ZGO/../../../backend/reciver.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QStringList \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qstringlist.h \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/moc_server.cpp \
- /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/EWIEGA46WW/../../../server.h
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/FVSNT77ZGO/moc_server.cpp \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/FVSNT77ZGO/../../../backend/server.h \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/LXZCOWZB6T/moc_WindowEffects.cpp \
+ /home/danil/Documents/Clipboard/build/ClipboardApp_autogen/LXZCOWZB6T/../../../backend/window_effects/WindowEffects.h

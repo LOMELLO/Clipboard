@@ -1,5 +1,5 @@
 module Clipboard
 typeinfo ClipboardApp.qmltypes
 prefer :/Clipboard/
-MyButton 1.0 MyButton.qml
+MyButton 1.0 ui/components/MyButton.qml
 

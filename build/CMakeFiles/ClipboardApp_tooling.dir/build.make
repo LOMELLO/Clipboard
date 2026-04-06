@@ -66,21 +66,21 @@ include CMakeFiles/ClipboardApp_tooling.dir/compiler_depend.make
 # Include the progress variables for this target.
 include CMakeFiles/ClipboardApp_tooling.dir/progress.make
 
-Clipboard/main.qml: /home/danil/Documents/Clipboard/main.qml
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Clipboard/main.qml"
-	cd /home/danil/Documents/Clipboard && /usr/bin/cmake -E copy /home/danil/Documents/Clipboard/main.qml /home/danil/Documents/Clipboard/build/Clipboard/main.qml
+Clipboard/ui/main.qml: /home/danil/Documents/Clipboard/ui/main.qml
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Clipboard/ui/main.qml"
+	cd /home/danil/Documents/Clipboard && /usr/bin/cmake -E copy /home/danil/Documents/Clipboard/ui/main.qml /home/danil/Documents/Clipboard/build/Clipboard/ui/main.qml
 
-Clipboard/settings.qml: /home/danil/Documents/Clipboard/settings.qml
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Generating Clipboard/settings.qml"
-	cd /home/danil/Documents/Clipboard && /usr/bin/cmake -E copy /home/danil/Documents/Clipboard/settings.qml /home/danil/Documents/Clipboard/build/Clipboard/settings.qml
+Clipboard/ui/settings.qml: /home/danil/Documents/Clipboard/ui/settings.qml
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Generating Clipboard/ui/settings.qml"
+	cd /home/danil/Documents/Clipboard && /usr/bin/cmake -E copy /home/danil/Documents/Clipboard/ui/settings.qml /home/danil/Documents/Clipboard/build/Clipboard/ui/settings.qml
 
-Clipboard/MyButton.qml: /home/danil/Documents/Clipboard/MyButton.qml
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Generating Clipboard/MyButton.qml"
-	cd /home/danil/Documents/Clipboard && /usr/bin/cmake -E copy /home/danil/Documents/Clipboard/MyButton.qml /home/danil/Documents/Clipboard/build/Clipboard/MyButton.qml
+Clipboard/ui/components/MyButton.qml: /home/danil/Documents/Clipboard/ui/components/MyButton.qml
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/danil/Documents/Clipboard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Generating Clipboard/ui/components/MyButton.qml"
+	cd /home/danil/Documents/Clipboard && /usr/bin/cmake -E copy /home/danil/Documents/Clipboard/ui/components/MyButton.qml /home/danil/Documents/Clipboard/build/Clipboard/ui/components/MyButton.qml
 
-ClipboardApp_tooling: Clipboard/MyButton.qml
-ClipboardApp_tooling: Clipboard/main.qml
-ClipboardApp_tooling: Clipboard/settings.qml
+ClipboardApp_tooling: Clipboard/ui/components/MyButton.qml
+ClipboardApp_tooling: Clipboard/ui/main.qml
+ClipboardApp_tooling: Clipboard/ui/settings.qml
 ClipboardApp_tooling: CMakeFiles/ClipboardApp_tooling.dir/build.make
 .PHONY : ClipboardApp_tooling
 

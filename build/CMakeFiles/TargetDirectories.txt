@@ -1,4 +1,5 @@
 /home/danil/Documents/Clipboard/build/CMakeFiles/ClipboardApp.dir
+/home/danil/Documents/Clipboard/build/CMakeFiles/ClipboardApp_automoc_json_extraction.dir
 /home/danil/Documents/Clipboard/build/CMakeFiles/ClipboardApp_qmltyperegistration.dir
 /home/danil/Documents/Clipboard/build/CMakeFiles/all_qmltyperegistrations.dir
 /home/danil/Documents/Clipboard/build/CMakeFiles/ClipboardApp_other_files.dir

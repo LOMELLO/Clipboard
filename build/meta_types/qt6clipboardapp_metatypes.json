@@ -2,36 +2,6 @@
     {
         "classes": [
             {
-                "className": "WindowEffects",
-                "methods": [
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "rootObject",
-                                "type": "QObject*"
-                            }
-                        ],
-                        "name": "applyEffects",
-                        "returnType": "void"
-                    }
-                ],
-                "object": true,
-                "qualifiedClassName": "WindowEffects",
-                "superClasses": [
-                    {
-                        "access": "public",
-                        "name": "QObject"
-                    }
-                ]
-            }
-        ],
-        "inputFile": "WindowEffects.h",
-        "outputRevision": 68
-    },
-    {
-        "classes": [
-            {
                 "className": "Backend",
                 "methods": [
                     {
@@ -199,6 +169,36 @@
             }
         ],
         "inputFile": "server.h",
+        "outputRevision": 68
+    },
+    {
+        "classes": [
+            {
+                "className": "WindowEffects",
+                "methods": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "rootObject",
+                                "type": "QObject*"
+                            }
+                        ],
+                        "name": "applyEffects",
+                        "returnType": "void"
+                    }
+                ],
+                "object": true,
+                "qualifiedClassName": "WindowEffects",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "WindowEffects.h",
         "outputRevision": 68
     }
 ]

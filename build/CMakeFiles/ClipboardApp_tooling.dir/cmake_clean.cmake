@@ -1,7 +1,7 @@
 file(REMOVE_RECURSE
-  "Clipboard/MyButton.qml"
-  "Clipboard/main.qml"
-  "Clipboard/settings.qml"
+  "Clipboard/ui/components/MyButton.qml"
+  "Clipboard/ui/main.qml"
+  "Clipboard/ui/settings.qml"
 )
 
 # Per-language clean rules from dependency scanning.
