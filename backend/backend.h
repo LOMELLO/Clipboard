@@ -41,6 +41,7 @@ public:
     Q_INVOKABLE void clearHistory();
     Q_INVOKABLE QPoint getGlobalMousePos();
     QString generateHash(const QMimeData *mimeData);
+    void processMimeData(const QMimeData *mimeData);
 
 private:
     QVariantList m_history;

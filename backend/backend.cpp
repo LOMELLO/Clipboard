@@ -1,9 +1,46 @@
 #include "backend.h"
 
+#include <QBuffer>
+
+#ifdef Q_OS_ANDROID
+#include <QJniObject>
+#include <QtCore/qnativeinterface.h>
+#include <jni.h>
+
+static Backend *s_backendInstance = nullptr;
+
+static void notifyClipboardServiceQtStarted()
+{
+    QJniObject context = QNativeInterface::QAndroidApplication::context();
+    if (!context.isValid()) {
+        return;
+    }
+
+    QJniObject::callStaticMethod<void>(
+        "com/clipboard/app/ClipboardService",
+        "notifyQtStarted",
+        "(Landroid/content/Context;)V",
+        context.object<jobject>());
+}
+
+static void notifyClipboardServiceQtStopped()
+{
+    QJniObject::callStaticMethod<void>(
+        "com/clipboard/app/ClipboardService",
+        "notifyQtStopped",
+        "()V");
+}
+#endif
+
 Backend::Backend(QObject *parent) : QObject(parent){
     QString tempPath = QStandardPaths::writableLocation(QStandardPaths::TempLocation);
     m_cacheDir = tempPath + "/ClipboardHistory_Cache";
     QDir().mkpath(m_cacheDir);
+
+#ifdef Q_OS_ANDROID
+    s_backendInstance = this;
+    notifyClipboardServiceQtStarted();
+#endif
 
     QClipboard *clipboard = QGuiApplication::clipboard();
     connect(clipboard, &QClipboard::dataChanged, this, &Backend::onClipboardChanged);
@@ -20,6 +57,13 @@ Backend::Backend(QObject *parent) : QObject(parent){
 }
 
 Backend::~Backend(){
+#ifdef Q_OS_ANDROID
+    if (s_backendInstance == this) {
+        s_backendInstance = nullptr;
+        notifyClipboardServiceQtStopped();
+    }
+#endif
+
     // Отчистка папки в temp
     QDir dir(m_cacheDir);
     if (dir.exists()){
@@ -116,7 +160,11 @@ QString Backend::generateHash(const QMimeData *mimeData){
 void Backend::onClipboardChanged(){
     QClipboard *clipboard = QGuiApplication::clipboard();
     const QMimeData *mimeData = clipboard->mimeData();
+    processMimeData(mimeData);
+}
 
+void Backend::processMimeData(const QMimeData *mimeData){
+    if (mimeData == nullptr) return;
     QString hash = generateHash(mimeData);
     if (hash.isEmpty()) return;
     if (isDublicate(hash)) return;
@@ -188,6 +236,72 @@ void Backend::onClipboardChanged(){
         m_network->broadcastClipboard(networkItem);
     }
 }
+
+#ifdef Q_OS_ANDROID
+extern "C" JNIEXPORT jboolean JNICALL
+Java_com_clipboard_app_ClipboardService_isQtReady(JNIEnv *, jclass)
+{
+    return s_backendInstance != nullptr && qGuiApp != nullptr;
+}
+
+extern "C" JNIEXPORT void JNICALL
+Java_com_clipboard_app_ClipboardService_sendTextToQt(JNIEnv *env, jclass, jstring text)
+{
+    if (text == nullptr || qGuiApp == nullptr) {
+        return;
+    }
+
+    const char *chars = env->GetStringUTFChars(text, nullptr);
+    if (chars == nullptr) {
+        return;
+    }
+
+    QString qtText = QString::fromUtf8(chars);
+    env->ReleaseStringUTFChars(text, chars);
+
+    QMetaObject::invokeMethod(qGuiApp, [qtText]() {
+        if (s_backendInstance == nullptr) {
+            return;
+        }
+
+        QMimeData mimeData;
+        mimeData.setText(qtText);
+        s_backendInstance->processMimeData(&mimeData);
+    }, Qt::QueuedConnection);
+}
+
+extern "C" JNIEXPORT void JNICALL
+Java_com_clipboard_app_ClipboardService_sendImageToQt(JNIEnv *env, jclass, jbyteArray imageBytes)
+{
+    if (imageBytes == nullptr || qGuiApp == nullptr) {
+        return;
+    }
+
+    const jsize length = env->GetArrayLength(imageBytes);
+    if (length <= 0) {
+        return;
+    }
+
+    QByteArray data;
+    data.resize(length);
+    env->GetByteArrayRegion(imageBytes, 0, length, reinterpret_cast<jbyte *>(data.data()));
+
+    QMetaObject::invokeMethod(qGuiApp, [data]() {
+        if (s_backendInstance == nullptr) {
+            return;
+        }
+
+        QImage image;
+        if (!image.loadFromData(data)) {
+            return;
+        }
+
+        QMimeData mimeData;
+        mimeData.setImageData(image);
+        s_backendInstance->processMimeData(&mimeData);
+    }, Qt::QueuedConnection);
+}
+#endif
 
 void Backend::clearHistory(){
     m_history.clear();
