@@ -280,10 +280,7 @@ Java_com_clipboard_app_ClipboardService_sendTextToQt(JNIEnv *env, jclass, jstrin
         }
 
         QMetaObject::invokeMethod(s_backendInstance, [networkItem]() {
-            s_backendInstance->m_history.prepend(networkItem);
-            emit s_backendInstance->itemAdded(networkItem);
-            if (s_backendInstance->m_history.size() > 50)
-                s_backendInstance->m_history.removeLast();
+            s_backendInstance->addToHistoryDirectly(networkItem);
         }, Qt::QueuedConnection);
     }
 }
@@ -340,10 +337,7 @@ Java_com_clipboard_app_ClipboardService_sendImageToQt(JNIEnv *env, jclass, jbyte
         }
 
         QMetaObject::invokeMethod(s_backendInstance, [networkItem]() {
-            s_backendInstance->m_history.prepend(networkItem);
-            emit s_backendInstance->itemAdded(networkItem);
-            if (s_backendInstance->m_history.size() > 50)
-                s_backendInstance->m_history.removeLast();
+            s_backendInstance->addToHistoryDirectly(networkItem);
         }, Qt::QueuedConnection);
     }
 }
