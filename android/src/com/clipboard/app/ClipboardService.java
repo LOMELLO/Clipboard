@@ -34,6 +34,9 @@ public class ClipboardService extends AccessibilityService {
     private static volatile boolean s_qtReady = false;
 
     private String m_lastSignature = "";
+    private ClipboardManager m_clipboardManager;
+    private final ClipboardManager.OnPrimaryClipChangedListener m_clipboardListener =
+            this::handlePrimaryClipChanged;
 
     private static native boolean isQtReady();
     private static native void sendTextToQt(String text);
@@ -43,8 +46,13 @@ public class ClipboardService extends AccessibilityService {
     protected void onServiceConnected() {
         super.onServiceConnected();
         s_instance = this;
+        m_clipboardManager = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
+        if (m_clipboardManager != null) {
+            m_clipboardManager.addPrimaryClipChangedListener(m_clipboardListener);
+        }
         requestBatteryOptimizationExemption(this);
         drainCacheIfQtReady(this);
+        handlePrimaryClipChanged();
     }
 
     @Override
@@ -60,13 +68,43 @@ public class ClipboardService extends AccessibilityService {
             return;
         }
 
-        ClipboardManager clipboardManager =
-                (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
-        if (clipboardManager == null || !clipboardManager.hasPrimaryClip()) {
+        handlePrimaryClipChanged();
+    }
+
+    @Override
+    public void onInterrupt() {
+    }
+
+    @Override
+    public void onDestroy() {
+        if (m_clipboardManager != null) {
+            m_clipboardManager.removePrimaryClipChangedListener(m_clipboardListener);
+            m_clipboardManager = null;
+        }
+        if (s_instance == this) {
+            s_instance = null;
+        }
+        s_qtReady = false;
+        super.onDestroy();
+    }
+
+    private void handlePrimaryClipChanged() {
+        if (m_clipboardManager == null) {
+            m_clipboardManager = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
+        }
+
+        if (m_clipboardManager == null || !m_clipboardManager.hasPrimaryClip()) {
             return;
         }
 
-        ClipData clipData = clipboardManager.getPrimaryClip();
+        ClipData clipData;
+        try {
+            clipData = m_clipboardManager.getPrimaryClip();
+        } catch (SecurityException exception) {
+            Log.w(TAG, "Clipboard read is blocked by Android", exception);
+            return;
+        }
+
         if (clipData == null || clipData.getItemCount() == 0) {
             return;
         }
@@ -97,19 +135,6 @@ public class ClipboardService extends AccessibilityService {
                 }
             }
         }
-    }
-
-    @Override
-    public void onInterrupt() {
-    }
-
-    @Override
-    public void onDestroy() {
-        if (s_instance == this) {
-            s_instance = null;
-        }
-        s_qtReady = false;
-        super.onDestroy();
     }
 
     public static void notifyQtStarted(Context context) {

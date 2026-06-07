@@ -243,13 +243,13 @@ void Backend::processMimeData(const QMimeData *mimeData){
 extern "C" JNIEXPORT jboolean JNICALL
 Java_com_clipboard_app_ClipboardService_isQtReady(JNIEnv *, jclass)
 {
-    return s_backendInstance != nullptr;
+    return s_backendInstance != nullptr && qGuiApp != nullptr;
 }
 
 extern "C" JNIEXPORT void JNICALL
 Java_com_clipboard_app_ClipboardService_sendTextToQt(JNIEnv *env, jclass, jstring text)
 {
-    if (text == nullptr || s_backendInstance == nullptr) {
+    if (text == nullptr || qGuiApp == nullptr) {
         return;
     }
 
@@ -261,34 +261,21 @@ Java_com_clipboard_app_ClipboardService_sendTextToQt(JNIEnv *env, jclass, jstrin
     QString qtText = QString::fromUtf8(chars);
     env->ReleaseStringUTFChars(text, chars);
 
-    QMimeData mimeData;
-    mimeData.setText(qtText);
-    
-    QString hash = s_backendInstance->generateHash(&mimeData);
-    if (!hash.isEmpty() && !s_backendInstance->isDublicate(hash)) {
-        QVariantMap networkItem;
-        networkItem["hash"] = hash;
-        networkItem["time"] = QDateTime::currentDateTime().toString("HH:mm");
-        networkItem["type"] = "text";
-        networkItem["data"] = qtText;
-        networkItem["name"] = qtText.simplified();
-        networkItem["preview"] = qtText;
-
-        // Используем геттер .network() вместо приватной переменной
-        if (s_backendInstance->network()) {
-            s_backendInstance->network()->broadcastClipboard(networkItem);
+    QMetaObject::invokeMethod(qGuiApp, [qtText]() {
+        if (s_backendInstance == nullptr) {
+            return;
         }
 
-        QMetaObject::invokeMethod(s_backendInstance, [networkItem]() {
-            s_backendInstance->addToHistoryDirectly(networkItem);
-        }, Qt::QueuedConnection);
-    }
+        QMimeData mimeData;
+        mimeData.setText(qtText);
+        s_backendInstance->processMimeData(&mimeData);
+    }, Qt::QueuedConnection);
 }
 
 extern "C" JNIEXPORT void JNICALL
 Java_com_clipboard_app_ClipboardService_sendImageToQt(JNIEnv *env, jclass, jbyteArray imageBytes)
 {
-    if (imageBytes == nullptr || s_backendInstance == nullptr) {
+    if (imageBytes == nullptr || qGuiApp == nullptr) {
         return;
     }
 
@@ -301,45 +288,20 @@ Java_com_clipboard_app_ClipboardService_sendImageToQt(JNIEnv *env, jclass, jbyte
     data.resize(length);
     env->GetByteArrayRegion(imageBytes, 0, length, reinterpret_cast<jbyte *>(data.data()));
 
-    QImage image;
-    if (!image.loadFromData(data)) {
-        return;
-    }
-
-    QMimeData mimeData;
-    mimeData.setImageData(image);
-
-    QString hash = s_backendInstance->generateHash(&mimeData);
-    if (!hash.isEmpty() && !s_backendInstance->isDublicate(hash)) {
-        
-        // Используем геттер .cacheDir() вместо приватной переменной
-        QString name = QString("img_%1.png").arg(QDateTime::currentDateTime().toString("yyyyMMdd_HHmmss"));
-        QString path = s_backendInstance->cacheDir() + "/" + name;
-        
-        QFile file(path);
-        if (file.open(QIODevice::WriteOnly)){
-            file.write(data);
-            file.close();
+    QMetaObject::invokeMethod(qGuiApp, [data]() {
+        if (s_backendInstance == nullptr) {
+            return;
         }
 
-        QVariantMap networkItem;
-        networkItem["hash"] = hash;
-        networkItem["time"] = QDateTime::currentDateTime().toString("HH:mm");
-        networkItem["type"] = "image";
-        networkItem["data"] = path;
-        networkItem["name"] = name;
-        networkItem["preview"] = QUrl::fromLocalFile(path).toString();
-        networkItem["raw_data"] = data;
-
-        // Используем геттер .network()
-        if (s_backendInstance->network()) {
-            s_backendInstance->network()->broadcastClipboard(networkItem);
+        QImage image;
+        if (!image.loadFromData(data)) {
+            return;
         }
 
-        QMetaObject::invokeMethod(s_backendInstance, [networkItem]() {
-            s_backendInstance->addToHistoryDirectly(networkItem);
-        }, Qt::QueuedConnection);
-    }
+        QMimeData mimeData;
+        mimeData.setImageData(image);
+        s_backendInstance->processMimeData(&mimeData);
+    }, Qt::QueuedConnection);
 }
 #endif
 
