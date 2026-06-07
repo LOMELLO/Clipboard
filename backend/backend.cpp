@@ -233,6 +233,8 @@ void Backend::processMimeData(const QMimeData *mimeData){
                 }
             }
         }
+        
+        // Отправка сети работает в основном потоке, если вызов идет из onClipboardChanged
         m_network->broadcastClipboard(networkItem);
     }
 }
@@ -241,13 +243,13 @@ void Backend::processMimeData(const QMimeData *mimeData){
 extern "C" JNIEXPORT jboolean JNICALL
 Java_com_clipboard_app_ClipboardService_isQtReady(JNIEnv *, jclass)
 {
-    return s_backendInstance != nullptr && qGuiApp != nullptr;
+    return s_backendInstance != nullptr; // Убрали зависимость от qGuiApp для фонового режима
 }
 
 extern "C" JNIEXPORT void JNICALL
 Java_com_clipboard_app_ClipboardService_sendTextToQt(JNIEnv *env, jclass, jstring text)
 {
-    if (text == nullptr || qGuiApp == nullptr) {
+    if (text == nullptr || s_backendInstance == nullptr) {
         return;
     }
 
@@ -259,21 +261,37 @@ Java_com_clipboard_app_ClipboardService_sendTextToQt(JNIEnv *env, jclass, jstrin
     QString qtText = QString::fromUtf8(chars);
     env->ReleaseStringUTFChars(text, chars);
 
-    QMetaObject::invokeMethod(qGuiApp, [qtText]() {
-        if (s_backendInstance == nullptr) {
-            return;
-        }
+    // 1. СТРЕЛЯЕМ В СЕТЬ МГНОВЕННО (В текущем фоновом потоке JNI)
+    QMimeData mimeData;
+    mimeData.setText(qtText);
+    
+    QString hash = s_backendInstance->generateHash(&mimeData);
+    if (!hash.isEmpty() && !s_backendInstance->isDublicate(hash)) {
+        QVariantMap networkItem;
+        networkItem["hash"] = hash;
+        networkItem["time"] = QDateTime::currentDateTime().toString("HH:mm");
+        networkItem["type"] = "text";
+        networkItem["data"] = qtText;
+        networkItem["name"] = qtText.simplified();
+        networkItem["preview"] = qtText;
 
-        QMimeData mimeData;
-        mimeData.setText(qtText);
-        s_backendInstance->processMimeData(&mimeData);
-    }, Qt::QueuedConnection);
+        // Отправка пакета без промедлений!
+        s_backendInstance->m_network->broadcastClipboard(networkItem);
+
+        // 2. А обновление UI (истории) закидываем в очередь интерфейса, пускай обновится при разворачивании
+        QMetaObject::invokeMethod(s_backendInstance, [networkItem]() {
+            s_backendInstance->m_history.prepend(networkItem);
+            emit s_backendInstance->itemAdded(networkItem);
+            if (s_backendInstance->m_history.size() > 50)
+                s_backendInstance->m_history.removeLast();
+        }, Qt::QueuedConnection);
+    }
 }
 
 extern "C" JNIEXPORT void JNICALL
 Java_com_clipboard_app_ClipboardService_sendImageToQt(JNIEnv *env, jclass, jbyteArray imageBytes)
 {
-    if (imageBytes == nullptr || qGuiApp == nullptr) {
+    if (imageBytes == nullptr || s_backendInstance == nullptr) {
         return;
     }
 
@@ -286,20 +304,48 @@ Java_com_clipboard_app_ClipboardService_sendImageToQt(JNIEnv *env, jclass, jbyte
     data.resize(length);
     env->GetByteArrayRegion(imageBytes, 0, length, reinterpret_cast<jbyte *>(data.data()));
 
-    QMetaObject::invokeMethod(qGuiApp, [data]() {
-        if (s_backendInstance == nullptr) {
-            return;
+    // Обработка картинки в фоновом потоке JNI
+    QImage image;
+    if (!image.loadFromData(data)) {
+        return;
+    }
+
+    QMimeData mimeData;
+    mimeData.setImageData(image);
+
+    QString hash = s_backendInstance->generateHash(&mimeData);
+    if (!hash.isEmpty() && !s_backendInstance->isDublicate(hash)) {
+        
+        // Для сохранения файла в кэш нам нужен m_cacheDir, делаем это прямо тут
+        QString name = QString("img_%1.png").arg(QDateTime::currentDateTime().toString("yyyyMMdd_HHmmss"));
+        QString path = s_backendInstance->m_cacheDir + "/" + name;
+        
+        QFile file(path);
+        if (file.open(QIODevice::WriteOnly)){
+            file.write(data);
+            file.close();
         }
 
-        QImage image;
-        if (!image.loadFromData(data)) {
-            return;
-        }
+        QVariantMap networkItem;
+        networkItem["hash"] = hash;
+        networkItem["time"] = QDateTime::currentDateTime().toString("HH:mm");
+        networkItem["type"] = "image";
+        networkItem["data"] = path;
+        networkItem["name"] = name;
+        networkItem["preview"] = QUrl::fromLocalFile(path).toString();
+        networkItem["raw_data"] = data;
 
-        QMimeData mimeData;
-        mimeData.setImageData(image);
-        s_backendInstance->processMimeData(&mimeData);
-    }, Qt::QueuedConnection);
+        // Выстрел картинкой в сеть прямо из фона!
+        s_backendInstance->m_network->broadcastClipboard(networkItem);
+
+        // Обновление UI списка (когда приложение проснется)
+        QMetaObject::invokeMethod(s_backendInstance, [networkItem]() {
+            s_backendInstance->m_history.prepend(networkItem);
+            emit s_backendInstance->itemAdded(networkItem);
+            if (s_backendInstance->m_history.size() > 50)
+                s_backendInstance->m_history.removeLast();
+        }, Qt::QueuedConnection);
+    }
 }
 #endif
 
