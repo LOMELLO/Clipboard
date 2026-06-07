@@ -42,6 +42,8 @@ public:
     Q_INVOKABLE QPoint getGlobalMousePos();
     QString generateHash(const QMimeData *mimeData);
     void processMimeData(const QMimeData *mimeData);
+    NetworkManager* network() const { return m_network; }
+    QString cacheDir() const { return m_cacheDir; }
 
 private:
     QVariantList m_history;

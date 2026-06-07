@@ -243,7 +243,7 @@ void Backend::processMimeData(const QMimeData *mimeData){
 extern "C" JNIEXPORT jboolean JNICALL
 Java_com_clipboard_app_ClipboardService_isQtReady(JNIEnv *, jclass)
 {
-    return s_backendInstance != nullptr; // Убрали зависимость от qGuiApp для фонового режима
+    return s_backendInstance != nullptr;
 }
 
 extern "C" JNIEXPORT void JNICALL
@@ -261,7 +261,6 @@ Java_com_clipboard_app_ClipboardService_sendTextToQt(JNIEnv *env, jclass, jstrin
     QString qtText = QString::fromUtf8(chars);
     env->ReleaseStringUTFChars(text, chars);
 
-    // 1. СТРЕЛЯЕМ В СЕТЬ МГНОВЕННО (В текущем фоновом потоке JNI)
     QMimeData mimeData;
     mimeData.setText(qtText);
     
@@ -275,10 +274,11 @@ Java_com_clipboard_app_ClipboardService_sendTextToQt(JNIEnv *env, jclass, jstrin
         networkItem["name"] = qtText.simplified();
         networkItem["preview"] = qtText;
 
-        // Отправка пакета без промедлений!
-        s_backendInstance->m_network->broadcastClipboard(networkItem);
+        // Используем геттер .network() вместо приватной переменной
+        if (s_backendInstance->network()) {
+            s_backendInstance->network()->broadcastClipboard(networkItem);
+        }
 
-        // 2. А обновление UI (истории) закидываем в очередь интерфейса, пускай обновится при разворачивании
         QMetaObject::invokeMethod(s_backendInstance, [networkItem]() {
             s_backendInstance->m_history.prepend(networkItem);
             emit s_backendInstance->itemAdded(networkItem);
@@ -304,7 +304,6 @@ Java_com_clipboard_app_ClipboardService_sendImageToQt(JNIEnv *env, jclass, jbyte
     data.resize(length);
     env->GetByteArrayRegion(imageBytes, 0, length, reinterpret_cast<jbyte *>(data.data()));
 
-    // Обработка картинки в фоновом потоке JNI
     QImage image;
     if (!image.loadFromData(data)) {
         return;
@@ -316,9 +315,9 @@ Java_com_clipboard_app_ClipboardService_sendImageToQt(JNIEnv *env, jclass, jbyte
     QString hash = s_backendInstance->generateHash(&mimeData);
     if (!hash.isEmpty() && !s_backendInstance->isDublicate(hash)) {
         
-        // Для сохранения файла в кэш нам нужен m_cacheDir, делаем это прямо тут
+        // Используем геттер .cacheDir() вместо приватной переменной
         QString name = QString("img_%1.png").arg(QDateTime::currentDateTime().toString("yyyyMMdd_HHmmss"));
-        QString path = s_backendInstance->m_cacheDir + "/" + name;
+        QString path = s_backendInstance->cacheDir() + "/" + name;
         
         QFile file(path);
         if (file.open(QIODevice::WriteOnly)){
@@ -335,10 +334,11 @@ Java_com_clipboard_app_ClipboardService_sendImageToQt(JNIEnv *env, jclass, jbyte
         networkItem["preview"] = QUrl::fromLocalFile(path).toString();
         networkItem["raw_data"] = data;
 
-        // Выстрел картинкой в сеть прямо из фона!
-        s_backendInstance->m_network->broadcastClipboard(networkItem);
+        // Используем геттер .network()
+        if (s_backendInstance->network()) {
+            s_backendInstance->network()->broadcastClipboard(networkItem);
+        }
 
-        // Обновление UI списка (когда приложение проснется)
         QMetaObject::invokeMethod(s_backendInstance, [networkItem]() {
             s_backendInstance->m_history.prepend(networkItem);
             emit s_backendInstance->itemAdded(networkItem);
