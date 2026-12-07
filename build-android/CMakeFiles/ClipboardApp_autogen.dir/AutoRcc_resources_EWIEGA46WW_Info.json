@@ -12,11 +12,13 @@
 		"D:/clipboard/Clipboard/ui/assets/notifications.svg",
 		"D:/clipboard/Clipboard/ui/assets/history.svg",
 		"D:/clipboard/Clipboard/ui/assets/bluetooth.svg",
+		"D:/clipboard/Clipboard/ui/assets/keyboard.svg",
 		"D:/clipboard/Clipboard/ui/assets/hotkeys.svg",
 		"D:/clipboard/Clipboard/ui/assets/privacy.svg",
 		"D:/clipboard/Clipboard/ui/assets/settings.svg",
 		"D:/clipboard/Clipboard/ui/assets/delete.svg",
 		"D:/clipboard/Clipboard/ui/assets/unpin.svg",
+		"D:/clipboard/Clipboard/ui/assets/backspace.svg",
 		"D:/clipboard/Clipboard/ui/assets/clear.svg",
 		"D:/clipboard/Clipboard/ui/assets/back.svg",
 		"D:/clipboard/Clipboard/ui/assets/info.svg",
@@ -30,7 +32,8 @@
 		"D:/clipboard/Clipboard/ui/assets/search.svg",
 		"D:/clipboard/Clipboard/ui/assets/more.svg",
 		"D:/clipboard/Clipboard/ui/assets/text.svg",
-		"D:/clipboard/Clipboard/ui/assets/tray_black.svg"
+		"D:/clipboard/Clipboard/ui/assets/tray_black.svg",
+		"D:/clipboard/Clipboard/ui/assets/enter.svg"
 	],
 	"LOCK_FILE" : "D:/clipboard/build-android/CMakeFiles/ClipboardApp_autogen.dir/AutoRcc_resources_EWIEGA46WW_Lock.lock",
 	"MULTI_CONFIG" : false,

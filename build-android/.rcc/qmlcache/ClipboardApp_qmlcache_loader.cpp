@@ -33,6 +33,13 @@ namespace _0x5f_Clipboard_ui_History_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
+namespace _0x5f_Clipboard_ui_Keyboard_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
 
 }
 namespace {
@@ -51,6 +58,7 @@ Registry::Registry() {
     resourcePathToCachedUnit.insert(QStringLiteral("/Clipboard/ui/components/MobileBottomNav.qml"), &QmlCacheGeneratedCode::_0x5f_Clipboard_ui_components_MobileBottomNav_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/Clipboard/ui/Settings.qml"), &QmlCacheGeneratedCode::_0x5f_Clipboard_ui_Settings_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/Clipboard/ui/History.qml"), &QmlCacheGeneratedCode::_0x5f_Clipboard_ui_History_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/Clipboard/ui/Keyboard.qml"), &QmlCacheGeneratedCode::_0x5f_Clipboard_ui_Keyboard_qml::unit);
     QQmlPrivate::RegisterQmlUnitCacheHook registration;
     registration.structVersion = 0;
     registration.lookupCachedQmlUnit = &lookupCachedUnit;

@@ -55,11 +55,13 @@ D:/clipboard/build-msvc/ClipboardApp_autogen/4JHSZPXBLP/moc_server.cpp: D:/clipb
   C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/stdio.h \
   C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/stdlib.h \
   C:/Program\ Files\ (x86)/Windows\ Kits/10/include/10.0.26100.0/ucrt/string.h \
+  D:/Qt/6.9.3/msvc2022_64/include/QtCore/QHash \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QList \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QMap \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QObject \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QString \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QStringList \
+  D:/Qt/6.9.3/msvc2022_64/include/QtCore/QTimer \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QVariant \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QVariantList \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QVariantMap \
@@ -70,6 +72,7 @@ D:/clipboard/build-msvc/ClipboardApp_autogen/4JHSZPXBLP/moc_server.cpp: D:/clipb
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/q20type_traits.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/q20utility.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/q23utility.h \
+  D:/Qt/6.9.3/msvc2022_64/include/QtCore/qabstracteventdispatcher.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qalgorithms.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qanystringview.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qarraydata.h \
@@ -79,6 +82,7 @@ D:/clipboard/build-msvc/ClipboardApp_autogen/4JHSZPXBLP/moc_server.cpp: D:/clipb
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qatomic.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qatomic_cxx11.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qbasicatomic.h \
+  D:/Qt/6.9.3/msvc2022_64/include/QtCore/qbasictimer.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qbindingstorage.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qbytearray.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qbytearrayalgorithms.h \
@@ -97,7 +101,10 @@ D:/clipboard/build-msvc/ClipboardApp_autogen/4JHSZPXBLP/moc_server.cpp: D:/clipb
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qcontiguouscache.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qdarwinhelpers.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qdatastream.h \
+  D:/Qt/6.9.3/msvc2022_64/include/QtCore/qdeadlinetimer.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qdebug.h \
+  D:/Qt/6.9.3/msvc2022_64/include/QtCore/qelapsedtimer.h \
+  D:/Qt/6.9.3/msvc2022_64/include/QtCore/qeventloop.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qexceptionhandling.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qflags.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qfloat16.h \
@@ -167,6 +174,7 @@ D:/clipboard/build-msvc/ClipboardApp_autogen/4JHSZPXBLP/moc_server.cpp: D:/clipb
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qtenvironmentvariables.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qtextstream.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qtformat_impl.h \
+  D:/Qt/6.9.3/msvc2022_64/include/QtCore/qtimer.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qtmetamacros.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qtnoop.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/qtpreprocessorsupport.h \

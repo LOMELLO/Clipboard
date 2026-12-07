@@ -88,6 +88,7 @@ D:/clipboard/build-msvc/tests/tst_bluetooth_transfer_autogen/J5ZTFAC3FZ/moc_back
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QDebug \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QDir \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QFileInfo \
+  D:/Qt/6.9.3/msvc2022_64/include/QtCore/QHash \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QIODevice \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QList \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QMap \
@@ -312,4 +313,6 @@ D:/clipboard/build-msvc/tests/tst_bluetooth_transfer_autogen/J5ZTFAC3FZ/moc_back
   D:/clipboard/Clipboard/backend/ble/bluetooth_transfer.h \
   D:/clipboard/Clipboard/backend/ble/ip.h \
   D:/clipboard/Clipboard/backend/ble/server.h \
-  D:/clipboard/Clipboard/backend/ble/switch.h
+  D:/clipboard/Clipboard/backend/ble/switch.h \
+  D:/clipboard/Clipboard/backend/input/input_injector.h \
+  D:/clipboard/Clipboard/backend/input/remote_input.h

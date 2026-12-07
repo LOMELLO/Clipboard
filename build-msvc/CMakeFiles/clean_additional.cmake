@@ -13,7 +13,10 @@ if("${CONFIG}" STREQUAL "" OR "${CONFIG}" STREQUAL "Release")
   "tests\\CMakeFiles\\tst_bluetooth_startup_autogen.dir\\ParseCache.txt"
   "tests\\CMakeFiles\\tst_bluetooth_transfer_autogen.dir\\AutogenUsed.txt"
   "tests\\CMakeFiles\\tst_bluetooth_transfer_autogen.dir\\ParseCache.txt"
+  "tests\\CMakeFiles\\tst_remote_input_autogen.dir\\AutogenUsed.txt"
+  "tests\\CMakeFiles\\tst_remote_input_autogen.dir\\ParseCache.txt"
   "tests\\tst_bluetooth_startup_autogen"
   "tests\\tst_bluetooth_transfer_autogen"
+  "tests\\tst_remote_input_autogen"
   )
 endif()

@@ -72,6 +72,34 @@ limit. Receiving and copying files uses Android content URIs with read grants,
 so other apps can paste the attachment. Availability of background clipboard
 reading still depends on the existing Android permissions and system restrictions.
 
+## Remote keyboard
+
+Type on a computer from the phone. On Android, open the **Keyboard** tab, place
+the cursor in a text field on the computer, and type. Text appears as you type,
+including autocorrect, swipe typing, other languages, and emoji. The buttons under
+the field send Esc, Tab, the arrow keys, Backspace, and Enter. **Clear** empties
+the field without deleting anything on the computer.
+
+The computer does not accept typing until you turn on **Settings → Devices →
+Typing from phone** there. While this is on, any device running Clipboard in the
+same Wi-Fi network can type on the computer, so use it only in networks you trust.
+Over Wi-Fi the phone types on every computer it found that has this option on;
+over Bluetooth it types on the connected computer.
+
+- **Windows:** works in any app except apps that run as administrator, which
+  Windows protects from simulated input.
+- **Linux:** needs an X11 session. On Wayland, only apps that run through XWayland
+  receive the text. Building requires `libxtst-dev` and `libxkbcommon-dev`.
+- **macOS:** not supported yet.
+
+Update Clipboard on both devices. Older versions ignore the keystrokes; over
+Bluetooth they report an invalid attachment instead.
+
+The field on the phone holds what was typed since it was last cleared, and
+corrections are sent as Backspace and arrow presses. Arrows, Tab, Esc, and the
+Enter button start a new, empty field. If you click elsewhere or type on the
+computer's keyboard, tap **Clear** before you correct earlier text from the phone.
+
 ## Regression tests
 
 With Qt 6 (including Qt Test) and a desktop compiler configured:
@@ -89,6 +117,11 @@ The transfer tests cover binary/image/empty-file round trips, the size boundary,
 fragmented messages, short writes and backpressure, bounded queues, disconnects,
 malformed messages, safe file names, grouped files, history copying, and echo
 suppression with history disabled.
+The remote keyboard tests check that edits of the phone's field turn into the
+right keystrokes (including emoji and accents), message limits and validation, the
+Bluetooth encoding, and ordered delivery over one Wi-Fi connection. On Linux,
+`tst_input_injector` types into a real window; run it under X11, for example
+`xvfb-run ctest --test-dir build --output-on-failure` (without a display it is skipped).
 
 Hardware check: connect two devices once, restart Clipboard without opening
 settings, and copy text in both directions. Repeat with the second app initially

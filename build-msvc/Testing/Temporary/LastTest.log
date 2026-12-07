@@ -1,33 +1,48 @@
-Start testing: Nov 17 03:34 RTZ 2 (çèìà)
+Start testing: Dec 07 03:41 RTZ 2 (çèìà)
 ----------------------------------------------------------
-1/2 Testing: bluetooth_startup
-1/2 Test: bluetooth_startup
+1/3 Testing: bluetooth_startup
+1/3 Test: bluetooth_startup
 Command: "D:/clipboard/build-msvc/tests/tst_bluetooth_startup.exe"
 Directory: D:/clipboard/build-msvc/tests
-"bluetooth_startup" start time: Nov 17 03:34 RTZ 2 (çèìà)
+"bluetooth_startup" start time: Dec 07 03:41 RTZ 2 (çèìà)
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =  11.35 sec
+Test time =  13.94 sec
 ----------------------------------------------------------
 Test Passed.
-"bluetooth_startup" end time: Nov 17 03:34 RTZ 2 (çèìà)
-"bluetooth_startup" time elapsed: 00:00:11
+"bluetooth_startup" end time: Dec 07 03:41 RTZ 2 (çèìà)
+"bluetooth_startup" time elapsed: 00:00:13
 ----------------------------------------------------------
 
-2/2 Testing: bluetooth_transfer
-2/2 Test: bluetooth_transfer
+2/3 Testing: bluetooth_transfer
+2/3 Test: bluetooth_transfer
 Command: "D:/clipboard/build-msvc/tests/tst_bluetooth_transfer.exe"
 Directory: D:/clipboard/build-msvc/tests
-"bluetooth_transfer" start time: Nov 17 03:34 RTZ 2 (çèìà)
+"bluetooth_transfer" start time: Dec 07 03:41 RTZ 2 (çèìà)
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.48 sec
+Test time =   0.43 sec
 ----------------------------------------------------------
 Test Passed.
-"bluetooth_transfer" end time: Nov 17 03:34 RTZ 2 (çèìà)
+"bluetooth_transfer" end time: Dec 07 03:41 RTZ 2 (çèìà)
 "bluetooth_transfer" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Nov 17 03:34 RTZ 2 (çèìà)
+3/3 Testing: remote_input
+3/3 Test: remote_input
+Command: "D:/clipboard/build-msvc/tests/tst_remote_input.exe"
+Directory: D:/clipboard/build-msvc/tests
+"remote_input" start time: Dec 07 03:41 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.26 sec
+----------------------------------------------------------
+Test Passed.
+"remote_input" end time: Dec 07 03:41 RTZ 2 (çèìà)
+"remote_input" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 07 03:41 RTZ 2 (çèìà)

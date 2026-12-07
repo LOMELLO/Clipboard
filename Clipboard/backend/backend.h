@@ -25,6 +25,8 @@
 #include "bluetooth_client.h"
 #include "NetworkManager.h"
 #include "switch.h"
+#include "input/input_injector.h"
+#include "input/remote_input.h"
 
 class Backend : public QObject {
     Q_OBJECT
@@ -61,6 +63,10 @@ public:
     Q_INVOKABLE void setAutoClear(int index);
     Q_INVOKABLE void setExcludeImages(bool enabled);
     Q_INVOKABLE void setClearOnExit(bool enabled);
+    // Remote keyboard: type text sent from the phone into the focused window
+    Q_INVOKABLE void setAllowRemoteInput(bool enabled);
+    Q_INVOKABLE bool remoteInputSupported() const;
+    Q_INVOKABLE QString remoteInputStatus() const;
 
     bool main_flag = true;
 
@@ -88,6 +94,10 @@ private:
     int m_autoClear = 0;
     bool m_excludeImages = false;
     bool m_clearOnExit = false;
+    // Off until enabled in settings: anyone in the Wi-Fi network could type otherwise.
+    bool m_allowRemoteInput = false;
+    InputInjector m_inputInjector;
+    RemoteInput::Sequence m_inputSequence;
 
     #ifdef Q_OS_MAC
     long m_lastChangeCount = -1; 

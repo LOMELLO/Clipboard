@@ -86,18 +86,18 @@
                     {
                         "codegenSuccessful": true,
                         "column": 18,
-                        "durationMicroseconds": 274,
+                        "durationMicroseconds": 350,
                         "errorMessage": "",
                         "functionName": "onSoftClose",
-                        "line": 123
+                        "line": 131
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 18,
-                        "durationMicroseconds": 263,
+                        "durationMicroseconds": 318,
                         "errorMessage": "Cannot access value for name backend",
                         "functionName": "onSoftOpen",
-                        "line": 140
+                        "line": 148
                     },
                     {
                         "codegenSuccessful": false,
@@ -105,7 +105,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Functions without type annotations won't be compiled",
                         "functionName": "updateWindowSize",
-                        "line": 183
+                        "line": 191
                     },
                     {
                         "codegenSuccessful": false,
@@ -113,7 +113,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find signal \"widthChanged\".",
                         "functionName": "onWidthChanged",
-                        "line": 203
+                        "line": 212
                     },
                     {
                         "codegenSuccessful": false,
@@ -121,12 +121,12 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find signal \"heightChanged\".",
                         "functionName": "onHeightChanged",
-                        "line": 218
+                        "line": 227
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 18,
-                        "durationMicroseconds": 18,
+                        "durationMicroseconds": 23,
                         "errorMessage": "Cannot access value for name settings",
                         "functionName": "visible",
                         "line": 27
@@ -134,7 +134,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 22,
-                        "durationMicroseconds": 128,
+                        "durationMicroseconds": 158,
                         "errorMessage": "Cannot retrieve a non-object type by ID: root",
                         "functionName": "onActivated",
                         "line": 42
@@ -142,7 +142,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 22,
-                        "durationMicroseconds": 43,
+                        "durationMicroseconds": 59,
                         "errorMessage": "",
                         "functionName": "onActivated",
                         "line": 42
@@ -150,7 +150,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 22,
-                        "durationMicroseconds": 186,
+                        "durationMicroseconds": 257,
                         "errorMessage": "",
                         "functionName": "source",
                         "line": 28
@@ -158,7 +158,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 63,
-                        "durationMicroseconds": 53,
+                        "durationMicroseconds": 69,
                         "errorMessage": "Cannot retrieve a non-object type by ID: root",
                         "functionName": "onTriggered",
                         "line": 37
@@ -166,7 +166,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 59,
-                        "durationMicroseconds": 56,
+                        "durationMicroseconds": 72,
                         "errorMessage": "Cannot access value for name backend",
                         "functionName": "onTriggered",
                         "line": 38
@@ -174,7 +174,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 62,
-                        "durationMicroseconds": 20,
+                        "durationMicroseconds": 29,
                         "errorMessage": "Cannot retrieve a non-object type by ID: root",
                         "functionName": "onTriggered",
                         "line": 39
@@ -182,7 +182,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 58,
-                        "durationMicroseconds": 64,
+                        "durationMicroseconds": 113,
                         "errorMessage": "",
                         "functionName": "onTriggered",
                         "line": 40
@@ -209,7 +209,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find signal \"currentIndexChanged\".",
                         "functionName": "onCurrentIndexChanged",
-                        "line": 85
+                        "line": 91
                     },
                     {
                         "codegenSuccessful": false,
@@ -222,7 +222,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 32,
-                        "durationMicroseconds": 57,
+                        "durationMicroseconds": 69,
                         "errorMessage": "Cannot retrieve a non-object type by ID: mainSwipe",
                         "functionName": "onCompleted",
                         "line": 63
@@ -230,162 +230,162 @@
                     {
                         "codegenSuccessful": false,
                         "column": 25,
-                        "durationMicroseconds": 64,
+                        "durationMicroseconds": 84,
                         "errorMessage": "Cannot retrieve a non-object type by ID: root",
                         "functionName": "onNavigate",
-                        "line": 77
+                        "line": 83
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 25,
-                        "durationMicroseconds": 33,
+                        "durationMicroseconds": 48,
                         "errorMessage": "",
                         "functionName": "onNavigate",
-                        "line": 77
+                        "line": 83
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 16,
-                        "durationMicroseconds": 52,
+                        "durationMicroseconds": 78,
                         "errorMessage": "",
                         "functionName": "width",
-                        "line": 94
+                        "line": 100
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 21,
-                        "durationMicroseconds": 48,
+                        "durationMicroseconds": 176,
                         "errorMessage": "Cannot retrieve a non-object type by ID: root",
                         "functionName": "onNavigate",
-                        "line": 96
+                        "line": 102
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 21,
-                        "durationMicroseconds": 23,
+                        "durationMicroseconds": 40,
                         "errorMessage": "",
                         "functionName": "onNavigate",
-                        "line": 96
+                        "line": 102
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 30,
-                        "durationMicroseconds": 12,
+                        "durationMicroseconds": 17,
                         "errorMessage": "Cannot retrieve a non-object type by ID: historyPage",
                         "functionName": "onSearchTextChanged",
-                        "line": 105
+                        "line": 113
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 30,
-                        "durationMicroseconds": 19,
+                        "durationMicroseconds": 28,
                         "errorMessage": "",
                         "functionName": "onSearchTextChanged",
-                        "line": 105
+                        "line": 113
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 25,
-                        "durationMicroseconds": 78,
+                        "durationMicroseconds": 84,
                         "errorMessage": "",
                         "functionName": "bottom",
-                        "line": 93
+                        "line": 99
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 22,
-                        "durationMicroseconds": 72,
+                        "durationMicroseconds": 148,
                         "errorMessage": "Cannot retrieve a non-object type by ID: mainSwipe",
                         "functionName": "onActivated",
-                        "line": 112
+                        "line": 120
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 20,
-                        "durationMicroseconds": 30,
+                        "durationMicroseconds": 41,
                         "errorMessage": "Cannot retrieve a non-object type by ID: mainSwipe",
                         "functionName": "onStopped",
-                        "line": 133
+                        "line": 141
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 35,
-                        "durationMicroseconds": 15,
+                        "durationMicroseconds": 20,
                         "errorMessage": "Cannot retrieve a non-object type by ID: root",
                         "functionName": "target",
-                        "line": 130
+                        "line": 138
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 97,
-                        "durationMicroseconds": 53,
+                        "durationMicroseconds": 74,
                         "errorMessage": "",
                         "functionName": "type",
-                        "line": 130
+                        "line": 138
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 19,
-                        "durationMicroseconds": 54,
+                        "durationMicroseconds": 74,
                         "errorMessage": "Cannot retrieve a non-object type by ID: root",
                         "functionName": "onStarted",
-                        "line": 161
+                        "line": 169
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 34,
-                        "durationMicroseconds": 13,
+                        "durationMicroseconds": 17,
                         "errorMessage": "Cannot retrieve a non-object type by ID: root",
                         "functionName": "target",
-                        "line": 160
+                        "line": 168
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 96,
-                        "durationMicroseconds": 44,
+                        "durationMicroseconds": 80,
                         "errorMessage": "",
                         "functionName": "type",
-                        "line": 160
+                        "line": 168
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 20,
-                        "durationMicroseconds": 78,
+                        "durationMicroseconds": 109,
                         "errorMessage": "Cannot retrieve a non-object type by ID: root",
                         "functionName": "onStopped",
-                        "line": 175
+                        "line": 183
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 46,
-                        "durationMicroseconds": 13,
+                        "durationMicroseconds": 20,
                         "errorMessage": "Cannot retrieve a non-object type by ID: root",
                         "functionName": "target",
-                        "line": 172
+                        "line": 180
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 99,
-                        "durationMicroseconds": 43,
+                        "durationMicroseconds": 54,
                         "errorMessage": "",
                         "functionName": "type",
-                        "line": 172
+                        "line": 180
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 46,
-                        "durationMicroseconds": 12,
+                        "durationMicroseconds": 16,
                         "errorMessage": "Cannot retrieve a non-object type by ID: root",
                         "functionName": "target",
-                        "line": 173
+                        "line": 181
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 100,
-                        "durationMicroseconds": 39,
+                        "durationMicroseconds": 93,
                         "errorMessage": "",
                         "functionName": "type",
-                        "line": 173
+                        "line": 181
                     }
                 ],
                 "filePath": "D:/clipboard/Clipboard/ui/main.qml"

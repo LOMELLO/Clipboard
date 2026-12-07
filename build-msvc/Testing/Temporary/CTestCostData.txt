@@ -1,3 +1,4 @@
-bluetooth_startup 3 3.78184
-bluetooth_transfer 2 0.240756
+bluetooth_startup 5 2.78719
+bluetooth_transfer 4 0.10728
+remote_input 2 0.132153
 ---

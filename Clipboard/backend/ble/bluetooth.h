@@ -23,6 +23,8 @@ public:
     bool isRunning() const { return rfcommServer != nullptr; }
     bool hasActiveConnections();
     QStringList connectedNames() const;
+    // Remote keyboard input: no transfer status; false when no connection accepted it.
+    bool sendInputFrame(const QByteArray &frame);
 
 public slots:
     void sendMessage(const QString &message);

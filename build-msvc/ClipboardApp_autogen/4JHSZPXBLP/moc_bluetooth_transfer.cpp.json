@@ -2,7 +2,7 @@
     "classes": [
         {
             "className": "BluetoothTransfer",
-            "lineNumber": 25,
+            "lineNumber": 29,
             "object": true,
             "qualifiedClassName": "BluetoothTransfer",
             "signals": [

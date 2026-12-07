@@ -6,90 +6,90 @@
                     {
                         "codegenSuccessful": false,
                         "column": 14,
-                        "durationMicroseconds": 282,
+                        "durationMicroseconds": 579,
                         "errorMessage": "Cannot access value for name settingsPage",
                         "functionName": "visible",
-                        "line": 10
+                        "line": 11
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 12,
-                        "durationMicroseconds": 138,
+                        "durationMicroseconds": 251,
                         "errorMessage": "",
                         "functionName": "width",
-                        "line": 15
+                        "line": 17
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 13,
-                        "durationMicroseconds": 107,
+                        "durationMicroseconds": 655,
                         "errorMessage": "",
                         "functionName": "height",
-                        "line": 16
+                        "line": 18
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 41,
-                        "durationMicroseconds": 332,
+                        "durationMicroseconds": 810,
                         "errorMessage": "",
                         "functionName": "panelColor",
-                        "line": 21
+                        "line": 29
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 21,
-                        "durationMicroseconds": 72,
+                        "durationMicroseconds": 133,
                         "errorMessage": "",
                         "functionName": "bottom",
-                        "line": 12
+                        "line": 14
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 31,
-                        "durationMicroseconds": 63,
+                        "durationMicroseconds": 143,
                         "errorMessage": "",
                         "functionName": "horizontalCenter",
-                        "line": 13
+                        "line": 15
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 22,
-                        "durationMicroseconds": 78,
+                        "durationMicroseconds": 98,
                         "errorMessage": "Cannot retrieve a non-object type by ID: mobileSearchField",
                         "functionName": "onTriggered",
-                        "line": 30
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 17,
-                        "durationMicroseconds": 61,
-                        "errorMessage": "",
-                        "functionName": "target",
-                        "line": 37
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 9,
-                        "durationMicroseconds": 97,
-                        "errorMessage": "Cannot load property visible from QtObject::inputMethod with type QObject.",
-                        "functionName": "onVisibleChanged",
                         "line": 38
                     },
                     {
                         "codegenSuccessful": true,
+                        "column": 17,
+                        "durationMicroseconds": 83,
+                        "errorMessage": "",
+                        "functionName": "target",
+                        "line": 45
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 9,
+                        "durationMicroseconds": 110,
+                        "errorMessage": "Cannot load property visible from QtObject::inputMethod with type QObject.",
+                        "functionName": "onVisibleChanged",
+                        "line": 46
+                    },
+                    {
+                        "codegenSuccessful": true,
                         "column": 19,
-                        "durationMicroseconds": 59,
+                        "durationMicroseconds": 58,
                         "errorMessage": "",
                         "functionName": "when",
-                        "line": 54
+                        "line": 62
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 39,
-                        "durationMicroseconds": 61,
+                        "durationMicroseconds": 49,
                         "errorMessage": "",
                         "functionName": "target",
-                        "line": 56
+                        "line": 64
                     },
                     {
                         "codegenSuccessful": false,
@@ -97,39 +97,95 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"width\". You may want use ID-based grouped properties here.",
                         "functionName": "width",
-                        "line": 56
+                        "line": 64
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 39,
-                        "durationMicroseconds": 55,
+                        "durationMicroseconds": 54,
                         "errorMessage": "",
                         "functionName": "target",
-                        "line": 57
+                        "line": 65
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 39,
-                        "durationMicroseconds": 43,
+                        "durationMicroseconds": 42,
                         "errorMessage": "",
                         "functionName": "target",
-                        "line": 58
+                        "line": 66
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 39,
-                        "durationMicroseconds": 56,
+                        "durationMicroseconds": 52,
                         "errorMessage": "",
                         "functionName": "target",
-                        "line": 59
+                        "line": 67
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 39,
-                        "durationMicroseconds": 38,
+                        "durationMicroseconds": 58,
                         "errorMessage": "",
                         "functionName": "target",
-                        "line": 60
+                        "line": 68
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 47,
+                        "durationMicroseconds": 47,
+                        "errorMessage": "",
+                        "functionName": "target",
+                        "line": 93
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 120,
+                        "durationMicroseconds": 64,
+                        "errorMessage": "",
+                        "functionName": "type",
+                        "line": 93
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 47,
+                        "durationMicroseconds": 85,
+                        "errorMessage": "",
+                        "functionName": "target",
+                        "line": 94
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 102,
+                        "durationMicroseconds": 46,
+                        "errorMessage": "",
+                        "functionName": "type",
+                        "line": 94
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 47,
+                        "durationMicroseconds": 54,
+                        "errorMessage": "",
+                        "functionName": "target",
+                        "line": 95
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 47,
+                        "durationMicroseconds": 40,
+                        "errorMessage": "",
+                        "functionName": "target",
+                        "line": 96
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 109,
+                        "durationMicroseconds": 47,
+                        "errorMessage": "",
+                        "functionName": "type",
+                        "line": 96
                     },
                     {
                         "codegenSuccessful": true,
@@ -137,31 +193,31 @@
                         "durationMicroseconds": 44,
                         "errorMessage": "",
                         "functionName": "target",
-                        "line": 85
+                        "line": 99
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 120,
-                        "durationMicroseconds": 56,
+                        "column": 112,
+                        "durationMicroseconds": 64,
                         "errorMessage": "",
                         "functionName": "type",
-                        "line": 85
+                        "line": 99
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 47,
-                        "durationMicroseconds": 63,
+                        "durationMicroseconds": 54,
                         "errorMessage": "",
                         "functionName": "target",
-                        "line": 86
+                        "line": 100
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 102,
-                        "durationMicroseconds": 37,
+                        "durationMicroseconds": 43,
                         "errorMessage": "",
                         "functionName": "type",
-                        "line": 86
+                        "line": 100
                     },
                     {
                         "codegenSuccessful": true,
@@ -169,575 +225,479 @@
                         "durationMicroseconds": 42,
                         "errorMessage": "",
                         "functionName": "target",
-                        "line": 87
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 47,
-                        "durationMicroseconds": 69,
-                        "errorMessage": "",
-                        "functionName": "target",
-                        "line": 88
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 109,
-                        "durationMicroseconds": 33,
-                        "errorMessage": "",
-                        "functionName": "type",
-                        "line": 88
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 47,
-                        "durationMicroseconds": 117,
-                        "errorMessage": "",
-                        "functionName": "target",
-                        "line": 91
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 112,
-                        "durationMicroseconds": 99,
-                        "errorMessage": "",
-                        "functionName": "type",
-                        "line": 91
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 47,
-                        "durationMicroseconds": 83,
-                        "errorMessage": "",
-                        "functionName": "target",
-                        "line": 92
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 102,
-                        "durationMicroseconds": 65,
-                        "errorMessage": "",
-                        "functionName": "type",
-                        "line": 92
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 47,
-                        "durationMicroseconds": 65,
-                        "errorMessage": "",
-                        "functionName": "target",
-                        "line": 93
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 47,
-                        "durationMicroseconds": 61,
-                        "errorMessage": "",
-                        "functionName": "target",
-                        "line": 69
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 112,
-                        "durationMicroseconds": 64,
-                        "errorMessage": "",
-                        "functionName": "type",
-                        "line": 69
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 47,
-                        "durationMicroseconds": 74,
-                        "errorMessage": "",
-                        "functionName": "target",
-                        "line": 70
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 102,
-                        "durationMicroseconds": 72,
-                        "errorMessage": "",
-                        "functionName": "type",
-                        "line": 70
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 47,
-                        "durationMicroseconds": 63,
-                        "errorMessage": "",
-                        "functionName": "target",
-                        "line": 71
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 47,
-                        "durationMicroseconds": 79,
-                        "errorMessage": "",
-                        "functionName": "target",
-                        "line": 74
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 120,
-                        "durationMicroseconds": 66,
-                        "errorMessage": "",
-                        "functionName": "type",
-                        "line": 74
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 47,
-                        "durationMicroseconds": 86,
-                        "errorMessage": "",
-                        "functionName": "target",
-                        "line": 75
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 102,
-                        "durationMicroseconds": 65,
-                        "errorMessage": "",
-                        "functionName": "type",
-                        "line": 75
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 47,
-                        "durationMicroseconds": 77,
-                        "errorMessage": "",
-                        "functionName": "target",
-                        "line": 76
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 47,
-                        "durationMicroseconds": 61,
-                        "errorMessage": "",
-                        "functionName": "target",
-                        "line": 77
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 109,
-                        "durationMicroseconds": 87,
-                        "errorMessage": "",
-                        "functionName": "type",
-                        "line": 77
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 16,
-                        "durationMicroseconds": 76,
-                        "errorMessage": "",
-                        "functionName": "width",
                         "line": 101
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 25,
-                        "durationMicroseconds": 134,
+                        "column": 47,
+                        "durationMicroseconds": 44,
                         "errorMessage": "",
-                        "functionName": "bottom",
-                        "line": 103
+                        "functionName": "target",
+                        "line": 77
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 21,
-                        "durationMicroseconds": 128,
-                        "errorMessage": "",
-                        "functionName": "radius",
-                        "line": 108
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 20,
-                        "durationMicroseconds": 139,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 109
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 20,
-                        "durationMicroseconds": 127,
-                        "errorMessage": "",
-                        "functionName": "width",
-                        "line": 113
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 22,
-                        "durationMicroseconds": 101,
-                        "errorMessage": "",
-                        "functionName": "enabled",
-                        "line": 114
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 24,
-                        "durationMicroseconds": 183,
-                        "errorMessage": "",
-                        "functionName": "width",
-                        "line": 118
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 25,
-                        "durationMicroseconds": 115,
-                        "errorMessage": "",
-                        "functionName": "height",
-                        "line": 119
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 25,
-                        "durationMicroseconds": 92,
-                        "errorMessage": "",
-                        "functionName": "radius",
-                        "line": 120
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 24,
-                        "durationMicroseconds": 497,
-                        "errorMessage": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant",
-                        "functionName": "color",
-                        "line": 121
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 20,
-                        "durationMicroseconds": 350,
-                        "errorMessage": "",
-                        "functionName": "x",
-                        "line": 123
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 41,
-                        "durationMicroseconds": 97,
-                        "errorMessage": "",
-                        "functionName": "verticalCenter",
-                        "line": 122
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 67,
-                        "durationMicroseconds": 113,
+                        "column": 112,
+                        "durationMicroseconds": 63,
                         "errorMessage": "",
                         "functionName": "type",
-                        "line": 126
+                        "line": 77
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 31,
-                        "durationMicroseconds": 53,
+                        "column": 47,
+                        "durationMicroseconds": 78,
                         "errorMessage": "",
-                        "functionName": "fill",
-                        "line": 131
+                        "functionName": "target",
+                        "line": 78
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 28,
-                        "durationMicroseconds": 114,
+                        "column": 102,
+                        "durationMicroseconds": 43,
                         "errorMessage": "",
-                        "functionName": "width",
-                        "line": 134
+                        "functionName": "type",
+                        "line": 78
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 29,
-                        "durationMicroseconds": 62,
+                        "column": 47,
+                        "durationMicroseconds": 45,
                         "errorMessage": "",
-                        "functionName": "height",
-                        "line": 135
+                        "functionName": "target",
+                        "line": 79
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 32,
-                        "durationMicroseconds": 129,
+                        "column": 47,
+                        "durationMicroseconds": 42,
                         "errorMessage": "",
-                        "functionName": "onClicked",
-                        "line": 136
+                        "functionName": "target",
+                        "line": 82
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 43,
-                        "durationMicroseconds": 49,
+                        "column": 120,
+                        "durationMicroseconds": 43,
                         "errorMessage": "",
-                        "functionName": "centerIn",
-                        "line": 139
+                        "functionName": "type",
+                        "line": 82
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 36,
-                        "durationMicroseconds": 313,
+                        "column": 47,
+                        "durationMicroseconds": 51,
                         "errorMessage": "",
-                        "functionName": "color",
-                        "line": 147
+                        "functionName": "target",
+                        "line": 83
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 55,
-                        "durationMicroseconds": 95,
+                        "column": 102,
+                        "durationMicroseconds": 60,
                         "errorMessage": "",
-                        "functionName": "horizontalCenter",
-                        "line": 143
+                        "functionName": "type",
+                        "line": 83
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 36,
-                        "durationMicroseconds": 315,
+                        "column": 47,
+                        "durationMicroseconds": 51,
                         "errorMessage": "",
-                        "functionName": "color",
-                        "line": 156
+                        "functionName": "target",
+                        "line": 84
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 55,
-                        "durationMicroseconds": 87,
+                        "column": 47,
+                        "durationMicroseconds": 40,
                         "errorMessage": "",
-                        "functionName": "horizontalCenter",
-                        "line": 152
+                        "functionName": "target",
+                        "line": 85
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 42,
-                        "durationMicroseconds": 69,
+                        "column": 109,
+                        "durationMicroseconds": 45,
                         "errorMessage": "",
-                        "functionName": "weight",
-                        "line": 155
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 28,
-                        "durationMicroseconds": 131,
-                        "errorMessage": "",
-                        "functionName": "width",
-                        "line": 163
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 29,
-                        "durationMicroseconds": 98,
-                        "errorMessage": "",
-                        "functionName": "height",
-                        "line": 164
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 32,
-                        "durationMicroseconds": 125,
-                        "errorMessage": "",
-                        "functionName": "onClicked",
-                        "line": 165
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 43,
-                        "durationMicroseconds": 47,
-                        "errorMessage": "",
-                        "functionName": "centerIn",
-                        "line": 168
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 36,
-                        "durationMicroseconds": 361,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 176
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 55,
-                        "durationMicroseconds": 90,
-                        "errorMessage": "",
-                        "functionName": "horizontalCenter",
-                        "line": 172
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 36,
-                        "durationMicroseconds": 302,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 185
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 55,
-                        "durationMicroseconds": 91,
-                        "errorMessage": "",
-                        "functionName": "horizontalCenter",
-                        "line": 181
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 42,
-                        "durationMicroseconds": 68,
-                        "errorMessage": "",
-                        "functionName": "weight",
-                        "line": 184
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 20,
-                        "durationMicroseconds": 82,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 205
+                        "functionName": "type",
+                        "line": 85
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 16,
-                        "durationMicroseconds": 131,
+                        "durationMicroseconds": 52,
                         "errorMessage": "",
-                        "functionName": "x",
-                        "line": 207
+                        "functionName": "width",
+                        "line": 109
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 25,
+                        "durationMicroseconds": 69,
+                        "errorMessage": "",
+                        "functionName": "bottom",
+                        "line": 111
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 21,
-                        "durationMicroseconds": 91,
+                        "durationMicroseconds": 114,
                         "errorMessage": "",
                         "functionName": "radius",
-                        "line": 211
+                        "line": 116
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 20,
+                        "durationMicroseconds": 66,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 117
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 20,
+                        "durationMicroseconds": 84,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 121
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 22,
+                        "durationMicroseconds": 61,
+                        "errorMessage": "",
+                        "functionName": "enabled",
+                        "line": 122
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 24,
-                        "durationMicroseconds": 98,
+                        "durationMicroseconds": 157,
                         "errorMessage": "",
+                        "functionName": "width",
+                        "line": 126
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 25,
+                        "durationMicroseconds": 81,
+                        "errorMessage": "",
+                        "functionName": "height",
+                        "line": 127
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 25,
+                        "durationMicroseconds": 108,
+                        "errorMessage": "",
+                        "functionName": "radius",
+                        "line": 128
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 24,
+                        "durationMicroseconds": 334,
+                        "errorMessage": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: call to method rgba, returning QVariant -> QColor stored as QVariant",
                         "functionName": "color",
-                        "line": 218
+                        "line": 129
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 20,
-                        "durationMicroseconds": 184,
+                        "durationMicroseconds": 188,
                         "errorMessage": "",
                         "functionName": "x",
-                        "line": 219
+                        "line": 131
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 20,
-                        "durationMicroseconds": 162,
+                        "column": 41,
+                        "durationMicroseconds": 87,
                         "errorMessage": "",
-                        "functionName": "y",
-                        "line": 220
+                        "functionName": "verticalCenter",
+                        "line": 130
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 30,
-                        "durationMicroseconds": 61,
+                        "column": 67,
+                        "durationMicroseconds": 56,
                         "errorMessage": "",
-                        "functionName": "enabled",
-                        "line": 225
+                        "functionName": "type",
+                        "line": 134
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 31,
+                        "durationMicroseconds": 36,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 139
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 28,
+                        "durationMicroseconds": 495,
+                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
+                        "functionName": "model",
+                        "line": 142
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 58,
+                        "durationMicroseconds": 216,
+                        "errorMessage": "Cannot access value for name root",
+                        "functionName": "selected",
+                        "line": 151
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 32,
-                        "durationMicroseconds": 142,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: mobileSearchField",
-                        "functionName": "onClicked",
-                        "line": 226
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 35,
-                        "durationMicroseconds": 50,
-                        "errorMessage": "",
-                        "functionName": "fill",
-                        "line": 223
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 26,
-                        "durationMicroseconds": 75,
-                        "errorMessage": "",
-                        "functionName": "enabled",
-                        "line": 238
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 28,
-                        "durationMicroseconds": 233,
-                        "errorMessage": "",
-                        "functionName": "onClicked",
-                        "line": 239
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 28,
-                        "durationMicroseconds": 114,
-                        "errorMessage": "",
-                        "functionName": "onPressed",
-                        "line": 244
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 29,
-                        "durationMicroseconds": 84,
-                        "errorMessage": "",
-                        "functionName": "onReleased",
-                        "line": 245
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 29,
-                        "durationMicroseconds": 72,
-                        "errorMessage": "",
-                        "functionName": "onCanceled",
-                        "line": 246
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 31,
-                        "durationMicroseconds": 43,
-                        "errorMessage": "",
-                        "functionName": "fill",
-                        "line": 237
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 26,
-                        "durationMicroseconds": 94,
-                        "errorMessage": "",
-                        "functionName": "visible",
-                        "line": 260
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 31,
-                        "durationMicroseconds": 107,
-                        "errorMessage": "",
-                        "functionName": "left",
-                        "line": 252
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 32,
-                        "durationMicroseconds": 71,
-                        "errorMessage": "",
-                        "functionName": "right",
-                        "line": 254
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 30,
-                        "durationMicroseconds": 67,
-                        "errorMessage": "",
-                        "functionName": "top",
-                        "line": 256
+                        "durationMicroseconds": 80,
+                        "errorMessage": "Cannot access value for name root",
+                        "functionName": "width",
+                        "line": 153
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 33,
+                        "durationMicroseconds": 72,
+                        "errorMessage": "",
+                        "functionName": "height",
+                        "line": 154
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 36,
+                        "durationMicroseconds": 33,
+                        "errorMessage": "Cannot access value for name root",
+                        "functionName": "onClicked",
+                        "line": 155
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 47,
+                        "durationMicroseconds": 43,
+                        "errorMessage": "",
+                        "functionName": "centerIn",
+                        "line": 158
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 41,
+                        "durationMicroseconds": 12,
+                        "errorMessage": "Cannot load property icon from (component in D:/clipboard/Clipboard/ui/components/MobileBottomNav.qml)::modelData with type QVariant.",
+                        "functionName": "source",
+                        "line": 163
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 40,
+                        "durationMicroseconds": 225,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 166
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 59,
+                        "durationMicroseconds": 67,
+                        "errorMessage": "",
+                        "functionName": "horizontalCenter",
+                        "line": 162
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 39,
+                        "durationMicroseconds": 11,
+                        "errorMessage": "Cannot load property label from (component in D:/clipboard/Clipboard/ui/components/MobileBottomNav.qml)::modelData with type QVariant.",
+                        "functionName": "text",
+                        "line": 172
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 40,
+                        "durationMicroseconds": 201,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 175
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 59,
+                        "durationMicroseconds": 78,
+                        "errorMessage": "",
+                        "functionName": "horizontalCenter",
+                        "line": 171
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 46,
+                        "durationMicroseconds": 88,
+                        "errorMessage": "",
+                        "functionName": "weight",
+                        "line": 174
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 20,
+                        "durationMicroseconds": 140,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 196
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 16,
+                        "durationMicroseconds": 246,
+                        "errorMessage": "",
+                        "functionName": "x",
+                        "line": 198
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 21,
+                        "durationMicroseconds": 187,
+                        "errorMessage": "",
+                        "functionName": "radius",
+                        "line": 202
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 24,
+                        "durationMicroseconds": 197,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 209
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 20,
+                        "durationMicroseconds": 193,
+                        "errorMessage": "",
+                        "functionName": "x",
+                        "line": 210
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 20,
+                        "durationMicroseconds": 193,
+                        "errorMessage": "",
+                        "functionName": "y",
+                        "line": 211
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 30,
+                        "durationMicroseconds": 76,
+                        "errorMessage": "",
+                        "functionName": "enabled",
+                        "line": 216
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 32,
+                        "durationMicroseconds": 91,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: mobileSearchField",
+                        "functionName": "onClicked",
+                        "line": 217
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 35,
+                        "durationMicroseconds": 45,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 214
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 26,
                         "durationMicroseconds": 65,
                         "errorMessage": "",
+                        "functionName": "enabled",
+                        "line": 229
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 28,
+                        "durationMicroseconds": 395,
+                        "errorMessage": "",
+                        "functionName": "onClicked",
+                        "line": 230
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 28,
+                        "durationMicroseconds": 95,
+                        "errorMessage": "",
+                        "functionName": "onPressed",
+                        "line": 235
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 29,
+                        "durationMicroseconds": 71,
+                        "errorMessage": "",
+                        "functionName": "onReleased",
+                        "line": 236
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 29,
+                        "durationMicroseconds": 64,
+                        "errorMessage": "",
+                        "functionName": "onCanceled",
+                        "line": 237
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 31,
+                        "durationMicroseconds": 39,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 228
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 26,
+                        "durationMicroseconds": 76,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 251
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 31,
+                        "durationMicroseconds": 127,
+                        "errorMessage": "",
+                        "functionName": "left",
+                        "line": 243
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 32,
+                        "durationMicroseconds": 64,
+                        "errorMessage": "",
+                        "functionName": "right",
+                        "line": 245
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 30,
+                        "durationMicroseconds": 63,
+                        "errorMessage": "",
+                        "functionName": "top",
+                        "line": 247
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 33,
+                        "durationMicroseconds": 60,
+                        "errorMessage": "",
                         "functionName": "bottom",
-                        "line": 257
+                        "line": 248
                     },
                     {
                         "codegenSuccessful": false,
@@ -745,7 +705,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"placeholderTextColor\".",
                         "functionName": "placeholderTextColor",
-                        "line": 267
+                        "line": 258
                     },
                     {
                         "codegenSuccessful": false,
@@ -753,7 +713,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"color\".",
                         "functionName": "color",
-                        "line": 268
+                        "line": 259
                     },
                     {
                         "codegenSuccessful": false,
@@ -761,7 +721,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"inputMethodHints\".",
                         "functionName": "inputMethodHints",
-                        "line": 271
+                        "line": 262
                     },
                     {
                         "codegenSuccessful": false,
@@ -769,7 +729,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find signal \"textChanged\".",
                         "functionName": "onTextChanged",
-                        "line": 273
+                        "line": 264
                     },
                     {
                         "codegenSuccessful": false,
@@ -777,15 +737,15 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find signal \"accepted\".",
                         "functionName": "onAccepted",
-                        "line": 275
+                        "line": 266
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 16,
-                        "durationMicroseconds": 53,
+                        "durationMicroseconds": 58,
                         "errorMessage": "",
                         "functionName": "width",
-                        "line": 295
+                        "line": 286
                     },
                     {
                         "codegenSuccessful": true,
@@ -793,7 +753,7 @@
                         "durationMicroseconds": 64,
                         "errorMessage": "",
                         "functionName": "bottom",
-                        "line": 294
+                        "line": 285
                     }
                 ],
                 "filePath": "D:/clipboard/Clipboard/ui/components/MobileBottomNav.qml"

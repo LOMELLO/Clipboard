@@ -697,11 +697,13 @@ D:/clipboard/build-android/ClipboardApp_autogen/4JHSZPXBLP/moc_server.cpp: D:/cl
   C:/Users/nikit/AppData/Local/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/wchar.h \
   C:/Users/nikit/AppData/Local/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/wctype.h \
   C:/Users/nikit/AppData/Local/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/xlocale.h \
+  D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QHash \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QList \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QMap \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QObject \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QString \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QStringList \
+  D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QTimer \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QVariant \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QVariantList \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QVariantMap \
@@ -712,6 +714,7 @@ D:/clipboard/build-android/ClipboardApp_autogen/4JHSZPXBLP/moc_server.cpp: D:/cl
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/q20type_traits.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/q20utility.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/q23utility.h \
+  D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qabstracteventdispatcher.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qalgorithms.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qanystringview.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qarraydata.h \
@@ -721,6 +724,7 @@ D:/clipboard/build-android/ClipboardApp_autogen/4JHSZPXBLP/moc_server.cpp: D:/cl
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qatomic.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qatomic_cxx11.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qbasicatomic.h \
+  D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qbasictimer.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qbindingstorage.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qbytearray.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qbytearrayalgorithms.h \
@@ -739,7 +743,10 @@ D:/clipboard/build-android/ClipboardApp_autogen/4JHSZPXBLP/moc_server.cpp: D:/cl
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qcontiguouscache.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qdarwinhelpers.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qdatastream.h \
+  D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qdeadlinetimer.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qdebug.h \
+  D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qelapsedtimer.h \
+  D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qeventloop.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qexceptionhandling.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qflags.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qfloat16.h \
@@ -809,6 +816,7 @@ D:/clipboard/build-android/ClipboardApp_autogen/4JHSZPXBLP/moc_server.cpp: D:/cl
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qtenvironmentvariables.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qtextstream.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qtformat_impl.h \
+  D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qtimer.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qtmetamacros.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qtnoop.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/qtpreprocessorsupport.h \

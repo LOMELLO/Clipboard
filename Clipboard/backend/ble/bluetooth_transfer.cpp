@@ -1,4 +1,5 @@
 #include "bluetooth_transfer.h"
+#include "input/remote_input.h"
 
 #include <QFile>
 #include <QFileInfo>
@@ -6,6 +7,7 @@
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QTimer>
+#include <utility>
 
 namespace {
 QString message(const char *text) { return BluetoothTransfer::tr(text); }
@@ -84,6 +86,17 @@ QByteArray BluetoothProtocol::encodeItem(const QVariantMap &item, QString *error
     return "A:" + QJsonDocument(QJsonObject{{"v", 1}, {"items", attachments}}).toJson(QJsonDocument::Compact) + '\n';
 }
 
+QByteArray BluetoothProtocol::encodeInput(const QVariantList &ops, const QString &session, qint64 seq)
+{
+    if (!RemoteInput::validate(ops)) return {};
+    QJsonObject root{{"v", 2}, {"input", QJsonArray::fromVariantList(ops)}};
+    if (!session.isEmpty() && seq > 0) {
+        root.insert("s", session);
+        root.insert("q", seq);
+    }
+    return "A:" + QJsonDocument(root).toJson(QJsonDocument::Compact) + '\n';
+}
+
 bool BluetoothProtocol::decodeLine(const QByteArray &line, QVariantMap *item, QString *error)
 {
     if (error) error->clear();
@@ -104,6 +117,20 @@ bool BluetoothProtocol::decodeLine(const QByteArray &line, QVariantMap *item, QS
 
     const QJsonDocument document = QJsonDocument::fromJson(line.mid(2));
     const QJsonObject root = document.object();
+    if (root.value("v").toDouble() == 2) {
+        const QVariantList ops = root.value("input").toArray().toVariantList();
+        const QString session = root.value("s").toString();
+        const double seq = root.value("q").toDouble();
+        if (!RemoteInput::validate(ops) || session.size() > 64
+                || (!session.isEmpty() && (seq < 1 || seq > 9007199254740991.0 || seq != qint64(seq))))
+            return fail(error, message("Invalid remote keyboard message."));
+        *item = {{"type", "input"}, {"ops", ops}};
+        if (!session.isEmpty()) {
+            item->insert("session", session);
+            item->insert("seq", qint64(seq));
+        }
+        return true;
+    }
     const QJsonArray attachments = root.value("items").toArray();
     if (root.value("v").toDouble() != 1 || attachments.isEmpty() || attachments.size() > MaxFiles)
         return fail(error, message("Invalid Bluetooth attachment message."));
@@ -139,18 +166,19 @@ BluetoothTransfer::BluetoothTransfer(QIODevice *device, QObject *parent)
     QMetaObject::invokeMethod(this, &BluetoothTransfer::readAvailable, Qt::QueuedConnection);
 }
 
-bool BluetoothTransfer::sendFrame(const QByteArray &frame)
+bool BluetoothTransfer::sendFrame(const QByteArray &frame, bool quiet)
 {
     if (frame.isEmpty() || !m_device || !m_device->isWritable()) return false;
     if (frame.size() > BluetoothProtocol::MaxFrameBytes + 1
             || m_output.size() >= 32
             || m_queuedBytes + m_device->bytesToWrite() + frame.size() > 2 * (BluetoothProtocol::MaxFrameBytes + 1)) {
-        emit transferError(tr("Bluetooth is busy. Wait for the current transfer, then copy again."));
+        if (!quiet) emit transferError(tr("Bluetooth is busy. Wait for the current transfer, then copy again."));
         return false;
     }
     m_output.enqueue(frame);
     m_queuedBytes += frame.size();
     m_sending = true;
+    if (!quiet) m_announce = true;
     writeAvailable();
     return m_device && m_device->isWritable();
 }
@@ -163,6 +191,7 @@ void BluetoothTransfer::stop()
     m_output.clear();
     m_offset = m_queuedBytes = 0;
     m_sending = false;
+    m_announce = false;
 }
 
 void BluetoothTransfer::writeAvailable()
@@ -197,7 +226,7 @@ void BluetoothTransfer::writeAvailable()
     }
     if (m_sending && m_output.isEmpty() && m_device->bytesToWrite() == 0) {
         m_sending = false;
-        emit finished();
+        if (std::exchange(m_announce, false)) emit finished();
     }
 }
 

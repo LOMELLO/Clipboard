@@ -2,7 +2,7 @@
     "classes": [
         {
             "className": "UdpServer",
-            "lineNumber": 11,
+            "lineNumber": 13,
             "object": true,
             "qualifiedClassName": "UdpServer",
             "signals": [
@@ -69,8 +69,26 @@
                     "returnType": "void"
                 },
                 {
-                    "access": "private",
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "item",
+                            "type": "QVariantMap"
+                        }
+                    ],
                     "index": 6,
+                    "name": "sendInput",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "name": "closeInputSockets",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 8,
                     "name": "Connection",
                     "returnType": "void"
                 }

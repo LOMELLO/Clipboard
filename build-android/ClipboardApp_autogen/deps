@@ -810,6 +810,7 @@ ClipboardApp_autogen/timestamp: \
 	D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QDir \
 	D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QEvent \
 	D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QFileInfo \
+	D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QHash \
 	D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QIODevice \
 	D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QList \
 	D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QMap \
@@ -1725,6 +1726,12 @@ ClipboardApp_autogen/timestamp: \
 	D:/clipboard/Clipboard/backend/ble/switch.h \
 	D:/clipboard/Clipboard/backend/clipboard_files.cpp \
 	D:/clipboard/Clipboard/backend/clipboard_files.h \
+	D:/clipboard/Clipboard/backend/input/input_injector.h \
+	D:/clipboard/Clipboard/backend/input/input_injector_stub.cpp \
+	D:/clipboard/Clipboard/backend/input/remote_input.cpp \
+	D:/clipboard/Clipboard/backend/input/remote_input.h \
+	D:/clipboard/Clipboard/backend/input/remote_keyboard.cpp \
+	D:/clipboard/Clipboard/backend/input/remote_keyboard.h \
 	D:/clipboard/Clipboard/backend/window_effects/WindowEffects.h \
 	D:/clipboard/Clipboard/backend/window_effects/windowEffects_android.cpp \
 	D:/clipboard/Clipboard/main.cpp \

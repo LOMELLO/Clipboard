@@ -6,7 +6,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 39,
-                        "durationMicroseconds": 270,
+                        "durationMicroseconds": 376,
                         "errorMessage": "",
                         "functionName": "isAndroid",
                         "line": 17
@@ -14,7 +14,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 43,
-                        "durationMicroseconds": 86,
+                        "durationMicroseconds": 134,
                         "errorMessage": "",
                         "functionName": "currentMode",
                         "line": 18
@@ -22,7 +22,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 41,
-                        "durationMicroseconds": 107,
+                        "durationMicroseconds": 152,
                         "errorMessage": "Cannot access value for name palette",
                         "functionName": "hoverColor",
                         "line": 19
@@ -30,7 +30,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 41,
-                        "durationMicroseconds": 72,
+                        "durationMicroseconds": 127,
                         "errorMessage": "Cannot access value for name palette",
                         "functionName": "pressColor",
                         "line": 20
@@ -38,7 +38,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 42,
-                        "durationMicroseconds": 66,
+                        "durationMicroseconds": 144,
                         "errorMessage": "Cannot access value for name palette",
                         "functionName": "borderColor",
                         "line": 21
@@ -46,7 +46,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 42,
-                        "durationMicroseconds": 46,
+                        "durationMicroseconds": 66,
                         "errorMessage": "Cannot access value for name networkSwitch",
                         "functionName": "transportMode",
                         "line": 23
@@ -57,15 +57,15 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Functions without type annotations won't be compiled",
                         "functionName": "applySearch",
-                        "line": 77
+                        "line": 79
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 5,
-                        "durationMicroseconds": 53,
+                        "durationMicroseconds": 88,
                         "errorMessage": "",
                         "functionName": "resetMode",
-                        "line": 80
+                        "line": 82
                     },
                     {
                         "codegenSuccessful": false,
@@ -73,7 +73,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Functions without type annotations won't be compiled",
                         "functionName": "categoryTitle",
-                        "line": 84
+                        "line": 86
                     },
                     {
                         "codegenSuccessful": false,
@@ -81,7 +81,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Functions without type annotations won't be compiled",
                         "functionName": "categoryDescription",
-                        "line": 88
+                        "line": 90
                     },
                     {
                         "codegenSuccessful": false,
@@ -89,23 +89,23 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Functions without type annotations won't be compiled",
                         "functionName": "categoryIcon",
-                        "line": 92
+                        "line": 94
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 28,
-                        "durationMicroseconds": 218,
+                        "durationMicroseconds": 431,
                         "errorMessage": "Cannot access value for name backend",
                         "functionName": "onCompleted",
-                        "line": 66
+                        "line": 67
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 36,
-                        "durationMicroseconds": 12,
+                        "durationMicroseconds": 16,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "highlighted",
-                        "line": 114
+                        "line": 116
                     },
                     {
                         "codegenSuccessful": false,
@@ -113,7 +113,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"width\".",
                         "functionName": "width",
-                        "line": 116
+                        "line": 118
                     },
                     {
                         "codegenSuccessful": false,
@@ -121,7 +121,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"height\".",
                         "functionName": "height",
-                        "line": 117
+                        "line": 119
                     },
                     {
                         "codegenSuccessful": false,
@@ -129,7 +129,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"hoverEnabled\".",
                         "functionName": "hoverEnabled",
-                        "line": 119
+                        "line": 121
                     },
                     {
                         "codegenSuccessful": false,
@@ -137,247 +137,247 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find signal \"clicked\".",
                         "functionName": "onClicked",
-                        "line": 182
+                        "line": 184
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 20,
-                        "durationMicroseconds": 633,
+                        "durationMicroseconds": 551,
                         "errorMessage": "Cannot access value for name categoryButton",
                         "functionName": "color",
-                        "line": 122
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 21,
-                        "durationMicroseconds": 84,
-                        "errorMessage": "Cannot access value for name Qt",
-                        "functionName": "radius",
                         "line": 124
                     },
                     {
                         "codegenSuccessful": false,
+                        "column": 21,
+                        "durationMicroseconds": 68,
+                        "errorMessage": "Cannot access value for name Qt",
+                        "functionName": "radius",
+                        "line": 126
+                    },
+                    {
+                        "codegenSuccessful": false,
                         "column": 27,
-                        "durationMicroseconds": 9,
+                        "durationMicroseconds": 7,
                         "errorMessage": "Cannot access value for name parent",
                         "functionName": "fill",
-                        "line": 129
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 33,
-                        "durationMicroseconds": 124,
-                        "errorMessage": "Cannot access value for name settingsPage",
-                        "functionName": "leftMargin",
-                        "line": 130
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 34,
-                        "durationMicroseconds": 178,
-                        "errorMessage": "Cannot access value for name settingsPage",
-                        "functionName": "rightMargin",
                         "line": 131
                     },
                     {
                         "codegenSuccessful": false,
-                        "column": 25,
-                        "durationMicroseconds": 245,
-                        "errorMessage": "Cannot access value for name categoryButton",
-                        "functionName": "source",
-                        "line": 139
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 24,
-                        "durationMicroseconds": 12,
-                        "errorMessage": "Cannot access value for name palette",
-                        "functionName": "color",
-                        "line": 140
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 27,
-                        "durationMicroseconds": 252,
-                        "errorMessage": "Cannot access value for name categoryButton",
-                        "functionName": "text",
-                        "line": 151
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 28,
-                        "durationMicroseconds": 10,
-                        "errorMessage": "Cannot access value for name palette",
-                        "functionName": "color",
-                        "line": 154
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 28,
-                        "durationMicroseconds": 145,
-                        "errorMessage": "Cannot access value for name Text",
-                        "functionName": "elide",
-                        "line": 155
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 37,
-                        "durationMicroseconds": 226,
+                        "column": 33,
+                        "durationMicroseconds": 104,
                         "errorMessage": "Cannot access value for name settingsPage",
-                        "functionName": "pixelSize",
-                        "line": 152
+                        "functionName": "leftMargin",
+                        "line": 132
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 34,
-                        "durationMicroseconds": 143,
-                        "errorMessage": "Cannot access value for name Font",
-                        "functionName": "weight",
-                        "line": 153
+                        "durationMicroseconds": 93,
+                        "errorMessage": "Cannot access value for name settingsPage",
+                        "functionName": "rightMargin",
+                        "line": 133
                     },
                     {
                         "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 226,
-                        "errorMessage": "Cannot access value for name settingsPage",
-                        "functionName": "visible",
-                        "line": 160
+                        "column": 25,
+                        "durationMicroseconds": 174,
+                        "errorMessage": "Cannot access value for name categoryButton",
+                        "functionName": "source",
+                        "line": 141
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 24,
+                        "durationMicroseconds": 7,
+                        "errorMessage": "Cannot access value for name palette",
+                        "functionName": "color",
+                        "line": 142
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 27,
-                        "durationMicroseconds": 248,
+                        "durationMicroseconds": 189,
                         "errorMessage": "Cannot access value for name categoryButton",
                         "functionName": "text",
-                        "line": 161
+                        "line": 153
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 28,
-                        "durationMicroseconds": 11,
+                        "durationMicroseconds": 6,
                         "errorMessage": "Cannot access value for name palette",
                         "functionName": "color",
+                        "line": 156
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 28,
+                        "durationMicroseconds": 108,
+                        "errorMessage": "Cannot access value for name Text",
+                        "functionName": "elide",
+                        "line": 157
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 37,
+                        "durationMicroseconds": 174,
+                        "errorMessage": "Cannot access value for name settingsPage",
+                        "functionName": "pixelSize",
+                        "line": 154
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 34,
+                        "durationMicroseconds": 108,
+                        "errorMessage": "Cannot access value for name Font",
+                        "functionName": "weight",
+                        "line": 155
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 153,
+                        "errorMessage": "Cannot access value for name settingsPage",
+                        "functionName": "visible",
+                        "line": 162
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 27,
+                        "durationMicroseconds": 165,
+                        "errorMessage": "Cannot access value for name categoryButton",
+                        "functionName": "text",
                         "line": 163
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 28,
-                        "durationMicroseconds": 138,
+                        "durationMicroseconds": 6,
+                        "errorMessage": "Cannot access value for name palette",
+                        "functionName": "color",
+                        "line": 165
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 28,
+                        "durationMicroseconds": 95,
                         "errorMessage": "Cannot access value for name Text",
                         "functionName": "elide",
-                        "line": 164
+                        "line": 166
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 26,
-                        "durationMicroseconds": 196,
+                        "durationMicroseconds": 150,
                         "errorMessage": "Cannot access value for name settingsPage",
                         "functionName": "visible",
-                        "line": 169
+                        "line": 171
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 24,
-                        "durationMicroseconds": 10,
+                        "durationMicroseconds": 6,
                         "errorMessage": "Cannot access value for name palette",
                         "functionName": "color",
-                        "line": 175
+                        "line": 177
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 16,
-                        "durationMicroseconds": 154,
+                        "durationMicroseconds": 100,
                         "errorMessage": "",
                         "functionName": "color",
-                        "line": 196
+                        "line": 198
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 22,
-                        "durationMicroseconds": 72,
+                        "durationMicroseconds": 48,
                         "errorMessage": "",
                         "functionName": "weight",
-                        "line": 195
+                        "line": 197
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 25,
-                        "durationMicroseconds": 254,
+                        "durationMicroseconds": 158,
                         "errorMessage": "",
                         "functionName": "implicitHeight",
-                        "line": 208
+                        "line": 210
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 27,
-                        "durationMicroseconds": 52,
+                        "durationMicroseconds": 34,
                         "errorMessage": "",
                         "functionName": "fill",
-                        "line": 211
+                        "line": 213
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 27,
-                        "durationMicroseconds": 70,
+                        "durationMicroseconds": 64,
                         "errorMessage": "",
                         "functionName": "text",
-                        "line": 221
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 28,
-                        "durationMicroseconds": 98,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 224
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 31,
-                        "durationMicroseconds": 76,
-                        "errorMessage": "",
-                        "functionName": "wrapMode",
-                        "line": 225
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 34,
-                        "durationMicroseconds": 61,
-                        "errorMessage": "",
-                        "functionName": "weight",
                         "line": 223
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 27,
-                        "durationMicroseconds": 69,
-                        "errorMessage": "",
-                        "functionName": "text",
-                        "line": 230
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 30,
-                        "durationMicroseconds": 156,
-                        "errorMessage": "",
-                        "functionName": "visible",
-                        "line": 231
-                    },
-                    {
-                        "codegenSuccessful": true,
                         "column": 28,
-                        "durationMicroseconds": 140,
+                        "durationMicroseconds": 63,
                         "errorMessage": "",
                         "functionName": "color",
-                        "line": 233
+                        "line": 226
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 31,
-                        "durationMicroseconds": 62,
+                        "durationMicroseconds": 45,
                         "errorMessage": "",
                         "functionName": "wrapMode",
-                        "line": 234
+                        "line": 227
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 34,
+                        "durationMicroseconds": 40,
+                        "errorMessage": "",
+                        "functionName": "weight",
+                        "line": 225
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 27,
+                        "durationMicroseconds": 48,
+                        "errorMessage": "",
+                        "functionName": "text",
+                        "line": 232
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 30,
+                        "durationMicroseconds": 121,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 233
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 28,
+                        "durationMicroseconds": 64,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 235
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 31,
+                        "durationMicroseconds": 43,
+                        "errorMessage": "",
+                        "functionName": "wrapMode",
+                        "line": 236
                     },
                     {
                         "codegenSuccessful": false,
@@ -385,103 +385,103 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find signal \"toggled\".",
                         "functionName": "onToggled",
-                        "line": 241
+                        "line": 243
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 35,
-                        "durationMicroseconds": 80,
+                        "durationMicroseconds": 63,
                         "errorMessage": "",
                         "functionName": "alignment",
-                        "line": 240
+                        "line": 242
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 30,
-                        "durationMicroseconds": 60,
+                        "durationMicroseconds": 61,
                         "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
                         "functionName": "values",
-                        "line": 252
+                        "line": 254
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 25,
-                        "durationMicroseconds": 26,
+                        "durationMicroseconds": 20,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "implicitHeight",
-                        "line": 256
+                        "line": 258
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 27,
-                        "durationMicroseconds": 48,
+                        "durationMicroseconds": 38,
                         "errorMessage": "",
                         "functionName": "fill",
-                        "line": 259
+                        "line": 261
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 27,
-                        "durationMicroseconds": 105,
+                        "durationMicroseconds": 52,
                         "errorMessage": "",
                         "functionName": "text",
-                        "line": 268
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 28,
-                        "durationMicroseconds": 137,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 271
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 31,
-                        "durationMicroseconds": 66,
-                        "errorMessage": "",
-                        "functionName": "wrapMode",
-                        "line": 272
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 34,
-                        "durationMicroseconds": 77,
-                        "errorMessage": "",
-                        "functionName": "weight",
                         "line": 270
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 27,
-                        "durationMicroseconds": 72,
-                        "errorMessage": "",
-                        "functionName": "text",
-                        "line": 277
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 30,
-                        "durationMicroseconds": 164,
-                        "errorMessage": "",
-                        "functionName": "visible",
-                        "line": 278
-                    },
-                    {
-                        "codegenSuccessful": true,
                         "column": 28,
-                        "durationMicroseconds": 138,
+                        "durationMicroseconds": 93,
                         "errorMessage": "",
                         "functionName": "color",
-                        "line": 280
+                        "line": 273
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 31,
-                        "durationMicroseconds": 61,
+                        "durationMicroseconds": 46,
                         "errorMessage": "",
                         "functionName": "wrapMode",
-                        "line": 281
+                        "line": 274
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 34,
+                        "durationMicroseconds": 72,
+                        "errorMessage": "",
+                        "functionName": "weight",
+                        "line": 272
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 27,
+                        "durationMicroseconds": 79,
+                        "errorMessage": "",
+                        "functionName": "text",
+                        "line": 279
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 30,
+                        "durationMicroseconds": 98,
+                        "errorMessage": "",
+                        "functionName": "visible",
+                        "line": 280
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 28,
+                        "durationMicroseconds": 99,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 282
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 31,
+                        "durationMicroseconds": 45,
+                        "errorMessage": "",
+                        "functionName": "wrapMode",
+                        "line": 283
                     },
                     {
                         "codegenSuccessful": false,
@@ -489,7 +489,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"model\".",
                         "functionName": "model",
-                        "line": 289
+                        "line": 291
                     },
                     {
                         "codegenSuccessful": false,
@@ -497,7 +497,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"currentIndex\".",
                         "functionName": "currentIndex",
-                        "line": 290
+                        "line": 292
                     },
                     {
                         "codegenSuccessful": false,
@@ -505,7 +505,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find signal \"activated\".",
                         "functionName": "onActivated",
-                        "line": 300
+                        "line": 302
                     },
                     {
                         "codegenSuccessful": false,
@@ -513,23 +513,23 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find signal \"activated\".",
                         "functionName": "onActivated",
-                        "line": 300
+                        "line": 302
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 40,
-                        "durationMicroseconds": 27,
+                        "durationMicroseconds": 21,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "preferredWidth",
-                        "line": 287
+                        "line": 289
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 35,
-                        "durationMicroseconds": 75,
+                        "durationMicroseconds": 53,
                         "errorMessage": "",
                         "functionName": "alignment",
-                        "line": 288
+                        "line": 290
                     },
                     {
                         "codegenSuccessful": false,
@@ -537,7 +537,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"buttonText\".",
                         "functionName": "buttonText",
-                        "line": 293
+                        "line": 295
                     },
                     {
                         "codegenSuccessful": false,
@@ -545,7 +545,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"windowText\".",
                         "functionName": "windowText",
-                        "line": 294
+                        "line": 296
                     },
                     {
                         "codegenSuccessful": false,
@@ -553,7 +553,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"button\".",
                         "functionName": "button",
-                        "line": 295
+                        "line": 297
                     },
                     {
                         "codegenSuccessful": false,
@@ -561,7 +561,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"window\".",
                         "functionName": "window",
-                        "line": 296
+                        "line": 298
                     },
                     {
                         "codegenSuccessful": false,
@@ -569,15 +569,15 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"base\".",
                         "functionName": "base",
-                        "line": 297
+                        "line": 299
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 40,
-                        "durationMicroseconds": 147,
+                        "durationMicroseconds": 126,
                         "errorMessage": "Cannot retrieve a non-object type by ID: comboControl",
                         "functionName": "onCompleted",
-                        "line": 302
+                        "line": 304
                     },
                     {
                         "codegenSuccessful": false,
@@ -585,47 +585,47 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"width\".",
                         "functionName": "width",
-                        "line": 315
+                        "line": 317
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 27,
-                        "durationMicroseconds": 58,
+                        "durationMicroseconds": 18,
                         "errorMessage": "Cannot access value for name modelData",
                         "functionName": "text",
-                        "line": 320
+                        "line": 322
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 28,
-                        "durationMicroseconds": 691,
+                        "durationMicroseconds": 839,
                         "errorMessage": "Cannot access value for name itemMenu",
                         "functionName": "color",
-                        "line": 321
+                        "line": 323
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 40,
-                        "durationMicroseconds": 113,
+                        "durationMicroseconds": 127,
                         "errorMessage": "Cannot access value for name Text",
                         "functionName": "verticalAlignment",
-                        "line": 324
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 28,
-                        "durationMicroseconds": 106,
-                        "errorMessage": "Cannot access value for name Text",
-                        "functionName": "elide",
                         "line": 326
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 28,
-                        "durationMicroseconds": 280,
+                        "durationMicroseconds": 117,
+                        "errorMessage": "Cannot access value for name Text",
+                        "functionName": "elide",
+                        "line": 328
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 28,
+                        "durationMicroseconds": 319,
                         "errorMessage": "Cannot access value for name itemMenu",
                         "functionName": "color",
-                        "line": 331
+                        "line": 333
                     },
                     {
                         "codegenSuccessful": false,
@@ -633,7 +633,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"y\".",
                         "functionName": "y",
-                        "line": 340
+                        "line": 342
                     },
                     {
                         "codegenSuccessful": false,
@@ -641,7 +641,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"width\".",
                         "functionName": "width",
-                        "line": 343
+                        "line": 345
                     },
                     {
                         "codegenSuccessful": false,
@@ -649,111 +649,111 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"implicitHeight\".",
                         "functionName": "implicitHeight",
-                        "line": 344
+                        "line": 346
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 37,
-                        "durationMicroseconds": 12,
+                        "durationMicroseconds": 9,
                         "errorMessage": "Cannot access value for name contentHeight",
                         "functionName": "implicitHeight",
-                        "line": 349
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 28,
-                        "durationMicroseconds": 366,
-                        "errorMessage": "Cannot access value for name comboControl",
-                        "functionName": "model",
-                        "line": 350
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 35,
-                        "durationMicroseconds": 280,
-                        "errorMessage": "Cannot access value for name comboControl",
-                        "functionName": "currentIndex",
                         "line": 351
                     },
                     {
                         "codegenSuccessful": false,
-                        "column": 37,
-                        "durationMicroseconds": 233,
-                        "errorMessage": "Cannot access value for name Flickable",
-                        "functionName": "boundsBehavior",
+                        "column": 28,
+                        "durationMicroseconds": 448,
+                        "errorMessage": "Cannot access value for name comboControl",
+                        "functionName": "model",
                         "line": 352
                     },
                     {
                         "codegenSuccessful": false,
+                        "column": 35,
+                        "durationMicroseconds": 390,
+                        "errorMessage": "Cannot access value for name comboControl",
+                        "functionName": "currentIndex",
+                        "line": 353
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 37,
+                        "durationMicroseconds": 321,
+                        "errorMessage": "Cannot access value for name Flickable",
+                        "functionName": "boundsBehavior",
+                        "line": 354
+                    },
+                    {
+                        "codegenSuccessful": false,
                         "column": 28,
-                        "durationMicroseconds": 125,
+                        "durationMicroseconds": 154,
                         "errorMessage": "Cannot access value for name choiceRow",
                         "functionName": "color",
-                        "line": 358
+                        "line": 360
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 35,
-                        "durationMicroseconds": 96,
+                        "durationMicroseconds": 176,
                         "errorMessage": "Cannot access value for name choiceRow",
                         "functionName": "color",
-                        "line": 359
+                        "line": 361
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 27,
-                        "durationMicroseconds": 64,
+                        "durationMicroseconds": 120,
                         "errorMessage": "",
                         "functionName": "fill",
-                        "line": 378
+                        "line": 380
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 27,
-                        "durationMicroseconds": 53,
+                        "durationMicroseconds": 130,
                         "errorMessage": "",
                         "functionName": "text",
-                        "line": 386
+                        "line": 388
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 28,
-                        "durationMicroseconds": 60,
+                        "durationMicroseconds": 173,
                         "errorMessage": "",
                         "functionName": "color",
-                        "line": 389
+                        "line": 391
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 28,
-                        "durationMicroseconds": 43,
+                        "durationMicroseconds": 100,
                         "errorMessage": "",
                         "functionName": "elide",
-                        "line": 390
+                        "line": 392
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 34,
-                        "durationMicroseconds": 37,
+                        "durationMicroseconds": 125,
                         "errorMessage": "",
                         "functionName": "weight",
-                        "line": 388
+                        "line": 390
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 27,
-                        "durationMicroseconds": 31,
+                        "durationMicroseconds": 77,
                         "errorMessage": "Cannot retrieve a non-object type by ID: slider",
                         "functionName": "text",
-                        "line": 394
+                        "line": 396
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 28,
-                        "durationMicroseconds": 54,
+                        "durationMicroseconds": 149,
                         "errorMessage": "",
                         "functionName": "color",
-                        "line": 396
+                        "line": 398
                     },
                     {
                         "codegenSuccessful": false,
@@ -761,71 +761,71 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"value\".",
                         "functionName": "value",
-                        "line": 405
+                        "line": 407
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 23,
-                        "durationMicroseconds": 64,
+                        "durationMicroseconds": 143,
                         "errorMessage": "",
                         "functionName": "text",
-                        "line": 410
+                        "line": 412
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 26,
-                        "durationMicroseconds": 75,
+                        "durationMicroseconds": 120,
                         "errorMessage": "",
                         "functionName": "visible",
-                        "line": 411
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 24,
-                        "durationMicroseconds": 50,
-                        "errorMessage": "",
-                        "functionName": "color",
                         "line": 413
                     },
                     {
                         "codegenSuccessful": true,
+                        "column": 24,
+                        "durationMicroseconds": 84,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 415
+                    },
+                    {
+                        "codegenSuccessful": true,
                         "column": 27,
-                        "durationMicroseconds": 37,
+                        "durationMicroseconds": 66,
                         "errorMessage": "",
                         "functionName": "wrapMode",
-                        "line": 414
+                        "line": 416
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 18,
-                        "durationMicroseconds": 15,
+                        "durationMicroseconds": 55,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "spacing",
-                        "line": 422
+                        "line": 424
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 23,
-                        "durationMicroseconds": 28,
+                        "durationMicroseconds": 67,
                         "errorMessage": "",
                         "functionName": "fill",
-                        "line": 420
+                        "line": 422
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 26,
-                        "durationMicroseconds": 11,
+                        "durationMicroseconds": 25,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "margins",
-                        "line": 421
+                        "line": 423
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 22,
-                        "durationMicroseconds": 8,
+                        "durationMicroseconds": 17,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "visible",
-                        "line": 425
+                        "line": 427
                     },
                     {
                         "codegenSuccessful": false,
@@ -833,351 +833,351 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find signal \"clicked\".",
                         "functionName": "onClicked",
-                        "line": 460
+                        "line": 462
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 28,
-                        "durationMicroseconds": 393,
+                        "durationMicroseconds": 752,
                         "errorMessage": "Cannot access value for name backButton",
                         "functionName": "color",
-                        "line": 436
+                        "line": 438
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 29,
-                        "durationMicroseconds": 61,
+                        "durationMicroseconds": 118,
                         "errorMessage": "Cannot access value for name Qt",
                         "functionName": "radius",
-                        "line": 437
+                        "line": 439
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 32,
-                        "durationMicroseconds": 9,
+                        "durationMicroseconds": 17,
                         "errorMessage": "Cannot access value for name palette",
                         "functionName": "color",
-                        "line": 449
+                        "line": 451
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 32,
-                        "durationMicroseconds": 5,
+                        "durationMicroseconds": 12,
                         "errorMessage": "Cannot access value for name palette",
                         "functionName": "color",
-                        "line": 456
+                        "line": 458
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 38,
-                        "durationMicroseconds": 125,
+                        "durationMicroseconds": 206,
                         "errorMessage": "Cannot access value for name Font",
                         "functionName": "weight",
-                        "line": 455
+                        "line": 457
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 24,
-                        "durationMicroseconds": 70,
+                        "durationMicroseconds": 198,
                         "errorMessage": "",
                         "functionName": "color",
-                        "line": 470
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 38,
-                        "durationMicroseconds": 50,
-                        "errorMessage": "",
-                        "functionName": "horizontalAlignment",
-                        "line": 471
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 24,
-                        "durationMicroseconds": 84,
-                        "errorMessage": "",
-                        "functionName": "elide",
                         "line": 472
                     },
                     {
                         "codegenSuccessful": true,
+                        "column": 38,
+                        "durationMicroseconds": 83,
+                        "errorMessage": "",
+                        "functionName": "horizontalAlignment",
+                        "line": 473
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 24,
+                        "durationMicroseconds": 71,
+                        "errorMessage": "",
+                        "functionName": "elide",
+                        "line": 474
+                    },
+                    {
+                        "codegenSuccessful": true,
                         "column": 30,
-                        "durationMicroseconds": 35,
+                        "durationMicroseconds": 72,
                         "errorMessage": "",
                         "functionName": "weight",
-                        "line": 469
+                        "line": 471
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 40,
-                        "durationMicroseconds": 33,
+                        "durationMicroseconds": 30,
                         "errorMessage": "Cannot retrieve a non-object type by ID: backButton",
                         "functionName": "preferredWidth",
-                        "line": 476
+                        "line": 478
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 30,
-                        "durationMicroseconds": 22,
+                        "durationMicroseconds": 56,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "sourceComponent",
-                        "line": 483
+                        "line": 485
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 25,
-                        "durationMicroseconds": 161,
+                        "durationMicroseconds": 273,
                         "errorMessage": "",
                         "functionName": "radius",
-                        "line": 499
+                        "line": 501
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 37,
-                        "durationMicroseconds": 46,
+                        "durationMicroseconds": 87,
                         "errorMessage": "",
                         "functionName": "boundsBehavior",
-                        "line": 506
+                        "line": 508
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 28,
-                        "durationMicroseconds": 39,
+                        "durationMicroseconds": 82,
                         "errorMessage": "",
                         "functionName": "model",
-                        "line": 507
+                        "line": 509
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 35,
-                        "durationMicroseconds": 27,
+                        "durationMicroseconds": 59,
                         "errorMessage": "",
                         "functionName": "fill",
-                        "line": 502
+                        "line": 504
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 36,
-                        "durationMicroseconds": 36,
+                        "durationMicroseconds": 131,
                         "errorMessage": "",
                         "functionName": "itemIndex",
-                        "line": 512
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 32,
-                        "durationMicroseconds": 18,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "title",
-                        "line": 513
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 38,
-                        "durationMicroseconds": 12,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "description",
                         "line": 514
                     },
                     {
                         "codegenSuccessful": false,
+                        "column": 32,
+                        "durationMicroseconds": 53,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "title",
+                        "line": 515
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 38,
+                        "durationMicroseconds": 21,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "description",
+                        "line": 516
+                    },
+                    {
+                        "codegenSuccessful": false,
                         "column": 37,
-                        "durationMicroseconds": 11,
+                        "durationMicroseconds": 30,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "iconSource",
-                        "line": 515
+                        "line": 517
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 25,
-                        "durationMicroseconds": 194,
+                        "durationMicroseconds": 248,
                         "errorMessage": "",
                         "functionName": "radius",
-                        "line": 526
+                        "line": 528
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 35,
-                        "durationMicroseconds": 30,
+                        "durationMicroseconds": 55,
                         "errorMessage": "",
                         "functionName": "fill",
-                        "line": 529
+                        "line": 531
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 20,
-                        "durationMicroseconds": 8,
+                        "durationMicroseconds": 16,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "focus",
-                        "line": 542
+                        "line": 544
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 30,
-                        "durationMicroseconds": 57,
+                        "durationMicroseconds": 99,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "onReleased",
-                        "line": 544
+                        "line": 546
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 30,
-                        "durationMicroseconds": 26,
+                        "durationMicroseconds": 48,
                         "errorMessage": "",
                         "functionName": "onReleased",
-                        "line": 544
+                        "line": 546
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 26,
-                        "durationMicroseconds": 9,
+                        "durationMicroseconds": 18,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "visible",
-                        "line": 554
+                        "line": 556
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 33,
-                        "durationMicroseconds": 43,
+                        "durationMicroseconds": 83,
                         "errorMessage": "",
                         "functionName": "boundsBehavior",
-                        "line": 558
+                        "line": 560
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 24,
-                        "durationMicroseconds": 37,
+                        "durationMicroseconds": 75,
                         "errorMessage": "",
                         "functionName": "model",
-                        "line": 559
+                        "line": 561
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 31,
-                        "durationMicroseconds": 26,
+                        "durationMicroseconds": 50,
                         "errorMessage": "",
                         "functionName": "fill",
-                        "line": 553
+                        "line": 555
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 28,
-                        "durationMicroseconds": 42,
+                        "durationMicroseconds": 82,
                         "errorMessage": "",
                         "functionName": "width",
-                        "line": 562
+                        "line": 564
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 28,
-                        "durationMicroseconds": 51,
+                        "durationMicroseconds": 109,
                         "errorMessage": "",
                         "functionName": "color",
-                        "line": 567
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 40,
-                        "durationMicroseconds": 35,
-                        "errorMessage": "",
-                        "functionName": "verticalAlignment",
-                        "line": 568
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 28,
-                        "durationMicroseconds": 41,
-                        "errorMessage": "",
-                        "functionName": "elide",
                         "line": 569
                     },
                     {
                         "codegenSuccessful": true,
+                        "column": 40,
+                        "durationMicroseconds": 79,
+                        "errorMessage": "",
+                        "functionName": "verticalAlignment",
+                        "line": 570
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 28,
+                        "durationMicroseconds": 81,
+                        "errorMessage": "",
+                        "functionName": "elide",
+                        "line": 571
+                    },
+                    {
+                        "codegenSuccessful": true,
                         "column": 34,
-                        "durationMicroseconds": 34,
+                        "durationMicroseconds": 68,
                         "errorMessage": "",
                         "functionName": "weight",
-                        "line": 566
+                        "line": 568
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 32,
-                        "durationMicroseconds": 30,
+                        "durationMicroseconds": 60,
                         "errorMessage": "",
                         "functionName": "itemIndex",
-                        "line": 575
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 28,
-                        "durationMicroseconds": 44,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "title",
-                        "line": 576
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 34,
-                        "durationMicroseconds": 12,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "description",
                         "line": 577
                     },
                     {
                         "codegenSuccessful": false,
-                        "column": 33,
-                        "durationMicroseconds": 11,
+                        "column": 28,
+                        "durationMicroseconds": 29,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "iconSource",
+                        "functionName": "title",
                         "line": 578
                     },
                     {
                         "codegenSuccessful": false,
+                        "column": 34,
+                        "durationMicroseconds": 21,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "description",
+                        "line": 579
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 33,
+                        "durationMicroseconds": 21,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "iconSource",
+                        "line": 580
+                    },
+                    {
+                        "codegenSuccessful": false,
                         "column": 26,
-                        "durationMicroseconds": 7,
+                        "durationMicroseconds": 14,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "visible",
-                        "line": 583
+                        "line": 585
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 31,
-                        "durationMicroseconds": 26,
+                        "durationMicroseconds": 50,
                         "errorMessage": "",
                         "functionName": "fill",
-                        "line": 584
+                        "line": 586
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 23,
-                        "durationMicroseconds": 26,
+                        "durationMicroseconds": 49,
                         "errorMessage": "",
                         "functionName": "contentWidth",
-                        "line": 592
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 24,
-                        "durationMicroseconds": 54,
-                        "errorMessage": "",
-                        "functionName": "contentHeight",
-                        "line": 593
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 29,
-                        "durationMicroseconds": 42,
-                        "errorMessage": "",
-                        "functionName": "flickableDirection",
                         "line": 594
                     },
                     {
                         "codegenSuccessful": true,
+                        "column": 24,
+                        "durationMicroseconds": 76,
+                        "errorMessage": "",
+                        "functionName": "contentHeight",
+                        "line": 595
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 29,
+                        "durationMicroseconds": 157,
+                        "errorMessage": "",
+                        "functionName": "flickableDirection",
+                        "line": 596
+                    },
+                    {
+                        "codegenSuccessful": true,
                         "column": 25,
-                        "durationMicroseconds": 224,
+                        "durationMicroseconds": 227,
                         "errorMessage": "",
                         "functionName": "boundsBehavior",
-                        "line": 595
+                        "line": 597
                     },
                     {
                         "codegenSuccessful": false,
@@ -1185,7 +1185,7 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"visible\".",
                         "functionName": "visible",
-                        "line": 598
+                        "line": 600
                     },
                     {
                         "codegenSuccessful": false,
@@ -1193,111 +1193,111 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Could not find property \"policy\".",
                         "functionName": "policy",
-                        "line": 599
+                        "line": 601
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 20,
-                        "durationMicroseconds": 45,
+                        "durationMicroseconds": 65,
                         "errorMessage": "",
                         "functionName": "width",
-                        "line": 604
+                        "line": 606
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 29,
-                        "durationMicroseconds": 28,
+                        "durationMicroseconds": 39,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "source",
-                        "line": 616
+                        "line": 618
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 28,
-                        "durationMicroseconds": 78,
+                        "durationMicroseconds": 80,
                         "errorMessage": "",
                         "functionName": "color",
-                        "line": 617
+                        "line": 619
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 31,
-                        "durationMicroseconds": 21,
+                        "durationMicroseconds": 27,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "text",
-                        "line": 628
+                        "line": 630
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 32,
-                        "durationMicroseconds": 56,
+                        "durationMicroseconds": 65,
                         "errorMessage": "",
                         "functionName": "color",
-                        "line": 631
+                        "line": 633
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 32,
-                        "durationMicroseconds": 38,
+                        "durationMicroseconds": 78,
                         "errorMessage": "",
                         "functionName": "elide",
-                        "line": 632
+                        "line": 634
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 41,
-                        "durationMicroseconds": 15,
+                        "durationMicroseconds": 28,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "pixelSize",
-                        "line": 629
+                        "line": 631
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 38,
-                        "durationMicroseconds": 36,
+                        "durationMicroseconds": 46,
                         "errorMessage": "",
                         "functionName": "weight",
-                        "line": 630
+                        "line": 632
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 31,
-                        "durationMicroseconds": 22,
+                        "durationMicroseconds": 35,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "text",
-                        "line": 637
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 32,
-                        "durationMicroseconds": 56,
-                        "errorMessage": "",
-                        "functionName": "color",
                         "line": 639
                     },
                     {
                         "codegenSuccessful": true,
+                        "column": 32,
+                        "durationMicroseconds": 82,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 641
+                    },
+                    {
+                        "codegenSuccessful": true,
                         "column": 35,
-                        "durationMicroseconds": 35,
+                        "durationMicroseconds": 47,
                         "errorMessage": "",
                         "functionName": "wrapMode",
-                        "line": 640
+                        "line": 642
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 24,
-                        "durationMicroseconds": 7,
+                        "durationMicroseconds": 11,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "color",
-                        "line": 648
+                        "line": 650
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 26,
-                        "durationMicroseconds": 10,
+                        "durationMicroseconds": 15,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "visible",
-                        "line": 655
+                        "line": 657
                     },
                     {
                         "codegenSuccessful": false,
@@ -1305,775 +1305,79 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Cannot resolve property type  for binding on checked.",
                         "functionName": "checked",
-                        "line": 662
+                        "line": 664
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 39,
-                        "durationMicroseconds": 129,
+                        "durationMicroseconds": 173,
                         "errorMessage": "Cannot access value for name checked",
                         "functionName": "onCheckedChanged",
-                        "line": 663
+                        "line": 665
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 29,
-                        "durationMicroseconds": 114,
+                        "durationMicroseconds": 133,
                         "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
                         "functionName": "values",
-                        "line": 672
+                        "line": 674
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 44,
-                        "durationMicroseconds": 182,
+                        "durationMicroseconds": 185,
                         "errorMessage": "Cannot access value for name currentIndex",
                         "functionName": "onCurrentIndexChanged",
-                        "line": 682
+                        "line": 684
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 44,
-                        "durationMicroseconds": 75,
+                        "durationMicroseconds": 118,
                         "errorMessage": "Cannot find name currentIndex",
                         "functionName": "onCompleted",
-                        "line": 675
+                        "line": 677
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 30,
-                        "durationMicroseconds": 10,
+                        "durationMicroseconds": 16,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "visible",
-                        "line": 695
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on checked.",
-                        "functionName": "checked",
-                        "line": 696
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 39,
-                        "durationMicroseconds": 121,
-                        "errorMessage": "Cannot access value for name checked",
-                        "functionName": "onCheckedChanged",
                         "line": 697
                     },
                     {
                         "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on checked.",
+                        "functionName": "checked",
+                        "line": 698
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 39,
+                        "durationMicroseconds": 142,
+                        "errorMessage": "Cannot access value for name checked",
+                        "functionName": "onCheckedChanged",
+                        "line": 699
+                    },
+                    {
+                        "codegenSuccessful": false,
                         "column": 29,
-                        "durationMicroseconds": 82,
+                        "durationMicroseconds": 92,
                         "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
                         "functionName": "values",
-                        "line": 705
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 35,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
-                        "functionName": "currentIndex",
-                        "line": 706
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 44,
-                        "durationMicroseconds": 22,
-                        "errorMessage": "Cannot access value for name currentIndex",
-                        "functionName": "onCurrentIndexChanged",
                         "line": 707
                     },
                     {
                         "codegenSuccessful": false,
-                        "column": 26,
-                        "durationMicroseconds": 11,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 715
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on checked.",
-                        "functionName": "checked",
-                        "line": 722
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 39,
-                        "durationMicroseconds": 117,
-                        "errorMessage": "Cannot access value for name checked",
-                        "functionName": "onCheckedChanged",
-                        "line": 723
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 29,
-                        "durationMicroseconds": 75,
-                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
-                        "functionName": "values",
-                        "line": 731
-                    },
-                    {
-                        "codegenSuccessful": false,
                         "column": 35,
                         "durationMicroseconds": 0,
                         "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
                         "functionName": "currentIndex",
-                        "line": 732
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 34,
-                        "durationMicroseconds": 128,
-                        "errorMessage": "Cannot access value for name networkSwitch",
-                        "functionName": "onActivated",
-                        "line": 733
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 34,
-                        "durationMicroseconds": 26,
-                        "errorMessage": "",
-                        "functionName": "onActivated",
-                        "line": 733
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on checked.",
-                        "functionName": "checked",
-                        "line": 740
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 32,
-                        "durationMicroseconds": 102,
-                        "errorMessage": "Cannot access value for name networkSwitch",
-                        "functionName": "onToggled",
-                        "line": 741
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 32,
-                        "durationMicroseconds": 23,
-                        "errorMessage": "",
-                        "functionName": "onToggled",
-                        "line": 741
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 11,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 749
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 9,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 753
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 58,
-                        "durationMicroseconds": 204,
-                        "errorMessage": "Cannot access value for name networkScanner",
-                        "functionName": "found",
-                        "line": 762
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 35,
-                        "durationMicroseconds": 36,
-                        "errorMessage": "Cannot load property length from (component in D:/clipboard/Clipboard/ui/Settings.qml)::found with type QVariant.",
-                        "functionName": "text",
-                        "line": 763
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 36,
-                        "durationMicroseconds": 68,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 768
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 39,
-                        "durationMicroseconds": 41,
-                        "errorMessage": "",
-                        "functionName": "wrapMode",
-                        "line": 769
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 42,
-                        "durationMicroseconds": 37,
-                        "errorMessage": "",
-                        "functionName": "weight",
-                        "line": 767
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 36,
-                        "durationMicroseconds": 53,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 775
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 39,
-                        "durationMicroseconds": 44,
-                        "errorMessage": "",
-                        "functionName": "wrapMode",
-                        "line": 776
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 36,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Could not find signal \"clicked\".",
-                        "functionName": "onClicked",
-                        "line": 782
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 12,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 789
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 9,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 793
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 35,
-                        "durationMicroseconds": 197,
-                        "errorMessage": "Cannot access value for name networkSwitch",
-                        "functionName": "text",
-                        "line": 802
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 36,
-                        "durationMicroseconds": 59,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 805
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 39,
-                        "durationMicroseconds": 37,
-                        "errorMessage": "",
-                        "functionName": "wrapMode",
-                        "line": 806
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 42,
-                        "durationMicroseconds": 78,
-                        "errorMessage": "",
-                        "functionName": "weight",
-                        "line": 804
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 36,
-                        "durationMicroseconds": 54,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 812
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 39,
-                        "durationMicroseconds": 36,
-                        "errorMessage": "",
-                        "functionName": "wrapMode",
-                        "line": 813
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 31,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Could not find property \"text\".",
-                        "functionName": "text",
-                        "line": 818
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 34,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Could not find property \"enabled\".",
-                        "functionName": "enabled",
-                        "line": 819
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 36,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Could not find signal \"clicked\".",
-                        "functionName": "onClicked",
-                        "line": 820
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 30,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 825
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 27,
-                        "durationMicroseconds": 212,
-                        "errorMessage": "Cannot access value for name networkSwitch",
-                        "functionName": "text",
-                        "line": 826
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 28,
-                        "durationMicroseconds": 76,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 828
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 31,
-                        "durationMicroseconds": 35,
-                        "errorMessage": "",
-                        "functionName": "wrapMode",
-                        "line": 829
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 28,
-                        "durationMicroseconds": 152,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "model",
-                        "line": 832
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 59,
-                        "durationMicroseconds": 139,
-                        "errorMessage": "Cannot access value for name bluetoothClient",
-                        "functionName": "isCurrent",
-                        "line": 837
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 39,
-                        "durationMicroseconds": 9,
-                        "errorMessage": "Cannot load property name from (component in D:/clipboard/Clipboard/ui/Settings.qml)::modelData with type QVariant.",
-                        "functionName": "text",
-                        "line": 849
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 40,
-                        "durationMicroseconds": 60,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 852
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 40,
-                        "durationMicroseconds": 38,
-                        "errorMessage": "",
-                        "functionName": "elide",
-                        "line": 853
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 46,
-                        "durationMicroseconds": 118,
-                        "errorMessage": "",
-                        "functionName": "weight",
-                        "line": 851
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 39,
-                        "durationMicroseconds": 23,
-                        "errorMessage": "Cannot load property address from (component in D:/clipboard/Clipboard/ui/Settings.qml)::modelData with type QVariant.",
-                        "functionName": "text",
-                        "line": 857
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 40,
-                        "durationMicroseconds": 58,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 859
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 40,
-                        "durationMicroseconds": 37,
-                        "errorMessage": "",
-                        "functionName": "elide",
-                        "line": 860
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 35,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Could not find property \"text\".",
-                        "functionName": "text",
-                        "line": 865
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 38,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Could not find property \"enabled\".",
-                        "functionName": "enabled",
-                        "line": 866
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 40,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Could not find signal \"clicked\".",
-                        "functionName": "onClicked",
-                        "line": 867
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 421,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 876
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 28,
-                        "durationMicroseconds": 58,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 880
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 31,
-                        "durationMicroseconds": 37,
-                        "errorMessage": "",
-                        "functionName": "wrapMode",
-                        "line": 881
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 10,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 887
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 9,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 891
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 27,
-                        "durationMicroseconds": 259,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "text",
-                        "line": 893
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 28,
-                        "durationMicroseconds": 56,
-                        "errorMessage": "",
-                        "functionName": "color",
-                        "line": 896
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 31,
-                        "durationMicroseconds": 36,
-                        "errorMessage": "",
-                        "functionName": "wrapMode",
-                        "line": 897
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 29,
-                        "durationMicroseconds": 396,
-                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
-                        "functionName": "values",
-                        "line": 904
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 35,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
-                        "functionName": "currentIndex",
-                        "line": 905
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 44,
-                        "durationMicroseconds": 293,
-                        "errorMessage": "Cannot access value for name currentIndex",
-                        "functionName": "onCurrentIndexChanged",
-                        "line": 906
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on checked.",
-                        "functionName": "checked",
-                        "line": 911
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 39,
-                        "durationMicroseconds": 229,
-                        "errorMessage": "Cannot access value for name checked",
-                        "functionName": "onCheckedChanged",
-                        "line": 912
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on checked.",
-                        "functionName": "checked",
-                        "line": 917
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 39,
-                        "durationMicroseconds": 67,
-                        "errorMessage": "Cannot access value for name checked",
-                        "functionName": "onCheckedChanged",
-                        "line": 918
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 26,
-                        "durationMicroseconds": 161,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 926
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 29,
-                        "durationMicroseconds": 496,
-                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
-                        "functionName": "values",
-                        "line": 933
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 35,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
-                        "functionName": "currentIndex",
-                        "line": 934
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 44,
-                        "durationMicroseconds": 1150,
-                        "errorMessage": "Cannot access value for name currentIndex",
-                        "functionName": "onCurrentIndexChanged",
-                        "line": 935
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 29,
-                        "durationMicroseconds": 442,
-                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
-                        "functionName": "values",
-                        "line": 943
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 35,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
-                        "functionName": "currentIndex",
-                        "line": 944
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 44,
-                        "durationMicroseconds": 238,
-                        "errorMessage": "Cannot access value for name currentIndex",
-                        "functionName": "onCurrentIndexChanged",
-                        "line": 945
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 81,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 950
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on checked.",
-                        "functionName": "checked",
-                        "line": 951
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 39,
-                        "durationMicroseconds": 728,
-                        "errorMessage": "Cannot access value for name checked",
-                        "functionName": "onCheckedChanged",
-                        "line": 952
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 26,
-                        "durationMicroseconds": 56,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 963
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on checked.",
-                        "functionName": "checked",
-                        "line": 970
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 39,
-                        "durationMicroseconds": 131,
-                        "errorMessage": "Cannot access value for name checked",
-                        "functionName": "onCheckedChanged",
-                        "line": 971
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on checked.",
-                        "functionName": "checked",
-                        "line": 976
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 39,
-                        "durationMicroseconds": 219,
-                        "errorMessage": "Cannot access value for name checked",
-                        "functionName": "onCheckedChanged",
-                        "line": 977
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 29,
-                        "durationMicroseconds": 599,
-                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
-                        "functionName": "values",
-                        "line": 982
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 35,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
-                        "functionName": "currentIndex",
-                        "line": 983
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 44,
-                        "durationMicroseconds": 217,
-                        "errorMessage": "Cannot access value for name currentIndex",
-                        "functionName": "onCurrentIndexChanged",
-                        "line": 984
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 136,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 989
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on checked.",
-                        "functionName": "checked",
-                        "line": 990
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 39,
-                        "durationMicroseconds": 126,
-                        "errorMessage": "Cannot access value for name checked",
-                        "functionName": "onCheckedChanged",
-                        "line": 991
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 26,
-                        "durationMicroseconds": 85,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 999
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 29,
-                        "durationMicroseconds": 309,
-                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
-                        "functionName": "values",
-                        "line": 1006
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 35,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
-                        "functionName": "currentIndex",
-                        "line": 1007
+                        "line": 708
                     },
                     {
                         "codegenSuccessful": false,
@@ -2081,15 +1385,39 @@
                         "durationMicroseconds": 18,
                         "errorMessage": "Cannot access value for name currentIndex",
                         "functionName": "onCurrentIndexChanged",
-                        "line": 1008
+                        "line": 709
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 26,
+                        "durationMicroseconds": 14,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 717
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on checked.",
+                        "functionName": "checked",
+                        "line": 724
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 39,
+                        "durationMicroseconds": 128,
+                        "errorMessage": "Cannot access value for name checked",
+                        "functionName": "onCheckedChanged",
+                        "line": 725
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 29,
-                        "durationMicroseconds": 196,
+                        "durationMicroseconds": 85,
                         "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
                         "functionName": "values",
-                        "line": 1013
+                        "line": 733
                     },
                     {
                         "codegenSuccessful": false,
@@ -2097,7 +1425,655 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
                         "functionName": "currentIndex",
-                        "line": 1014
+                        "line": 734
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 34,
+                        "durationMicroseconds": 171,
+                        "errorMessage": "Cannot access value for name networkSwitch",
+                        "functionName": "onActivated",
+                        "line": 735
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 34,
+                        "durationMicroseconds": 37,
+                        "errorMessage": "",
+                        "functionName": "onActivated",
+                        "line": 735
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on checked.",
+                        "functionName": "checked",
+                        "line": 742
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 32,
+                        "durationMicroseconds": 146,
+                        "errorMessage": "Cannot access value for name networkSwitch",
+                        "functionName": "onToggled",
+                        "line": 743
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 32,
+                        "durationMicroseconds": 32,
+                        "errorMessage": "",
+                        "functionName": "onToggled",
+                        "line": 743
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 55,
+                        "durationMicroseconds": 150,
+                        "errorMessage": "Cannot access value for name backend",
+                        "functionName": "supported",
+                        "line": 749
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 15,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 750
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 30,
+                        "durationMicroseconds": 48,
+                        "errorMessage": "",
+                        "functionName": "enabled",
+                        "line": 751
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 34,
+                        "durationMicroseconds": 103,
+                        "errorMessage": "Cannot access value for name backend",
+                        "functionName": "description",
+                        "line": 753
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on checked.",
+                        "functionName": "checked",
+                        "line": 755
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 32,
+                        "durationMicroseconds": 91,
+                        "errorMessage": "Cannot access value for name backend",
+                        "functionName": "onToggled",
+                        "line": 756
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 32,
+                        "durationMicroseconds": 27,
+                        "errorMessage": "",
+                        "functionName": "onToggled",
+                        "line": 756
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 13,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 765
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 10,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 769
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 58,
+                        "durationMicroseconds": 243,
+                        "errorMessage": "Cannot access value for name networkScanner",
+                        "functionName": "found",
+                        "line": 778
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 35,
+                        "durationMicroseconds": 54,
+                        "errorMessage": "Cannot load property length from (component in D:/clipboard/Clipboard/ui/Settings.qml)::found with type QVariant.",
+                        "functionName": "text",
+                        "line": 779
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 36,
+                        "durationMicroseconds": 119,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 784
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 39,
+                        "durationMicroseconds": 75,
+                        "errorMessage": "",
+                        "functionName": "wrapMode",
+                        "line": 785
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 42,
+                        "durationMicroseconds": 73,
+                        "errorMessage": "",
+                        "functionName": "weight",
+                        "line": 783
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 36,
+                        "durationMicroseconds": 164,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 791
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 39,
+                        "durationMicroseconds": 70,
+                        "errorMessage": "",
+                        "functionName": "wrapMode",
+                        "line": 792
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 36,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find signal \"clicked\".",
+                        "functionName": "onClicked",
+                        "line": 798
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 29,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 805
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 18,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 809
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 35,
+                        "durationMicroseconds": 354,
+                        "errorMessage": "Cannot access value for name networkSwitch",
+                        "functionName": "text",
+                        "line": 818
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 36,
+                        "durationMicroseconds": 122,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 821
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 39,
+                        "durationMicroseconds": 67,
+                        "errorMessage": "",
+                        "functionName": "wrapMode",
+                        "line": 822
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 42,
+                        "durationMicroseconds": 69,
+                        "errorMessage": "",
+                        "functionName": "weight",
+                        "line": 820
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 36,
+                        "durationMicroseconds": 105,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 828
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 39,
+                        "durationMicroseconds": 64,
+                        "errorMessage": "",
+                        "functionName": "wrapMode",
+                        "line": 829
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 31,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find property \"text\".",
+                        "functionName": "text",
+                        "line": 834
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 34,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find property \"enabled\".",
+                        "functionName": "enabled",
+                        "line": 835
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 36,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find signal \"clicked\".",
+                        "functionName": "onClicked",
+                        "line": 836
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 78,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 841
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 27,
+                        "durationMicroseconds": 317,
+                        "errorMessage": "Cannot access value for name networkSwitch",
+                        "functionName": "text",
+                        "line": 842
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 28,
+                        "durationMicroseconds": 134,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 844
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 31,
+                        "durationMicroseconds": 79,
+                        "errorMessage": "",
+                        "functionName": "wrapMode",
+                        "line": 845
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 28,
+                        "durationMicroseconds": 219,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "model",
+                        "line": 848
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 59,
+                        "durationMicroseconds": 175,
+                        "errorMessage": "Cannot access value for name bluetoothClient",
+                        "functionName": "isCurrent",
+                        "line": 853
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 39,
+                        "durationMicroseconds": 13,
+                        "errorMessage": "Cannot load property name from (component in D:/clipboard/Clipboard/ui/Settings.qml)::modelData with type QVariant.",
+                        "functionName": "text",
+                        "line": 865
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 40,
+                        "durationMicroseconds": 103,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 868
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 40,
+                        "durationMicroseconds": 52,
+                        "errorMessage": "",
+                        "functionName": "elide",
+                        "line": 869
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 46,
+                        "durationMicroseconds": 138,
+                        "errorMessage": "",
+                        "functionName": "weight",
+                        "line": 867
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 39,
+                        "durationMicroseconds": 28,
+                        "errorMessage": "Cannot load property address from (component in D:/clipboard/Clipboard/ui/Settings.qml)::modelData with type QVariant.",
+                        "functionName": "text",
+                        "line": 873
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 40,
+                        "durationMicroseconds": 67,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 875
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 40,
+                        "durationMicroseconds": 94,
+                        "errorMessage": "",
+                        "functionName": "elide",
+                        "line": 876
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 35,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find property \"text\".",
+                        "functionName": "text",
+                        "line": 881
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 38,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find property \"enabled\".",
+                        "functionName": "enabled",
+                        "line": 882
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 40,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find signal \"clicked\".",
+                        "functionName": "onClicked",
+                        "line": 883
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 499,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 892
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 28,
+                        "durationMicroseconds": 81,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 896
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 31,
+                        "durationMicroseconds": 48,
+                        "errorMessage": "",
+                        "functionName": "wrapMode",
+                        "line": 897
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 15,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 903
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 11,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 907
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 27,
+                        "durationMicroseconds": 250,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "text",
+                        "line": 909
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 28,
+                        "durationMicroseconds": 77,
+                        "errorMessage": "",
+                        "functionName": "color",
+                        "line": 912
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 31,
+                        "durationMicroseconds": 46,
+                        "errorMessage": "",
+                        "functionName": "wrapMode",
+                        "line": 913
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 29,
+                        "durationMicroseconds": 111,
+                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
+                        "functionName": "values",
+                        "line": 920
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 35,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
+                        "functionName": "currentIndex",
+                        "line": 921
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 44,
+                        "durationMicroseconds": 22,
+                        "errorMessage": "Cannot access value for name currentIndex",
+                        "functionName": "onCurrentIndexChanged",
+                        "line": 922
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on checked.",
+                        "functionName": "checked",
+                        "line": 927
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 39,
+                        "durationMicroseconds": 16,
+                        "errorMessage": "Cannot access value for name checked",
+                        "functionName": "onCheckedChanged",
+                        "line": 928
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on checked.",
+                        "functionName": "checked",
+                        "line": 933
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 39,
+                        "durationMicroseconds": 14,
+                        "errorMessage": "Cannot access value for name checked",
+                        "functionName": "onCheckedChanged",
+                        "line": 934
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 26,
+                        "durationMicroseconds": 13,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 942
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 29,
+                        "durationMicroseconds": 109,
+                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
+                        "functionName": "values",
+                        "line": 949
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 35,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
+                        "functionName": "currentIndex",
+                        "line": 950
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 44,
+                        "durationMicroseconds": 184,
+                        "errorMessage": "Cannot access value for name currentIndex",
+                        "functionName": "onCurrentIndexChanged",
+                        "line": 951
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 29,
+                        "durationMicroseconds": 111,
+                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
+                        "functionName": "values",
+                        "line": 959
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 35,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
+                        "functionName": "currentIndex",
+                        "line": 960
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 44,
+                        "durationMicroseconds": 17,
+                        "errorMessage": "Cannot access value for name currentIndex",
+                        "functionName": "onCurrentIndexChanged",
+                        "line": 961
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 14,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 966
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on checked.",
+                        "functionName": "checked",
+                        "line": 967
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 39,
+                        "durationMicroseconds": 152,
+                        "errorMessage": "Cannot access value for name checked",
+                        "functionName": "onCheckedChanged",
+                        "line": 968
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 26,
+                        "durationMicroseconds": 15,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 979
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on checked.",
+                        "functionName": "checked",
+                        "line": 986
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 39,
+                        "durationMicroseconds": 16,
+                        "errorMessage": "Cannot access value for name checked",
+                        "functionName": "onCheckedChanged",
+                        "line": 987
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on checked.",
+                        "functionName": "checked",
+                        "line": 992
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 39,
+                        "durationMicroseconds": 14,
+                        "errorMessage": "Cannot access value for name checked",
+                        "functionName": "onCheckedChanged",
+                        "line": 993
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 29,
+                        "durationMicroseconds": 108,
+                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
+                        "functionName": "values",
+                        "line": 998
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 35,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
+                        "functionName": "currentIndex",
+                        "line": 999
                     },
                     {
                         "codegenSuccessful": false,
@@ -2105,7 +2081,15 @@
                         "durationMicroseconds": 15,
                         "errorMessage": "Cannot access value for name currentIndex",
                         "functionName": "onCurrentIndexChanged",
-                        "line": 1015
+                        "line": 1000
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 11,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 1005
                     },
                     {
                         "codegenSuccessful": false,
@@ -2113,39 +2097,87 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Cannot resolve property type  for binding on checked.",
                         "functionName": "checked",
-                        "line": 1020
+                        "line": 1006
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 39,
-                        "durationMicroseconds": 12,
+                        "durationMicroseconds": 14,
                         "errorMessage": "Cannot access value for name checked",
                         "functionName": "onCheckedChanged",
-                        "line": 1021
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on checked.",
-                        "functionName": "checked",
-                        "line": 1026
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 39,
-                        "durationMicroseconds": 12,
-                        "errorMessage": "Cannot access value for name checked",
-                        "functionName": "onCheckedChanged",
-                        "line": 1027
+                        "line": 1007
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 26,
-                        "durationMicroseconds": 12,
+                        "durationMicroseconds": 24,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "visible",
-                        "line": 1035
+                        "line": 1015
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 29,
+                        "durationMicroseconds": 246,
+                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
+                        "functionName": "values",
+                        "line": 1022
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 35,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
+                        "functionName": "currentIndex",
+                        "line": 1023
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 44,
+                        "durationMicroseconds": 18,
+                        "errorMessage": "Cannot access value for name currentIndex",
+                        "functionName": "onCurrentIndexChanged",
+                        "line": 1024
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 29,
+                        "durationMicroseconds": 217,
+                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
+                        "functionName": "values",
+                        "line": 1029
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 35,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
+                        "functionName": "currentIndex",
+                        "line": 1030
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 44,
+                        "durationMicroseconds": 16,
+                        "errorMessage": "Cannot access value for name currentIndex",
+                        "functionName": "onCurrentIndexChanged",
+                        "line": 1031
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on checked.",
+                        "functionName": "checked",
+                        "line": 1036
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 39,
+                        "durationMicroseconds": 14,
+                        "errorMessage": "Cannot access value for name checked",
+                        "functionName": "onCheckedChanged",
+                        "line": 1037
                     },
                     {
                         "codegenSuccessful": false,
@@ -2158,34 +2190,18 @@
                     {
                         "codegenSuccessful": false,
                         "column": 39,
-                        "durationMicroseconds": 13,
+                        "durationMicroseconds": 14,
                         "errorMessage": "Cannot access value for name checked",
                         "functionName": "onCheckedChanged",
                         "line": 1043
                     },
                     {
                         "codegenSuccessful": false,
-                        "column": 29,
-                        "durationMicroseconds": 111,
-                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
-                        "functionName": "values",
-                        "line": 1048
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 35,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
-                        "functionName": "currentIndex",
-                        "line": 1049
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 44,
-                        "durationMicroseconds": 150,
-                        "errorMessage": "Cannot access value for name currentIndex",
-                        "functionName": "onCurrentIndexChanged",
-                        "line": 1050
+                        "column": 26,
+                        "durationMicroseconds": 12,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 1051
                     },
                     {
                         "codegenSuccessful": false,
@@ -2198,42 +2214,18 @@
                     {
                         "codegenSuccessful": false,
                         "column": 39,
-                        "durationMicroseconds": 110,
+                        "durationMicroseconds": 14,
                         "errorMessage": "Cannot access value for name checked",
                         "functionName": "onCheckedChanged",
                         "line": 1059
                     },
                     {
                         "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on checked.",
-                        "functionName": "checked",
-                        "line": 1067
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 39,
-                        "durationMicroseconds": 183,
-                        "errorMessage": "Cannot access value for name checked",
-                        "functionName": "onCheckedChanged",
-                        "line": 1068
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 26,
-                        "durationMicroseconds": 33,
-                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
-                        "functionName": "visible",
-                        "line": 1079
-                    },
-                    {
-                        "codegenSuccessful": false,
                         "column": 29,
-                        "durationMicroseconds": 101,
+                        "durationMicroseconds": 124,
                         "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
                         "functionName": "values",
-                        "line": 1086
+                        "line": 1064
                     },
                     {
                         "codegenSuccessful": false,
@@ -2241,15 +2233,15 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
                         "functionName": "currentIndex",
-                        "line": 1087
+                        "line": 1065
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 44,
-                        "durationMicroseconds": 30,
+                        "durationMicroseconds": 154,
                         "errorMessage": "Cannot access value for name currentIndex",
                         "functionName": "onCurrentIndexChanged",
-                        "line": 1088
+                        "line": 1066
                     },
                     {
                         "codegenSuccessful": false,
@@ -2257,39 +2249,39 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Cannot resolve property type  for binding on checked.",
                         "functionName": "checked",
-                        "line": 1093
+                        "line": 1074
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 39,
-                        "durationMicroseconds": 24,
+                        "durationMicroseconds": 120,
                         "errorMessage": "Cannot access value for name checked",
                         "functionName": "onCheckedChanged",
-                        "line": 1094
+                        "line": 1075
                     },
                     {
                         "codegenSuccessful": false,
                         "column": 30,
-                        "durationMicroseconds": 16,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on checked.",
+                        "functionName": "checked",
+                        "line": 1083
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 39,
+                        "durationMicroseconds": 158,
+                        "errorMessage": "Cannot access value for name checked",
+                        "functionName": "onCheckedChanged",
+                        "line": 1084
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 26,
+                        "durationMicroseconds": 15,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "visible",
-                        "line": 1099
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 30,
-                        "durationMicroseconds": 0,
-                        "errorMessage": "Cannot resolve property type  for binding on checked.",
-                        "functionName": "checked",
-                        "line": 1100
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 39,
-                        "durationMicroseconds": 16,
-                        "errorMessage": "Cannot access value for name checked",
-                        "functionName": "onCheckedChanged",
-                        "line": 1101
+                        "line": 1095
                     },
                     {
                         "codegenSuccessful": false,
@@ -2297,7 +2289,7 @@
                         "durationMicroseconds": 71,
                         "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
                         "functionName": "values",
-                        "line": 1106
+                        "line": 1102
                     },
                     {
                         "codegenSuccessful": false,
@@ -2305,7 +2297,71 @@
                         "durationMicroseconds": 0,
                         "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
                         "functionName": "currentIndex",
-                        "line": 1107
+                        "line": 1103
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 44,
+                        "durationMicroseconds": 16,
+                        "errorMessage": "Cannot access value for name currentIndex",
+                        "functionName": "onCurrentIndexChanged",
+                        "line": 1104
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on checked.",
+                        "functionName": "checked",
+                        "line": 1109
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 39,
+                        "durationMicroseconds": 15,
+                        "errorMessage": "Cannot access value for name checked",
+                        "functionName": "onCheckedChanged",
+                        "line": 1110
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 12,
+                        "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
+                        "functionName": "visible",
+                        "line": 1115
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 30,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on checked.",
+                        "functionName": "checked",
+                        "line": 1116
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 39,
+                        "durationMicroseconds": 22,
+                        "errorMessage": "Cannot access value for name checked",
+                        "functionName": "onCheckedChanged",
+                        "line": 1117
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 29,
+                        "durationMicroseconds": 66,
+                        "errorMessage": "Cannot generate efficient code for storing an array in a non-sequence type",
+                        "functionName": "values",
+                        "line": 1122
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 35,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Cannot resolve property type  for binding on currentIndex.",
+                        "functionName": "currentIndex",
+                        "line": 1123
                     },
                     {
                         "codegenSuccessful": false,
@@ -2313,7 +2369,7 @@
                         "durationMicroseconds": 14,
                         "errorMessage": "Cannot access value for name currentIndex",
                         "functionName": "onCurrentIndexChanged",
-                        "line": 1108
+                        "line": 1124
                     },
                     {
                         "codegenSuccessful": false,
@@ -2321,7 +2377,7 @@
                         "durationMicroseconds": 18,
                         "errorMessage": "Cannot retrieve a non-object type by ID: settingsPage",
                         "functionName": "preferredHeight",
-                        "line": 1114
+                        "line": 1130
                     }
                 ],
                 "filePath": "D:/clipboard/Clipboard/ui/Settings.qml"

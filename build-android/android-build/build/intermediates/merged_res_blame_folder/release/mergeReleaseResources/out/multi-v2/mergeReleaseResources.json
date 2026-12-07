@@ -1248,10 +1248,10 @@
                     "from": {
                         "startLines": "3",
                         "startColumns": "4",
-                        "startOffsets": "138",
+                        "startOffsets": "141",
                         "endLines": "10",
                         "endColumns": "12",
-                        "endOffsets": "625"
+                        "endOffsets": "635"
                     },
                     "to": {
                         "startLines": "145",

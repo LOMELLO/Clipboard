@@ -764,6 +764,7 @@ D:/clipboard/build-android/ClipboardApp_autogen/FVSNT77ZGO/moc_backend.cpp: D:/c
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QDebug \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QDir \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QFileInfo \
+  D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QHash \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QIODevice \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QList \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QMap \
@@ -1005,4 +1006,6 @@ D:/clipboard/build-android/ClipboardApp_autogen/FVSNT77ZGO/moc_backend.cpp: D:/c
   D:/clipboard/Clipboard/backend/ble/bluetooth_transfer.h \
   D:/clipboard/Clipboard/backend/ble/ip.h \
   D:/clipboard/Clipboard/backend/ble/server.h \
-  D:/clipboard/Clipboard/backend/ble/switch.h
+  D:/clipboard/Clipboard/backend/ble/switch.h \
+  D:/clipboard/Clipboard/backend/input/input_injector.h \
+  D:/clipboard/Clipboard/backend/input/remote_input.h

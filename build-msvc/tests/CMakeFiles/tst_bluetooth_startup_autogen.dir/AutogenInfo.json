@@ -53,6 +53,12 @@
 			"MU",
 			"VNPY2RNBEM/moc_switch.cpp",
 			null
+		],
+		[
+			"D:/clipboard/Clipboard/backend/input/remote_input.h",
+			"MU",
+			"HJN2HFOBTD/moc_remote_input.cpp",
+			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
@@ -148,6 +154,7 @@
 		],
 		[ "D:/clipboard/Clipboard/backend/ble/socket.cpp", "MU", null ],
 		[ "D:/clipboard/Clipboard/backend/ble/switch.cpp", "MU", null ],
+		[ "D:/clipboard/Clipboard/backend/input/remote_input.cpp", "MU", null ],
 		[ "D:/clipboard/Clipboard/tests/tst_bluetooth_startup.cpp", "MU", null ]
 	],
 	"UIC_OPTIONS" : [],

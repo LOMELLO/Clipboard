@@ -522,6 +522,8 @@ tst_bluetooth_startup_autogen/timestamp: \
 	D:/clipboard/Clipboard/backend/ble/socket.cpp \
 	D:/clipboard/Clipboard/backend/ble/switch.cpp \
 	D:/clipboard/Clipboard/backend/ble/switch.h \
+	D:/clipboard/Clipboard/backend/input/remote_input.cpp \
+	D:/clipboard/Clipboard/backend/input/remote_input.h \
 	D:/clipboard/Clipboard/resources.qrc \
 	D:/clipboard/Clipboard/tests/CMakeLists.txt \
 	D:/clipboard/Clipboard/tests/tst_bluetooth_startup.cpp \

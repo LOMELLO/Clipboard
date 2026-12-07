@@ -4,5 +4,6 @@ prefer :/Clipboard/
 MobileBottomNav 1.0 ui/components/MobileBottomNav.qml
 Settings 1.0 ui/Settings.qml
 History 1.0 ui/History.qml
+Keyboard 1.0 ui/Keyboard.qml
 depends QtQuick
 

@@ -1,5 +1,6 @@
 #include "backend.h"
 #include "clipboard_files.h"
+#include "input/remote_input.h"
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <memory>
@@ -59,8 +60,17 @@ Backend::~Backend(){
 }
 
 void Backend::handleRemoteData(QVariantMap data){
-    QClipboard *clipboard = QGuiApplication::clipboard();
     const QString type = data.value("type").toString();
+    if (type == "input") {
+        // Remote keyboard: typed into the focused window, never into the clipboard or history.
+        // The same message may arrive over two connections: type it once.
+        if (!m_inputSequence.accept(data.value("session").toString(), data.value("seq").toLongLong())) return;
+        const QVariantList ops = data.value("ops").toList();
+        if (m_allowRemoteInput && RemoteInput::validate(ops)) m_inputInjector.apply(ops);
+        return;
+    }
+
+    QClipboard *clipboard = QGuiApplication::clipboard();
     auto mimeData = std::make_unique<QMimeData>();
     QStringList paths;
     if (type == "text") {
@@ -438,6 +448,18 @@ void Backend::setExcludeImages(bool enabled) {
 
 void Backend::setClearOnExit(bool enabled) {
     m_clearOnExit = enabled;
+}
+
+void Backend::setAllowRemoteInput(bool enabled) {
+    m_allowRemoteInput = enabled;
+}
+
+bool Backend::remoteInputSupported() const {
+    return InputInjector::isSupported();
+}
+
+QString Backend::remoteInputStatus() const {
+    return InputInjector::status();
 }
 
 void Backend::enforceAutoClear() {

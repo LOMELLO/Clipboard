@@ -8,3 +8,4 @@ D:/clipboard/build-android/ClipboardApp_autogen/include/../4JHSZPXBLP/moc_switch
 D:/clipboard/build-android/ClipboardApp_autogen/include/../FVSNT77ZGO/moc_NetworkManager.cpp.json
 D:/clipboard/build-android/ClipboardApp_autogen/include/../FVSNT77ZGO/moc_backend.cpp.json
 D:/clipboard/build-android/ClipboardApp_autogen/include/../LXZCOWZB6T/moc_WindowEffects.cpp.json
+D:/clipboard/build-android/ClipboardApp_autogen/include/../QONHVX6ERD/moc_remote_keyboard.cpp.json

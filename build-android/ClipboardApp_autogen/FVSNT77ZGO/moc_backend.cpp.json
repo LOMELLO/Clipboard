@@ -2,7 +2,7 @@
     "classes": [
         {
             "className": "Backend",
-            "lineNumber": 29,
+            "lineNumber": 31,
             "methods": [
                 {
                     "access": "public",
@@ -117,6 +117,32 @@
                     "index": 13,
                     "name": "setClearOnExit",
                     "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "enabled",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 14,
+                    "name": "setAllowRemoteInput",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 15,
+                    "isConst": true,
+                    "name": "remoteInputSupported",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 16,
+                    "isConst": true,
+                    "name": "remoteInputStatus",
+                    "returnType": "QString"
                 }
             ],
             "object": true,

@@ -4,6 +4,7 @@
     <file alias="ui/components/MobileBottomNav.qml">D:/clipboard/Clipboard/ui/components/MobileBottomNav.qml</file>
     <file alias="ui/Settings.qml">D:/clipboard/Clipboard/ui/Settings.qml</file>
     <file alias="ui/History.qml">D:/clipboard/Clipboard/ui/History.qml</file>
+    <file alias="ui/Keyboard.qml">D:/clipboard/Clipboard/ui/Keyboard.qml</file>
   </qresource>
 </RCC>
 

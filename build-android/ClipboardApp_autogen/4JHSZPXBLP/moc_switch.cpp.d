@@ -721,6 +721,7 @@ D:/clipboard/build-android/ClipboardApp_autogen/4JHSZPXBLP/moc_switch.cpp: D:/cl
   D:/Qt/6.9.3/android_arm64_v8a/include/QtBluetooth/qtbluetoothglobal.h \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QByteArray \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QDebug \
+  D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QHash \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QIODevice \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QList \
   D:/Qt/6.9.3/android_arm64_v8a/include/QtCore/QMap \

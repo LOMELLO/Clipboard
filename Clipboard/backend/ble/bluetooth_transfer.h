@@ -14,9 +14,13 @@ constexpr qint64 MaxFrameBytes = ((MaxPayloadBytes + 2) / 3) * 4 + 64 * 1024;
 
 // T:base64(UTF-8) remains compatible with earlier text-only versions.
 // A:JSON carries a version and an array of named, base64-encoded attachments.
-// Both frame types end in '\n'; JSON escapes newlines in file names.
+// A:JSON with "v": 2 carries remote keyboard input (see input/remote_input.h); older
+// versions reject it as an invalid attachment instead of treating it as text.
+// All frame types end in '\n'; JSON escapes newlines in file names.
 QByteArray encodeText(const QString &text);
 QByteArray encodeItem(const QVariantMap &item, QString *error);
+// session and seq let the receiver drop a message that arrives over a second connection.
+QByteArray encodeInput(const QVariantList &ops, const QString &session = QString(), qint64 seq = 0);
 bool decodeLine(const QByteArray &line, QVariantMap *item, QString *error);
 }
 
@@ -26,7 +30,9 @@ class BluetoothTransfer : public QObject {
     Q_OBJECT
 public:
     explicit BluetoothTransfer(QIODevice *device, QObject *parent = nullptr);
-    bool sendFrame(const QByteArray &frame);
+    // A quiet frame (remote keyboard input) neither reports "finished" nor a busy
+    // connection: the caller shows its own status when sendFrame() returns false.
+    bool sendFrame(const QByteArray &frame, bool quiet = false);
     void stop();
 
 signals:
@@ -45,4 +51,5 @@ private:
     qint64 m_offset = 0;
     qint64 m_queuedBytes = 0;
     bool m_sending = false;
+    bool m_announce = false;
 };

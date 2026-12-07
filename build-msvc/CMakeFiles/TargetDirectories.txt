@@ -35,6 +35,7 @@ D:/clipboard/build-msvc/3rdparty/QHotkey/CMakeFiles/qhotkey_autogen_timestamp_de
 D:/clipboard/build-msvc/3rdparty/QHotkey/CMakeFiles/qhotkey_autogen.dir
 D:/clipboard/build-msvc/tests/CMakeFiles/tst_bluetooth_startup.dir
 D:/clipboard/build-msvc/tests/CMakeFiles/tst_bluetooth_transfer.dir
+D:/clipboard/build-msvc/tests/CMakeFiles/tst_remote_input.dir
 D:/clipboard/build-msvc/tests/CMakeFiles/tst_bluetooth_startup_qmlimportscan.dir
 D:/clipboard/build-msvc/tests/CMakeFiles/tst_bluetooth_transfer_qmlimportscan.dir
 D:/clipboard/build-msvc/tests/CMakeFiles/package.dir
@@ -49,3 +50,5 @@ D:/clipboard/build-msvc/tests/CMakeFiles/tst_bluetooth_startup_autogen_timestamp
 D:/clipboard/build-msvc/tests/CMakeFiles/tst_bluetooth_startup_autogen.dir
 D:/clipboard/build-msvc/tests/CMakeFiles/tst_bluetooth_transfer_autogen_timestamp_deps.dir
 D:/clipboard/build-msvc/tests/CMakeFiles/tst_bluetooth_transfer_autogen.dir
+D:/clipboard/build-msvc/tests/CMakeFiles/tst_remote_input_autogen_timestamp_deps.dir
+D:/clipboard/build-msvc/tests/CMakeFiles/tst_remote_input_autogen.dir

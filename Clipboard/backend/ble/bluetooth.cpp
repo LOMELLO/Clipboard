@@ -133,6 +133,16 @@ void BluetoothServer::sendFrame(const QByteArray &frame)
     }
 }
 
+bool BluetoothServer::sendInputFrame(const QByteArray &frame)
+{
+    bool sent = false;
+    const auto sockets = clientSockets;
+    for (QBluetoothSocket *socket : sockets) {
+        if (auto *transfer = transfers.value(socket)) sent = transfer->sendFrame(frame, true) || sent;
+    }
+    return sent;
+}
+
 void BluetoothServer::clientConnected()
 {
     QBluetoothSocket *socket = rfcommServer->nextPendingConnection();

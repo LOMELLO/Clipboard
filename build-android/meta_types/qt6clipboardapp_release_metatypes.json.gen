@@ -467,7 +467,7 @@
         "classes": [
             {
                 "className": "BluetoothTransfer",
-                "lineNumber": 25,
+                "lineNumber": 29,
                 "object": true,
                 "qualifiedClassName": "BluetoothTransfer",
                 "signals": [
@@ -587,7 +587,7 @@
         "classes": [
             {
                 "className": "UdpServer",
-                "lineNumber": 11,
+                "lineNumber": 13,
                 "object": true,
                 "qualifiedClassName": "UdpServer",
                 "signals": [
@@ -654,8 +654,26 @@
                         "returnType": "void"
                     },
                     {
-                        "access": "private",
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "item",
+                                "type": "QVariantMap"
+                            }
+                        ],
                         "index": 6,
+                        "name": "sendInput",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 7,
+                        "name": "closeInputSockets",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 8,
                         "name": "Connection",
                         "returnType": "void"
                     }
@@ -914,7 +932,7 @@
         "classes": [
             {
                 "className": "Backend",
-                "lineNumber": 29,
+                "lineNumber": 31,
                 "methods": [
                     {
                         "access": "public",
@@ -1029,6 +1047,32 @@
                         "index": 13,
                         "name": "setClearOnExit",
                         "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "enabled",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 14,
+                        "name": "setAllowRemoteInput",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 15,
+                        "isConst": true,
+                        "name": "remoteInputSupported",
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "index": 16,
+                        "isConst": true,
+                        "name": "remoteInputStatus",
+                        "returnType": "QString"
                     }
                 ],
                 "object": true,
@@ -1132,6 +1176,124 @@
             }
         ],
         "inputFile": "WindowEffects.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "RemoteKeyboard",
+                "lineNumber": 15,
+                "methods": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "text",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 1,
+                        "name": "setText",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "text",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 2,
+                        "name": "resetText",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 3,
+                        "isCloned": true,
+                        "name": "resetText",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "name",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "count",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 4,
+                        "name": "pressKey",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "name",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 5,
+                        "isCloned": true,
+                        "name": "pressKey",
+                        "returnType": "void"
+                    }
+                ],
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "name": "ready",
+                        "notify": "statusChanged",
+                        "read": "isReady",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "bool",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 1,
+                        "name": "status",
+                        "notify": "statusChanged",
+                        "read": "status",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false
+                    }
+                ],
+                "qualifiedClassName": "RemoteKeyboard",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "name": "statusChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "remote_keyboard.h",
         "outputRevision": 69
     }
 ]

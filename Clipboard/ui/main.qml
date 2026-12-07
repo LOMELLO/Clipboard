@@ -36,7 +36,7 @@ ApplicationWindow {
         menu: Native.Menu {
             Native.MenuItem { text: "Show/hide"; onTriggered: root.visible ? root.softClose() : root.softOpen() }
             Native.MenuItem { text: "Clear"; onTriggered: { backend.clearHistory() } }
-            Native.MenuItem { text: "Settings"; onTriggered: {root.softOpen(); bottomNav.currentTab = 1 }}
+            Native.MenuItem { text: "Settings"; onTriggered: {root.softOpen(); bottomNav.currentTab = bottomNav.settingsTab }}
             Native.MenuItem { text: "Exit"; onTriggered: Qt.quit() }
         }
         onActivated: function(reason) {
@@ -68,16 +68,22 @@ ApplicationWindow {
             }
         }
 
+        // The order matches the tab indexes in MobileBottomNav
         History {
             id: historyPage
+        }
+
+        // Android only: the phone types on a computer
+        Keyboard {
+            id: keyboardPage
         }
 
         Settings {
             id: settingsPage
             onNavigate: (page) => {
                 if (page === "History.qml") {
-                    bottomNav.currentTab = 0
-                    root.updateWindowSize(0)
+                    bottomNav.currentTab = bottomNav.historyTab
+                    root.updateWindowSize(bottomNav.historyTab)
                 }
             }
         }
@@ -95,9 +101,11 @@ ApplicationWindow {
 
         onNavigate: (page) => {
             if (page === "History.qml") {
-                bottomNav.currentTab = 0
+                bottomNav.currentTab = bottomNav.historyTab
+            } else if (page === "Keyboard.qml") {
+                bottomNav.currentTab = bottomNav.keyboardTab
             } else if (page === "Settings.qml") {
-                bottomNav.currentTab = 1
+                bottomNav.currentTab = bottomNav.settingsTab
             }
             root.updateWindowSize(bottomNav.currentTab)
         }
@@ -181,22 +189,23 @@ ApplicationWindow {
     }
 
     function updateWindowSize(tabIndex) {
-        if (Qt.platform.os === "android") return;
+        // The Keyboard tab exists only on Android
+        if (Qt.platform.os === "android" || tabIndex === bottomNav.keyboardTab) return;
         smoothResize.stop();
-        
+
         root.minimumWidth = 0;
         root.maximumWidth = 9999;
         root.minimumHeight = 0;
         root.maximumHeight = 9999;
 
-        if (tabIndex === 0) {
+        if (tabIndex === bottomNav.historyTab) {
             wAnim.to = 500;
             hAnim.to = historyPage.getRequiredHeight();
-        } else if (tabIndex === 1) {
+        } else if (tabIndex === bottomNav.settingsTab) {
             wAnim.to = 820;
             hAnim.to = 640;
         }
-        
+
         smoothResize.start();
     }
 

@@ -8,4 +8,5 @@
 #include "4JHSZPXBLP/moc_ip.cpp"
 #include "4JHSZPXBLP/moc_server.cpp"
 #include "4JHSZPXBLP/moc_switch.cpp"
+#include "QONHVX6ERD/moc_remote_keyboard.cpp"
 #include "LXZCOWZB6T/moc_WindowEffects.cpp"

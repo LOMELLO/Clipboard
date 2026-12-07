@@ -11,5 +11,6 @@ D:/clipboard/Clipboard/ui/main.qml
 D:/clipboard/Clipboard/ui/components/MobileBottomNav.qml
 D:/clipboard/Clipboard/ui/Settings.qml
 D:/clipboard/Clipboard/ui/History.qml
+D:/clipboard/Clipboard/ui/Keyboard.qml
 --json
 D:/clipboard/build-android/ClipboardApp_qmllint.json

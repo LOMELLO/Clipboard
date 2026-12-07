@@ -21,7 +21,7 @@ apt-get install -y --no-install-recommends \
     ca-certificates curl file xz-utils python3 python3-venv \
     build-essential cmake ninja-build pkg-config \
     imagemagick desktop-file-utils shellcheck \
-    libgl1-mesa-dev libegl1-mesa-dev libvulkan-dev libxkbcommon-dev libx11-dev libxext-dev \
+    libgl1-mesa-dev libegl1-mesa-dev libvulkan-dev libxkbcommon-dev libx11-dev libxext-dev libxtst-dev \
     libfontconfig1 libfreetype6 libglib2.0-0 libdbus-1-3 libgssapi-krb5-2 libssl3 libzstd1 \
     libx11-xcb1 libxkbcommon-x11-0 libsm6 libice6 \
     libxcb1 libxcb-cursor0 libxcb-glx0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 \

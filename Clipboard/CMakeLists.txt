@@ -37,7 +37,30 @@ set(PROJECT_SOURCES
     backend/backend.cpp
     backend/clipboard_files.cpp
     backend/clipboard_files.h
+    backend/input/remote_input.cpp
+    backend/input/remote_input.h
+    backend/input/remote_keyboard.cpp
+    backend/input/remote_keyboard.h
+    backend/input/input_injector.h
 )
+
+# Remote keyboard: how text typed on the phone is entered on this computer.
+# The variables are reused by the tests.
+set(INPUT_INJECTOR_SOURCES ${CMAKE_CURRENT_SOURCE_DIR}/backend/input/input_injector_stub.cpp)
+set(INPUT_INJECTOR_LIBS)
+if(WIN32)
+    set(INPUT_INJECTOR_SOURCES ${CMAKE_CURRENT_SOURCE_DIR}/backend/input/input_injector_win.cpp)
+elseif(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+    find_package(X11)
+    if(X11_FOUND AND X11_XTest_FOUND AND X11_xkbcommon_FOUND)
+        set(INPUT_INJECTOR_SOURCES ${CMAKE_CURRENT_SOURCE_DIR}/backend/input/input_injector_x11.cpp)
+        set(INPUT_INJECTOR_LIBS X11::X11 X11::Xtst X11::xkbcommon)
+    else()
+        message(WARNING "XTest or xkbcommon was not found (install libxtst-dev and libxkbcommon-dev): "
+                        "typing from the phone will be unavailable.")
+    endif()
+endif()
+list(APPEND PROJECT_SOURCES ${INPUT_INJECTOR_SOURCES})
 
 if(WIN32)
     file(WRITE ${CMAKE_CURRENT_BINARY_DIR}/app.rc "IDI_ICON1 ICON DISCARDABLE \"${CMAKE_CURRENT_SOURCE_DIR}/ui/assets/app.ico\"\n")
@@ -114,6 +137,7 @@ qt_add_qml_module(ClipboardApp
         ui/components/MobileBottomNav.qml
         ui/Settings.qml
         ui/History.qml
+        ui/Keyboard.qml
     SOURCES
         backend/backend.h
         backend/backend.cpp
@@ -129,6 +153,7 @@ target_link_libraries(ClipboardApp PRIVATE
     Qt6::Network
     Qt6::Concurrent
     Qt6::Bluetooth
+    ${INPUT_INJECTOR_LIBS}
 )
 
 if(NOT ANDROID)

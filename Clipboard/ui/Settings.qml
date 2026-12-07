@@ -32,6 +32,7 @@ Page {
         property int defaultAction: 0
 
         property bool deviceSync: true
+        property bool allowRemoteInput: false
         property int discoveryMode: 0
         property bool wifiOnly: true
         property bool requireConfirmation: true
@@ -71,6 +72,7 @@ Page {
             backend.setAutoClear(appSettings.autoClear)
             backend.setExcludeImages(appSettings.excludeImages)
             backend.setClearOnExit(appSettings.clearOnExit)
+            backend.setAllowRemoteInput(appSettings.allowRemoteInput && backend.remoteInputSupported())
         }
     }
 
@@ -740,6 +742,20 @@ Page {
                     checked: typeof networkSwitch !== "undefined" && networkSwitch.bluetoothOnStartup
                     onToggled: (checked) => {
                         if (typeof networkSwitch !== "undefined") networkSwitch.bluetoothOnStartup = checked
+                    }
+                }
+                // Remote keyboard: the phone's Keyboard tab types on this computer
+                SettingToggle {
+                    readonly property bool supported: typeof backend !== "undefined" && backend.remoteInputSupported()
+                    visible: !settingsPage.isAndroid
+                    enabled: supported
+                    title: "Typing from phone"
+                    description: (typeof backend !== "undefined" ? backend.remoteInputStatus() : "")
+                        + (supported ? " While this is on, devices in your Wi-Fi network can type here: use it only in networks you trust." : "")
+                    checked: supported && appSettings.allowRemoteInput
+                    onToggled: (checked) => {
+                        appSettings.allowRemoteInput = checked
+                        if (typeof backend !== "undefined") backend.setAllowRemoteInput(checked)
                     }
                 }
 

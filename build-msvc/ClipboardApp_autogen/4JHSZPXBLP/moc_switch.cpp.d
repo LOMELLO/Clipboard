@@ -79,6 +79,7 @@ D:/clipboard/build-msvc/ClipboardApp_autogen/4JHSZPXBLP/moc_switch.cpp: D:/clipb
   D:/Qt/6.9.3/msvc2022_64/include/QtBluetooth/qtbluetoothglobal.h \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QByteArray \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QDebug \
+  D:/Qt/6.9.3/msvc2022_64/include/QtCore/QHash \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QIODevice \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QList \
   D:/Qt/6.9.3/msvc2022_64/include/QtCore/QMap \

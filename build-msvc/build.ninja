@@ -47,7 +47,7 @@ cmake_ninja_workdir = D$:\clipboard\build-msvc\
 #############################################
 # Order-only phony target for ClipboardApp
 
-build cmake_object_order_depends_target_ClipboardApp: phony || .qt\rcc\qrc_ClipboardApp_raw_qml_0.cpp .qt\rcc\qrc_qmake_Clipboard.cpp .rcc\qmlcache\ClipboardApp_qmlcache_loader.cpp .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp .rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp .rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\main_qml.cpp .rcc\qmlcache\ClipboardApp_ui\main_qml.cpp.aotstats ClipboardApp_autogen ClipboardApp_autogen\EWIEGA46WW\qrc_resources.cpp ClipboardApp_autogen\mocs_compilation.cpp ClipboardApp_autogen\timestamp ClipboardApp_autogen_timestamp_deps ClipboardApp_copy_qml ClipboardApp_copy_res ClipboardApp_qmlimportscan Clipboard\ClipboardApp.qmltypes clipboardapp_qmltyperegistrations.cpp cmake_object_order_depends_target_qhotkey meta_types\ClipboardApp_json_file_list.txt meta_types\ClipboardApp_json_file_list.txt.timestamp meta_types\qt6clipboardapp_release_metatypes.json meta_types\qt6clipboardapp_release_metatypes.json.gen
+build cmake_object_order_depends_target_ClipboardApp: phony || .qt\rcc\qrc_ClipboardApp_raw_qml_0.cpp .qt\rcc\qrc_qmake_Clipboard.cpp .rcc\qmlcache\ClipboardApp_qmlcache_loader.cpp .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp .rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp .rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp .rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\main_qml.cpp .rcc\qmlcache\ClipboardApp_ui\main_qml.cpp.aotstats ClipboardApp_autogen ClipboardApp_autogen\EWIEGA46WW\qrc_resources.cpp ClipboardApp_autogen\mocs_compilation.cpp ClipboardApp_autogen\timestamp ClipboardApp_autogen_timestamp_deps ClipboardApp_copy_qml ClipboardApp_copy_res ClipboardApp_qmlimportscan Clipboard\ClipboardApp.qmltypes clipboardapp_qmltyperegistrations.cpp cmake_object_order_depends_target_qhotkey meta_types\ClipboardApp_json_file_list.txt meta_types\ClipboardApp_json_file_list.txt.timestamp meta_types\qt6clipboardapp_release_metatypes.json meta_types\qt6clipboardapp_release_metatypes.json.gen
 
 build CMakeFiles\ClipboardApp.dir\ClipboardApp_autogen\mocs_compilation.cpp.obj: CXX_COMPILER__ClipboardApp_unscanned_Release D$:\clipboard\build-msvc\ClipboardApp_autogen\mocs_compilation.cpp || cmake_object_order_depends_target_ClipboardApp
   DEFINES = -DQT_BLUETOOTH_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMETA_LIB -DQT_QMLMODELS_LIB -DQT_QMLWORKERSCRIPT_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
@@ -157,6 +157,33 @@ build CMakeFiles\ClipboardApp.dir\backend\clipboard_files.cpp.obj: CXX_COMPILER_
   TARGET_COMPILE_PDB = CMakeFiles\ClipboardApp.dir\
   TARGET_PDB = ClipboardApp.pdb
 
+build CMakeFiles\ClipboardApp.dir\backend\input\remote_input.cpp.obj: CXX_COMPILER__ClipboardApp_unscanned_Release D$:\clipboard\Clipboard\backend\input\remote_input.cpp || cmake_object_order_depends_target_ClipboardApp
+  DEFINES = -DQT_BLUETOOTH_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMETA_LIB -DQT_QMLMODELS_LIB -DQT_QMLWORKERSCRIPT_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD -Zc:__cplusplus -permissive- -utf-8
+  INCLUDES = -ID:\clipboard\build-msvc\ClipboardApp_autogen\include -ID:\clipboard\Clipboard\backend\window_effects -ID:\clipboard\Clipboard\backend -ID:\clipboard\Clipboard\backend\ble -ID:\clipboard\Clipboard -ID:\clipboard\Clipboard\3rdparty\QHotkey\QHotkey -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml\6.9.3 -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml\6.9.3\QtQml -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore\6.9.3 -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore\6.9.3\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include -external:ID:\Qt\6.9.3\msvc2022_64\mkspecs\win32-msvc -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlIntegration -external:ID:\Qt\6.9.3\msvc2022_64\include\QtNetwork -external:ID:\Qt\6.9.3\msvc2022_64\include\QtGui -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQuick -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlMeta -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlModels -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlWorkerScript -external:ID:\Qt\6.9.3\msvc2022_64\include\QtOpenGL -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQuickControls2 -external:ID:\Qt\6.9.3\msvc2022_64\include\QtWidgets -external:ID:\Qt\6.9.3\msvc2022_64\include\QtConcurrent -external:ID:\Qt\6.9.3\msvc2022_64\include\QtBluetooth -external:W0
+  OBJECT_DIR = CMakeFiles\ClipboardApp.dir
+  OBJECT_FILE_DIR = CMakeFiles\ClipboardApp.dir\backend\input
+  TARGET_COMPILE_PDB = CMakeFiles\ClipboardApp.dir\
+  TARGET_PDB = ClipboardApp.pdb
+
+build CMakeFiles\ClipboardApp.dir\backend\input\remote_keyboard.cpp.obj: CXX_COMPILER__ClipboardApp_unscanned_Release D$:\clipboard\Clipboard\backend\input\remote_keyboard.cpp || cmake_object_order_depends_target_ClipboardApp
+  DEFINES = -DQT_BLUETOOTH_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMETA_LIB -DQT_QMLMODELS_LIB -DQT_QMLWORKERSCRIPT_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD -Zc:__cplusplus -permissive- -utf-8
+  INCLUDES = -ID:\clipboard\build-msvc\ClipboardApp_autogen\include -ID:\clipboard\Clipboard\backend\window_effects -ID:\clipboard\Clipboard\backend -ID:\clipboard\Clipboard\backend\ble -ID:\clipboard\Clipboard -ID:\clipboard\Clipboard\3rdparty\QHotkey\QHotkey -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml\6.9.3 -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml\6.9.3\QtQml -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore\6.9.3 -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore\6.9.3\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include -external:ID:\Qt\6.9.3\msvc2022_64\mkspecs\win32-msvc -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlIntegration -external:ID:\Qt\6.9.3\msvc2022_64\include\QtNetwork -external:ID:\Qt\6.9.3\msvc2022_64\include\QtGui -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQuick -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlMeta -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlModels -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlWorkerScript -external:ID:\Qt\6.9.3\msvc2022_64\include\QtOpenGL -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQuickControls2 -external:ID:\Qt\6.9.3\msvc2022_64\include\QtWidgets -external:ID:\Qt\6.9.3\msvc2022_64\include\QtConcurrent -external:ID:\Qt\6.9.3\msvc2022_64\include\QtBluetooth -external:W0
+  OBJECT_DIR = CMakeFiles\ClipboardApp.dir
+  OBJECT_FILE_DIR = CMakeFiles\ClipboardApp.dir\backend\input
+  TARGET_COMPILE_PDB = CMakeFiles\ClipboardApp.dir\
+  TARGET_PDB = ClipboardApp.pdb
+
+build CMakeFiles\ClipboardApp.dir\backend\input\input_injector_win.cpp.obj: CXX_COMPILER__ClipboardApp_unscanned_Release D$:\clipboard\Clipboard\backend\input\input_injector_win.cpp || cmake_object_order_depends_target_ClipboardApp
+  DEFINES = -DQT_BLUETOOTH_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMETA_LIB -DQT_QMLMODELS_LIB -DQT_QMLWORKERSCRIPT_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD -Zc:__cplusplus -permissive- -utf-8
+  INCLUDES = -ID:\clipboard\build-msvc\ClipboardApp_autogen\include -ID:\clipboard\Clipboard\backend\window_effects -ID:\clipboard\Clipboard\backend -ID:\clipboard\Clipboard\backend\ble -ID:\clipboard\Clipboard -ID:\clipboard\Clipboard\3rdparty\QHotkey\QHotkey -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml\6.9.3 -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml\6.9.3\QtQml -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore\6.9.3 -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore\6.9.3\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include -external:ID:\Qt\6.9.3\msvc2022_64\mkspecs\win32-msvc -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlIntegration -external:ID:\Qt\6.9.3\msvc2022_64\include\QtNetwork -external:ID:\Qt\6.9.3\msvc2022_64\include\QtGui -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQuick -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlMeta -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlModels -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlWorkerScript -external:ID:\Qt\6.9.3\msvc2022_64\include\QtOpenGL -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQuickControls2 -external:ID:\Qt\6.9.3\msvc2022_64\include\QtWidgets -external:ID:\Qt\6.9.3\msvc2022_64\include\QtConcurrent -external:ID:\Qt\6.9.3\msvc2022_64\include\QtBluetooth -external:W0
+  OBJECT_DIR = CMakeFiles\ClipboardApp.dir
+  OBJECT_FILE_DIR = CMakeFiles\ClipboardApp.dir\backend\input
+  TARGET_COMPILE_PDB = CMakeFiles\ClipboardApp.dir\
+  TARGET_PDB = ClipboardApp.pdb
+
 build CMakeFiles\ClipboardApp.dir\app.rc.res: RC_COMPILER__ClipboardApp_unscanned_Release D$:\clipboard\build-msvc\app.rc || cmake_object_order_depends_target_ClipboardApp
   DEFINES = -DQT_BLUETOOTH_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMETA_LIB -DQT_QMLMODELS_LIB -DQT_QMLWORKERSCRIPT_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
   DEP_FILE = CMakeFiles\ClipboardApp.dir\app.rc.res.d
@@ -239,6 +266,15 @@ build CMakeFiles\ClipboardApp.dir\.rcc\qmlcache\ClipboardApp_ui\History_qml.cpp.
   TARGET_COMPILE_PDB = CMakeFiles\ClipboardApp.dir\
   TARGET_PDB = ClipboardApp.pdb
 
+build CMakeFiles\ClipboardApp.dir\.rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp.obj: CXX_COMPILER__ClipboardApp_unscanned_Release D$:\clipboard\build-msvc\.rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp || cmake_object_order_depends_target_ClipboardApp
+  DEFINES = -DQT_BLUETOOTH_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMETA_LIB -DQT_QMLMODELS_LIB -DQT_QMLWORKERSCRIPT_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD -Zc:__cplusplus -permissive- -utf-8
+  INCLUDES = -ID:\clipboard\build-msvc\ClipboardApp_autogen\include -ID:\clipboard\Clipboard\backend\window_effects -ID:\clipboard\Clipboard\backend -ID:\clipboard\Clipboard\backend\ble -ID:\clipboard\Clipboard -ID:\clipboard\Clipboard\3rdparty\QHotkey\QHotkey -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml\6.9.3 -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml\6.9.3\QtQml -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore\6.9.3 -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore\6.9.3\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include -external:ID:\Qt\6.9.3\msvc2022_64\mkspecs\win32-msvc -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlIntegration -external:ID:\Qt\6.9.3\msvc2022_64\include\QtNetwork -external:ID:\Qt\6.9.3\msvc2022_64\include\QtGui -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQuick -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlMeta -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlModels -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlWorkerScript -external:ID:\Qt\6.9.3\msvc2022_64\include\QtOpenGL -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQuickControls2 -external:ID:\Qt\6.9.3\msvc2022_64\include\QtWidgets -external:ID:\Qt\6.9.3\msvc2022_64\include\QtConcurrent -external:ID:\Qt\6.9.3\msvc2022_64\include\QtBluetooth -external:W0
+  OBJECT_DIR = CMakeFiles\ClipboardApp.dir
+  OBJECT_FILE_DIR = CMakeFiles\ClipboardApp.dir\.rcc\qmlcache\ClipboardApp_ui
+  TARGET_COMPILE_PDB = CMakeFiles\ClipboardApp.dir\
+  TARGET_PDB = ClipboardApp.pdb
+
 build CMakeFiles\ClipboardApp.dir\.qt\rcc\qrc_ClipboardApp_raw_qml_0.cpp.obj: CXX_COMPILER__ClipboardApp_unscanned_Release D$:\clipboard\build-msvc\.qt\rcc\qrc_ClipboardApp_raw_qml_0.cpp || cmake_object_order_depends_target_ClipboardApp
   DEFINES = -DQT_BLUETOOTH_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMETA_LIB -DQT_QMLMODELS_LIB -DQT_QMLWORKERSCRIPT_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
   FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD -Zc:__cplusplus -permissive- -utf-8
@@ -265,7 +301,7 @@ build CMakeFiles\ClipboardApp.dir\ClipboardApp_autogen\EWIEGA46WW\qrc_resources.
 #############################################
 # Link the executable ClipboardApp.exe
 
-build ClipboardApp.exe: CXX_EXECUTABLE_LINKER__ClipboardApp_Release CMakeFiles\ClipboardApp.dir\ClipboardApp_autogen\mocs_compilation.cpp.obj CMakeFiles\ClipboardApp.dir\main.cpp.obj CMakeFiles\ClipboardApp.dir\backend\ble\ip.cpp.obj CMakeFiles\ClipboardApp.dir\backend\ble\socket.cpp.obj CMakeFiles\ClipboardApp.dir\backend\NetworkManager.cpp.obj CMakeFiles\ClipboardApp.dir\backend\ble\bluetooth.cpp.obj CMakeFiles\ClipboardApp.dir\backend\ble\bluetooth_transfer.cpp.obj CMakeFiles\ClipboardApp.dir\backend\ble\bluetooth_client.cpp.obj CMakeFiles\ClipboardApp.dir\backend\ble\bluetooth_reconnect.cpp.obj CMakeFiles\ClipboardApp.dir\backend\ble\switch.cpp.obj CMakeFiles\ClipboardApp.dir\backend\backend.cpp.obj CMakeFiles\ClipboardApp.dir\backend\clipboard_files.cpp.obj CMakeFiles\ClipboardApp.dir\app.rc.res CMakeFiles\ClipboardApp.dir\backend\window_effects\windoweffects_win.cpp.obj CMakeFiles\ClipboardApp.dir\clipboardapp_qmltyperegistrations.cpp.obj CMakeFiles\ClipboardApp.dir\.qt\rcc\qrc_qmake_Clipboard.cpp.obj CMakeFiles\ClipboardApp.dir\.rcc\qmlcache\ClipboardApp_qmlcache_loader.cpp.obj CMakeFiles\ClipboardApp.dir\.rcc\qmlcache\ClipboardApp_ui\main_qml.cpp.obj CMakeFiles\ClipboardApp.dir\.rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp.obj CMakeFiles\ClipboardApp.dir\.rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp.obj CMakeFiles\ClipboardApp.dir\.rcc\qmlcache\ClipboardApp_ui\History_qml.cpp.obj CMakeFiles\ClipboardApp.dir\.qt\rcc\qrc_ClipboardApp_raw_qml_0.cpp.obj CMakeFiles\ClipboardApp.dir\ClipboardApp_autogen\EWIEGA46WW\qrc_resources.cpp.obj | D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QuickControls2.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Widgets.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Concurrent.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Bluetooth.lib 3rdparty\QHotkey\qhotkey.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Quick.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlMeta.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlWorkerScript.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6OpenGL.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlModels.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Qml.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Network.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Gui.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Core.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6EntryPoint.lib || 3rdparty\QHotkey\qhotkey.lib ClipboardApp_autogen ClipboardApp_autogen_timestamp_deps ClipboardApp_copy_qml ClipboardApp_copy_res ClipboardApp_qmlimportscan
+build ClipboardApp.exe: CXX_EXECUTABLE_LINKER__ClipboardApp_Release CMakeFiles\ClipboardApp.dir\ClipboardApp_autogen\mocs_compilation.cpp.obj CMakeFiles\ClipboardApp.dir\main.cpp.obj CMakeFiles\ClipboardApp.dir\backend\ble\ip.cpp.obj CMakeFiles\ClipboardApp.dir\backend\ble\socket.cpp.obj CMakeFiles\ClipboardApp.dir\backend\NetworkManager.cpp.obj CMakeFiles\ClipboardApp.dir\backend\ble\bluetooth.cpp.obj CMakeFiles\ClipboardApp.dir\backend\ble\bluetooth_transfer.cpp.obj CMakeFiles\ClipboardApp.dir\backend\ble\bluetooth_client.cpp.obj CMakeFiles\ClipboardApp.dir\backend\ble\bluetooth_reconnect.cpp.obj CMakeFiles\ClipboardApp.dir\backend\ble\switch.cpp.obj CMakeFiles\ClipboardApp.dir\backend\backend.cpp.obj CMakeFiles\ClipboardApp.dir\backend\clipboard_files.cpp.obj CMakeFiles\ClipboardApp.dir\backend\input\remote_input.cpp.obj CMakeFiles\ClipboardApp.dir\backend\input\remote_keyboard.cpp.obj CMakeFiles\ClipboardApp.dir\backend\input\input_injector_win.cpp.obj CMakeFiles\ClipboardApp.dir\app.rc.res CMakeFiles\ClipboardApp.dir\backend\window_effects\windoweffects_win.cpp.obj CMakeFiles\ClipboardApp.dir\clipboardapp_qmltyperegistrations.cpp.obj CMakeFiles\ClipboardApp.dir\.qt\rcc\qrc_qmake_Clipboard.cpp.obj CMakeFiles\ClipboardApp.dir\.rcc\qmlcache\ClipboardApp_qmlcache_loader.cpp.obj CMakeFiles\ClipboardApp.dir\.rcc\qmlcache\ClipboardApp_ui\main_qml.cpp.obj CMakeFiles\ClipboardApp.dir\.rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp.obj CMakeFiles\ClipboardApp.dir\.rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp.obj CMakeFiles\ClipboardApp.dir\.rcc\qmlcache\ClipboardApp_ui\History_qml.cpp.obj CMakeFiles\ClipboardApp.dir\.rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp.obj CMakeFiles\ClipboardApp.dir\.qt\rcc\qrc_ClipboardApp_raw_qml_0.cpp.obj CMakeFiles\ClipboardApp.dir\ClipboardApp_autogen\EWIEGA46WW\qrc_resources.cpp.obj | D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QuickControls2.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Widgets.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Concurrent.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Bluetooth.lib 3rdparty\QHotkey\qhotkey.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Quick.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlMeta.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlWorkerScript.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6OpenGL.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlModels.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Qml.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Network.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Gui.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Core.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6EntryPoint.lib || 3rdparty\QHotkey\qhotkey.lib ClipboardApp_autogen ClipboardApp_autogen_timestamp_deps ClipboardApp_copy_qml ClipboardApp_copy_res ClipboardApp_qmlimportscan
   FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -MD
   LINK_FLAGS = /machine:x64 /INCREMENTAL:NO /subsystem:windows
   LINK_LIBRARIES = dwmapi.lib  ws2_32.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6QuickControls2.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Widgets.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Concurrent.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Bluetooth.lib  3rdparty\QHotkey\qhotkey.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Quick.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlMeta.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlWorkerScript.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6OpenGL.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlModels.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Qml.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Network.lib  ws2_32.lib  runtimeobject.lib  user32.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Gui.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Core.lib  mpr.lib  userenv.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6EntryPoint.lib  shell32.lib  d3d11.lib  dxgi.lib  dxguid.lib  d3d12.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib
@@ -341,13 +377,13 @@ build ClipboardApp_copy_res: phony CMakeFiles\ClipboardApp_copy_res .qt\Clipboar
 #############################################
 # Utility command for module_ClipboardApp_aotstats_target
 
-build module_ClipboardApp_aotstats_target: phony CMakeFiles\module_ClipboardApp_aotstats_target .rcc\qmlcache\module_ClipboardApp.aotstats .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp .rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp .rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\main_qml.cpp .rcc\qmlcache\ClipboardApp_ui\main_qml.cpp.aotstats clipboardapp_qmltyperegistrations.cpp Clipboard\ClipboardApp.qmltypes ClipboardApp_qmltyperegistration
+build module_ClipboardApp_aotstats_target: phony CMakeFiles\module_ClipboardApp_aotstats_target .rcc\qmlcache\module_ClipboardApp.aotstats .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp .rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp .rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp .rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\main_qml.cpp .rcc\qmlcache\ClipboardApp_ui\main_qml.cpp.aotstats clipboardapp_qmltyperegistrations.cpp Clipboard\ClipboardApp.qmltypes ClipboardApp_qmltyperegistration
 
 
 #############################################
 # Utility command for all_aotstats
 
-build all_aotstats: phony CMakeFiles\all_aotstats .rcc\qmlcache\all_aotstats.aotstats .rcc\qmlcache\all_aotstats.txt .rcc\qmlcache\module_ClipboardApp.aotstats .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp .rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp .rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\main_qml.cpp .rcc\qmlcache\ClipboardApp_ui\main_qml.cpp.aotstats clipboardapp_qmltyperegistrations.cpp Clipboard\ClipboardApp.qmltypes module_ClipboardApp_aotstats_target
+build all_aotstats: phony CMakeFiles\all_aotstats .rcc\qmlcache\all_aotstats.aotstats .rcc\qmlcache\all_aotstats.txt .rcc\qmlcache\module_ClipboardApp.aotstats .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp .rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp .rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp .rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\main_qml.cpp .rcc\qmlcache\ClipboardApp_ui\main_qml.cpp.aotstats clipboardapp_qmltyperegistrations.cpp Clipboard\ClipboardApp.qmltypes module_ClipboardApp_aotstats_target
 
 
 #############################################
@@ -530,9 +566,18 @@ build .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp .rcc\qmlcache\ClipboardApp_u
 
 
 #############################################
+# Custom command for .rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp
+
+build .rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp .rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp.aotstats | ${cmake_ninja_workdir}.rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp ${cmake_ninja_workdir}.rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp.aotstats: CUSTOM_COMMAND D$:\Qt\6.9.3\msvc2022_64\bin\qmlcachegen.exe D$:\clipboard\Clipboard\ui\Keyboard.qml .qt\rcc\qmake_Clipboard.qrc .qt\rcc\ClipboardApp_raw_qml_0.qrc Clipboard\ClipboardApp.qmltypes Clipboard\qmldir
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\clipboard\build-msvc && C:\Strawberry\c\bin\cmake.exe -E make_directory D:/clipboard/build-msvc/.rcc/qmlcache/ClipboardApp_ui && D:\clipboard\build-msvc\.qt\bin\qt_setup_tool_path.bat D:/Qt/6.9.3/msvc2022_64/bin/qmlcachegen.exe --bare --resource-path /Clipboard/ui/Keyboard.qml -I D:/clipboard/build-msvc -I D:/Qt/6.9.3/msvc2022_64/qml -i D:/clipboard/build-msvc/Clipboard/qmldir --resource D:/clipboard/build-msvc/.qt/rcc/qmake_Clipboard.qrc --resource D:/clipboard/build-msvc/.qt/rcc/ClipboardApp_raw_qml_0.qrc --dump-aot-stats --module-id=Clipboard(ClipboardApp) -o D:/clipboard/build-msvc/.rcc/qmlcache/ClipboardApp_ui/Keyboard_qml.cpp D:/clipboard/Clipboard/ui/Keyboard.qml"
+  DESC = Generating .rcc/qmlcache/ClipboardApp_ui/Keyboard_qml.cpp, .rcc/qmlcache/ClipboardApp_ui/Keyboard_qml.cpp.aotstats
+  restat = 1
+
+
+#############################################
 # Custom command for .qt\rcc\qrc_ClipboardApp_raw_qml_0.cpp
 
-build .qt\rcc\qrc_ClipboardApp_raw_qml_0.cpp | ${cmake_ninja_workdir}.qt\rcc\qrc_ClipboardApp_raw_qml_0.cpp: CUSTOM_COMMAND D$:\clipboard\Clipboard\ui\main.qml D$:\clipboard\Clipboard\ui\components\MobileBottomNav.qml D$:\clipboard\Clipboard\ui\Settings.qml D$:\clipboard\Clipboard\ui\History.qml .qt\rcc\ClipboardApp_raw_qml_0.qrc D$:\Qt\6.9.3\msvc2022_64\bin\rcc.exe || 3rdparty\QHotkey\qhotkey.lib 3rdparty\QHotkey\qhotkey_autogen 3rdparty\QHotkey\qhotkey_autogen_timestamp_deps ClipboardApp_autogen ClipboardApp_autogen_timestamp_deps ClipboardApp_copy_qml ClipboardApp_copy_res ClipboardApp_qmlimportscan
+build .qt\rcc\qrc_ClipboardApp_raw_qml_0.cpp | ${cmake_ninja_workdir}.qt\rcc\qrc_ClipboardApp_raw_qml_0.cpp: CUSTOM_COMMAND D$:\clipboard\Clipboard\ui\main.qml D$:\clipboard\Clipboard\ui\components\MobileBottomNav.qml D$:\clipboard\Clipboard\ui\Settings.qml D$:\clipboard\Clipboard\ui\History.qml D$:\clipboard\Clipboard\ui\Keyboard.qml .qt\rcc\ClipboardApp_raw_qml_0.qrc D$:\Qt\6.9.3\msvc2022_64\bin\rcc.exe || 3rdparty\QHotkey\qhotkey.lib 3rdparty\QHotkey\qhotkey_autogen 3rdparty\QHotkey\qhotkey_autogen_timestamp_deps ClipboardApp_autogen ClipboardApp_autogen_timestamp_deps ClipboardApp_copy_qml ClipboardApp_copy_res ClipboardApp_qmlimportscan
   COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\clipboard\build-msvc && D:\Qt\6.9.3\msvc2022_64\bin\rcc.exe --output D:/clipboard/build-msvc/.qt/rcc/qrc_ClipboardApp_raw_qml_0.cpp --name ClipboardApp_raw_qml_0 D:/clipboard/build-msvc/.qt/rcc/ClipboardApp_raw_qml_0.qrc --no-zstd"
   DESC = Running rcc for resource ClipboardApp_raw_qml_0
   restat = 1
@@ -552,7 +597,7 @@ build ClipboardApp_autogen\timestamp ClipboardApp_autogen\mocs_compilation.cpp |
 #############################################
 # Custom command for ClipboardApp_autogen\EWIEGA46WW\qrc_resources.cpp
 
-build ClipboardApp_autogen\EWIEGA46WW\qrc_resources.cpp | ${cmake_ninja_workdir}ClipboardApp_autogen\EWIEGA46WW\qrc_resources.cpp: CUSTOM_COMMAND D$:\clipboard\Clipboard\resources.qrc CMakeFiles\ClipboardApp_autogen.dir\AutoRcc_resources_EWIEGA46WW_Info.json D$:\clipboard\Clipboard\ui\assets\notifications.svg D$:\clipboard\Clipboard\ui\assets\history.svg D$:\clipboard\Clipboard\ui\assets\bluetooth.svg D$:\clipboard\Clipboard\ui\assets\hotkeys.svg D$:\clipboard\Clipboard\ui\assets\privacy.svg D$:\clipboard\Clipboard\ui\assets\settings.svg D$:\clipboard\Clipboard\ui\assets\delete.svg D$:\clipboard\Clipboard\ui\assets\unpin.svg D$:\clipboard\Clipboard\ui\assets\clear.svg D$:\clipboard\Clipboard\ui\assets\back.svg D$:\clipboard\Clipboard\ui\assets\info.svg D$:\clipboard\Clipboard\ui\assets\pin.svg D$:\clipboard\Clipboard\ui\assets\app.png D$:\clipboard\Clipboard\ui\assets\tray_white.svg D$:\clipboard\Clipboard\ui\assets\tray.png D$:\clipboard\Clipboard\ui\assets\point.svg D$:\clipboard\Clipboard\ui\assets\tab.svg D$:\clipboard\Clipboard\ui\assets\appearance.svg D$:\clipboard\Clipboard\ui\assets\search.svg D$:\clipboard\Clipboard\ui\assets\more.svg D$:\clipboard\Clipboard\ui\assets\text.svg D$:\clipboard\Clipboard\ui\assets\tray_black.svg D$:\Qt\6.9.3\msvc2022_64\bin\rcc.exe D$:\Qt\6.9.3\msvc2022_64\bin\rcc.exe || 3rdparty\QHotkey\qhotkey.lib 3rdparty\QHotkey\qhotkey_autogen 3rdparty\QHotkey\qhotkey_autogen_timestamp_deps ClipboardApp_autogen ClipboardApp_autogen_timestamp_deps ClipboardApp_copy_qml ClipboardApp_copy_res ClipboardApp_qmlimportscan
+build ClipboardApp_autogen\EWIEGA46WW\qrc_resources.cpp | ${cmake_ninja_workdir}ClipboardApp_autogen\EWIEGA46WW\qrc_resources.cpp: CUSTOM_COMMAND D$:\clipboard\Clipboard\resources.qrc CMakeFiles\ClipboardApp_autogen.dir\AutoRcc_resources_EWIEGA46WW_Info.json D$:\clipboard\Clipboard\ui\assets\notifications.svg D$:\clipboard\Clipboard\ui\assets\history.svg D$:\clipboard\Clipboard\ui\assets\bluetooth.svg D$:\clipboard\Clipboard\ui\assets\keyboard.svg D$:\clipboard\Clipboard\ui\assets\hotkeys.svg D$:\clipboard\Clipboard\ui\assets\privacy.svg D$:\clipboard\Clipboard\ui\assets\settings.svg D$:\clipboard\Clipboard\ui\assets\delete.svg D$:\clipboard\Clipboard\ui\assets\unpin.svg D$:\clipboard\Clipboard\ui\assets\backspace.svg D$:\clipboard\Clipboard\ui\assets\clear.svg D$:\clipboard\Clipboard\ui\assets\back.svg D$:\clipboard\Clipboard\ui\assets\info.svg D$:\clipboard\Clipboard\ui\assets\pin.svg D$:\clipboard\Clipboard\ui\assets\app.png D$:\clipboard\Clipboard\ui\assets\tray_white.svg D$:\clipboard\Clipboard\ui\assets\tray.png D$:\clipboard\Clipboard\ui\assets\point.svg D$:\clipboard\Clipboard\ui\assets\tab.svg D$:\clipboard\Clipboard\ui\assets\appearance.svg D$:\clipboard\Clipboard\ui\assets\search.svg D$:\clipboard\Clipboard\ui\assets\more.svg D$:\clipboard\Clipboard\ui\assets\text.svg D$:\clipboard\Clipboard\ui\assets\tray_black.svg D$:\clipboard\Clipboard\ui\assets\enter.svg D$:\Qt\6.9.3\msvc2022_64\bin\rcc.exe D$:\Qt\6.9.3\msvc2022_64\bin\rcc.exe || 3rdparty\QHotkey\qhotkey.lib 3rdparty\QHotkey\qhotkey_autogen 3rdparty\QHotkey\qhotkey_autogen_timestamp_deps ClipboardApp_autogen ClipboardApp_autogen_timestamp_deps ClipboardApp_copy_qml ClipboardApp_copy_res ClipboardApp_qmlimportscan
   COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\clipboard\build-msvc && C:\Strawberry\c\bin\cmake.exe -E cmake_autorcc D:/clipboard/build-msvc/CMakeFiles/ClipboardApp_autogen.dir/AutoRcc_resources_EWIEGA46WW_Info.json Release"
   DESC = Automatic RCC for resources.qrc
   restat = 1
@@ -576,21 +621,21 @@ build CMakeFiles\ClipboardApp_qmltyperegistration | ${cmake_ninja_workdir}CMakeF
 #############################################
 # Custom command for CMakeFiles\ClipboardApp_qmllint
 
-build CMakeFiles\ClipboardApp_qmllint | ${cmake_ninja_workdir}CMakeFiles\ClipboardApp_qmllint: CUSTOM_COMMAND D$:\Qt\6.9.3\msvc2022_64\bin\qmllint.exe D$:\clipboard\Clipboard\ui\main.qml D$:\clipboard\Clipboard\ui\components\MobileBottomNav.qml D$:\clipboard\Clipboard\ui\Settings.qml D$:\clipboard\Clipboard\ui\History.qml .rcc\qmllint\ClipboardApp.rsp || ClipboardApp_qmltyperegistration all_qmltyperegistrations
+build CMakeFiles\ClipboardApp_qmllint | ${cmake_ninja_workdir}CMakeFiles\ClipboardApp_qmllint: CUSTOM_COMMAND D$:\Qt\6.9.3\msvc2022_64\bin\qmllint.exe D$:\clipboard\Clipboard\ui\main.qml D$:\clipboard\Clipboard\ui\components\MobileBottomNav.qml D$:\clipboard\Clipboard\ui\Settings.qml D$:\clipboard\Clipboard\ui\History.qml D$:\clipboard\Clipboard\ui\Keyboard.qml .rcc\qmllint\ClipboardApp.rsp || ClipboardApp_qmltyperegistration all_qmltyperegistrations
   COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\clipboard\Clipboard && D:\clipboard\build-msvc\.qt\bin\qt_setup_tool_path.bat D:/Qt/6.9.3/msvc2022_64/bin/qmllint.exe @D:/clipboard/build-msvc/.rcc/qmllint/ClipboardApp.rsp"
 
 
 #############################################
 # Custom command for CMakeFiles\ClipboardApp_qmllint_json
 
-build CMakeFiles\ClipboardApp_qmllint_json | ${cmake_ninja_workdir}CMakeFiles\ClipboardApp_qmllint_json: CUSTOM_COMMAND D$:\Qt\6.9.3\msvc2022_64\bin\qmllint.exe D$:\clipboard\Clipboard\ui\main.qml D$:\clipboard\Clipboard\ui\components\MobileBottomNav.qml D$:\clipboard\Clipboard\ui\Settings.qml D$:\clipboard\Clipboard\ui\History.qml .rcc\qmllint\ClipboardApp_json.rsp || ClipboardApp_qmltyperegistration all_qmltyperegistrations
+build CMakeFiles\ClipboardApp_qmllint_json | ${cmake_ninja_workdir}CMakeFiles\ClipboardApp_qmllint_json: CUSTOM_COMMAND D$:\Qt\6.9.3\msvc2022_64\bin\qmllint.exe D$:\clipboard\Clipboard\ui\main.qml D$:\clipboard\Clipboard\ui\components\MobileBottomNav.qml D$:\clipboard\Clipboard\ui\Settings.qml D$:\clipboard\Clipboard\ui\History.qml D$:\clipboard\Clipboard\ui\Keyboard.qml .rcc\qmllint\ClipboardApp_json.rsp || ClipboardApp_qmltyperegistration all_qmltyperegistrations
   COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\clipboard\Clipboard && D:\clipboard\build-msvc\.qt\bin\qt_setup_tool_path.bat D:/Qt/6.9.3/msvc2022_64/bin/qmllint.exe @D:/clipboard/build-msvc/.rcc/qmllint/ClipboardApp_json.rsp"
 
 
 #############################################
 # Custom command for CMakeFiles\ClipboardApp_qmllint_module
 
-build CMakeFiles\ClipboardApp_qmllint_module | ${cmake_ninja_workdir}CMakeFiles\ClipboardApp_qmllint_module: CUSTOM_COMMAND D$:\Qt\6.9.3\msvc2022_64\bin\qmllint.exe D$:\clipboard\Clipboard\ui\main.qml D$:\clipboard\Clipboard\ui\components\MobileBottomNav.qml D$:\clipboard\Clipboard\ui\Settings.qml D$:\clipboard\Clipboard\ui\History.qml .rcc\qmllint\ClipboardApp_module.rsp || ClipboardApp_qmltyperegistration all_qmltyperegistrations
+build CMakeFiles\ClipboardApp_qmllint_module | ${cmake_ninja_workdir}CMakeFiles\ClipboardApp_qmllint_module: CUSTOM_COMMAND D$:\Qt\6.9.3\msvc2022_64\bin\qmllint.exe D$:\clipboard\Clipboard\ui\main.qml D$:\clipboard\Clipboard\ui\components\MobileBottomNav.qml D$:\clipboard\Clipboard\ui\Settings.qml D$:\clipboard\Clipboard\ui\History.qml D$:\clipboard\Clipboard\ui\Keyboard.qml .rcc\qmllint\ClipboardApp_module.rsp || ClipboardApp_qmltyperegistration all_qmltyperegistrations
   COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\clipboard\Clipboard && D:\clipboard\build-msvc\.qt\bin\qt_setup_tool_path.bat D:/Qt/6.9.3/msvc2022_64/bin/qmllint.exe @D:/clipboard/build-msvc/.rcc/qmllint/ClipboardApp_module.rsp"
 
 
@@ -603,7 +648,7 @@ build CMakeFiles\ClipboardApp_copy_qml | ${cmake_ninja_workdir}CMakeFiles\Clipbo
 #############################################
 # Custom command for .qt\ClipboardApp_qml.txt
 
-build .qt\ClipboardApp_qml.txt | ${cmake_ninja_workdir}.qt\ClipboardApp_qml.txt: CUSTOM_COMMAND D$:\Qt\6.9.3\msvc2022_64\lib\cmake\Qt6Qml\Qt6QmlCopyFiles.cmake D$:\clipboard\Clipboard\ui\main.qml D$:\clipboard\Clipboard\ui\components\MobileBottomNav.qml D$:\clipboard\Clipboard\ui\Settings.qml D$:\clipboard\Clipboard\ui\History.qml
+build .qt\ClipboardApp_qml.txt | ${cmake_ninja_workdir}.qt\ClipboardApp_qml.txt: CUSTOM_COMMAND D$:\Qt\6.9.3\msvc2022_64\lib\cmake\Qt6Qml\Qt6QmlCopyFiles.cmake D$:\clipboard\Clipboard\ui\main.qml D$:\clipboard\Clipboard\ui\components\MobileBottomNav.qml D$:\clipboard\Clipboard\ui\Settings.qml D$:\clipboard\Clipboard\ui\History.qml D$:\clipboard\Clipboard\ui\Keyboard.qml
   COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\clipboard\build-msvc && C:\Strawberry\c\bin\cmake.exe -DFILES_INFO_PATH=D:/clipboard/build-msvc/.qt/ClipboardApp_qml.cmake -P D:/Qt/6.9.3/msvc2022_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake"
   DESC = Copying ClipboardApp qml sources into build dir
   restat = 1
@@ -633,7 +678,7 @@ build CMakeFiles\module_ClipboardApp_aotstats_target | ${cmake_ninja_workdir}CMa
 #############################################
 # Custom command for .rcc\qmlcache\module_ClipboardApp.aotstats
 
-build .rcc\qmlcache\module_ClipboardApp.aotstats | ${cmake_ninja_workdir}.rcc\qmlcache\module_ClipboardApp.aotstats: CUSTOM_COMMAND .rcc\qmlcache\ClipboardApp_ui\main_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp.aotstats .rcc\qmlcache\module_ClipboardApp.aotstatslist || ClipboardApp_qmltyperegistration
+build .rcc\qmlcache\module_ClipboardApp.aotstats | ${cmake_ninja_workdir}.rcc\qmlcache\module_ClipboardApp.aotstats: CUSTOM_COMMAND .rcc\qmlcache\ClipboardApp_ui\main_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\components\MobileBottomNav_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\Settings_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\History_qml.cpp.aotstats .rcc\qmlcache\ClipboardApp_ui\Keyboard_qml.cpp.aotstats .rcc\qmlcache\module_ClipboardApp.aotstatslist || ClipboardApp_qmltyperegistration
   COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\clipboard\build-msvc && D:\clipboard\build-msvc\.qt\bin\qt_setup_tool_path.bat D:/Qt/6.9.3/msvc2022_64/bin/qmlaotstats.exe aggregate D:/clipboard/build-msvc/.rcc/qmlcache/module_ClipboardApp.aotstatslist D:/clipboard/build-msvc/.rcc/qmlcache/module_ClipboardApp.aotstats"
   DESC = Generating .rcc/qmlcache/module_ClipboardApp.aotstats
   restat = 1
@@ -664,7 +709,7 @@ build CMakeFiles\ClipboardApp_qmlimportscan | ${cmake_ninja_workdir}CMakeFiles\C
 #############################################
 # Custom command for .qt\qml_imports\ClipboardApp_build.cmake
 
-build .qt\qml_imports\ClipboardApp_build.cmake | ${cmake_ninja_workdir}.qt\qml_imports\ClipboardApp_build.cmake: CUSTOM_COMMAND D$:\Qt\6.9.3\msvc2022_64\bin\qmlimportscanner.exe .qt\rcc\qmake_Clipboard.qrc .qt\rcc\ClipboardApp_raw_qml_0.qrc D$:\clipboard\Clipboard\ui\main.qml D$:\clipboard\Clipboard\ui\components\MobileBottomNav.qml D$:\clipboard\Clipboard\ui\Settings.qml D$:\clipboard\Clipboard\ui\History.qml
+build .qt\qml_imports\ClipboardApp_build.cmake | ${cmake_ninja_workdir}.qt\qml_imports\ClipboardApp_build.cmake: CUSTOM_COMMAND D$:\Qt\6.9.3\msvc2022_64\bin\qmlimportscanner.exe .qt\rcc\qmake_Clipboard.qrc .qt\rcc\ClipboardApp_raw_qml_0.qrc D$:\clipboard\Clipboard\ui\main.qml D$:\clipboard\Clipboard\ui\components\MobileBottomNav.qml D$:\clipboard\Clipboard\ui\Settings.qml D$:\clipboard\Clipboard\ui\History.qml D$:\clipboard\Clipboard\ui\Keyboard.qml
   COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\clipboard\Clipboard && D:\clipboard\build-msvc\.qt\bin\qt_setup_tool_path.bat D:/Qt/6.9.3/msvc2022_64/bin/qmlimportscanner.exe @D:/clipboard/build-msvc/.qt/qml_imports/ClipboardApp_build.rsp"
   DESC = Running qmlimportscanner for ClipboardApp
   restat = 1
@@ -938,6 +983,15 @@ build tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\ble\socket.cpp.obj: 
   TARGET_COMPILE_PDB = tests\CMakeFiles\tst_bluetooth_startup.dir\
   TARGET_PDB = tests\tst_bluetooth_startup.pdb
 
+build tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\input\remote_input.cpp.obj: CXX_COMPILER__tst_bluetooth_startup_unscanned_Release D$:\clipboard\Clipboard\backend\input\remote_input.cpp || cmake_object_order_depends_target_tst_bluetooth_startup
+  DEFINES = -DCLIPBOARD_SOURCE_DIR=\"D:/clipboard/Clipboard\" -DQT_BLUETOOTH_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMETA_LIB -DQT_QMLMODELS_LIB -DQT_QMLWORKERSCRIPT_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DQT_TESTCASE_BUILDDIR=\"D:/clipboard/build-msvc/tests\" -DQT_TESTCASE_SOURCEDIR=\"D:/clipboard/Clipboard/tests\" -DQT_TESTLIB_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD -Zc:__cplusplus -permissive- -utf-8
+  INCLUDES = -ID:\clipboard\build-msvc\tests\tst_bluetooth_startup_autogen\include -ID:\clipboard\Clipboard\tests\..\backend -ID:\clipboard\Clipboard\tests\..\backend\ble -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include -external:ID:\Qt\6.9.3\msvc2022_64\mkspecs\win32-msvc -external:ID:\Qt\6.9.3\msvc2022_64\include\QtGui -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlIntegration -external:ID:\Qt\6.9.3\msvc2022_64\include\QtNetwork -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQuick -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlMeta -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlModels -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlWorkerScript -external:ID:\Qt\6.9.3\msvc2022_64\include\QtOpenGL -external:ID:\Qt\6.9.3\msvc2022_64\include\QtBluetooth -external:ID:\Qt\6.9.3\msvc2022_64\include\QtTest -external:W0
+  OBJECT_DIR = tests\CMakeFiles\tst_bluetooth_startup.dir
+  OBJECT_FILE_DIR = tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\input
+  TARGET_COMPILE_PDB = tests\CMakeFiles\tst_bluetooth_startup.dir\
+  TARGET_PDB = tests\tst_bluetooth_startup.pdb
+
 build tests\CMakeFiles\tst_bluetooth_startup.dir\tst_bluetooth_startup_autogen\YCDLW3T4OG\qrc_resources.cpp.obj: CXX_COMPILER__tst_bluetooth_startup_unscanned_Release D$:\clipboard\build-msvc\tests\tst_bluetooth_startup_autogen\YCDLW3T4OG\qrc_resources.cpp || cmake_object_order_depends_target_tst_bluetooth_startup
   DEFINES = -DCLIPBOARD_SOURCE_DIR=\"D:/clipboard/Clipboard\" -DQT_BLUETOOTH_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMETA_LIB -DQT_QMLMODELS_LIB -DQT_QMLWORKERSCRIPT_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DQT_TESTCASE_BUILDDIR=\"D:/clipboard/build-msvc/tests\" -DQT_TESTCASE_SOURCEDIR=\"D:/clipboard/Clipboard/tests\" -DQT_TESTLIB_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
   FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD -Zc:__cplusplus -permissive- -utf-8
@@ -955,7 +1009,7 @@ build tests\CMakeFiles\tst_bluetooth_startup.dir\tst_bluetooth_startup_autogen\Y
 #############################################
 # Link the executable tests\tst_bluetooth_startup.exe
 
-build tests\tst_bluetooth_startup.exe: CXX_EXECUTABLE_LINKER__tst_bluetooth_startup_Release tests\CMakeFiles\tst_bluetooth_startup.dir\tst_bluetooth_startup_autogen\mocs_compilation.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\tst_bluetooth_startup.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\ble\bluetooth_reconnect.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\ble\bluetooth_client.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\ble\bluetooth.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\ble\bluetooth_transfer.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\ble\switch.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\ble\socket.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\tst_bluetooth_startup_autogen\YCDLW3T4OG\qrc_resources.cpp.obj | D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Quick.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Bluetooth.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Test.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlMeta.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlWorkerScript.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlModels.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Qml.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6OpenGL.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Gui.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Network.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Core.lib || tests\tst_bluetooth_startup_autogen tests\tst_bluetooth_startup_autogen_timestamp_deps tests\tst_bluetooth_startup_qmlimportscan
+build tests\tst_bluetooth_startup.exe: CXX_EXECUTABLE_LINKER__tst_bluetooth_startup_Release tests\CMakeFiles\tst_bluetooth_startup.dir\tst_bluetooth_startup_autogen\mocs_compilation.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\tst_bluetooth_startup.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\ble\bluetooth_reconnect.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\ble\bluetooth_client.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\ble\bluetooth.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\ble\bluetooth_transfer.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\ble\switch.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\ble\socket.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\__\backend\input\remote_input.cpp.obj tests\CMakeFiles\tst_bluetooth_startup.dir\tst_bluetooth_startup_autogen\YCDLW3T4OG\qrc_resources.cpp.obj | D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Quick.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Bluetooth.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Test.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlMeta.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlWorkerScript.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlModels.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Qml.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6OpenGL.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Gui.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Network.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Core.lib || tests\tst_bluetooth_startup_autogen tests\tst_bluetooth_startup_autogen_timestamp_deps tests\tst_bluetooth_startup_qmlimportscan
   FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -MD
   LINK_FLAGS = /machine:x64 /INCREMENTAL:NO /subsystem:console
   LINK_LIBRARIES = D:\Qt\6.9.3\msvc2022_64\lib\Qt6Quick.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Bluetooth.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Test.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlMeta.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlWorkerScript.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlModels.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Qml.lib  shell32.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6OpenGL.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Gui.lib  d3d11.lib  dxgi.lib  dxguid.lib  d3d12.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Network.lib  ws2_32.lib  runtimeobject.lib  user32.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Core.lib  mpr.lib  userenv.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib
@@ -1066,6 +1120,24 @@ build tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\ble\socket.cpp.obj:
   TARGET_COMPILE_PDB = tests\CMakeFiles\tst_bluetooth_transfer.dir\
   TARGET_PDB = tests\tst_bluetooth_transfer.pdb
 
+build tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\input\remote_input.cpp.obj: CXX_COMPILER__tst_bluetooth_transfer_unscanned_Release D$:\clipboard\Clipboard\backend\input\remote_input.cpp || cmake_object_order_depends_target_tst_bluetooth_transfer
+  DEFINES = -DQT_BLUETOOTH_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMETA_LIB -DQT_QMLMODELS_LIB -DQT_QMLWORKERSCRIPT_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DQT_TESTCASE_BUILDDIR=\"D:/clipboard/build-msvc/tests\" -DQT_TESTCASE_SOURCEDIR=\"D:/clipboard/Clipboard/tests\" -DQT_TESTLIB_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD -Zc:__cplusplus -permissive- -utf-8
+  INCLUDES = -ID:\clipboard\build-msvc\tests\tst_bluetooth_transfer_autogen\include -ID:\clipboard\Clipboard\tests\..\backend -ID:\clipboard\Clipboard\tests\..\backend\ble -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include -external:ID:\Qt\6.9.3\msvc2022_64\mkspecs\win32-msvc -external:ID:\Qt\6.9.3\msvc2022_64\include\QtGui -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQuick -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlIntegration -external:ID:\Qt\6.9.3\msvc2022_64\include\QtNetwork -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlMeta -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlModels -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlWorkerScript -external:ID:\Qt\6.9.3\msvc2022_64\include\QtOpenGL -external:ID:\Qt\6.9.3\msvc2022_64\include\QtBluetooth -external:ID:\Qt\6.9.3\msvc2022_64\include\QtTest -external:W0
+  OBJECT_DIR = tests\CMakeFiles\tst_bluetooth_transfer.dir
+  OBJECT_FILE_DIR = tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\input
+  TARGET_COMPILE_PDB = tests\CMakeFiles\tst_bluetooth_transfer.dir\
+  TARGET_PDB = tests\tst_bluetooth_transfer.pdb
+
+build tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\input\input_injector_win.cpp.obj: CXX_COMPILER__tst_bluetooth_transfer_unscanned_Release D$:\clipboard\Clipboard\backend\input\input_injector_win.cpp || cmake_object_order_depends_target_tst_bluetooth_transfer
+  DEFINES = -DQT_BLUETOOTH_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMETA_LIB -DQT_QMLMODELS_LIB -DQT_QMLWORKERSCRIPT_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DQT_TESTCASE_BUILDDIR=\"D:/clipboard/build-msvc/tests\" -DQT_TESTCASE_SOURCEDIR=\"D:/clipboard/Clipboard/tests\" -DQT_TESTLIB_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD -Zc:__cplusplus -permissive- -utf-8
+  INCLUDES = -ID:\clipboard\build-msvc\tests\tst_bluetooth_transfer_autogen\include -ID:\clipboard\Clipboard\tests\..\backend -ID:\clipboard\Clipboard\tests\..\backend\ble -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include -external:ID:\Qt\6.9.3\msvc2022_64\mkspecs\win32-msvc -external:ID:\Qt\6.9.3\msvc2022_64\include\QtGui -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQuick -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQml -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlIntegration -external:ID:\Qt\6.9.3\msvc2022_64\include\QtNetwork -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlMeta -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlModels -external:ID:\Qt\6.9.3\msvc2022_64\include\QtQmlWorkerScript -external:ID:\Qt\6.9.3\msvc2022_64\include\QtOpenGL -external:ID:\Qt\6.9.3\msvc2022_64\include\QtBluetooth -external:ID:\Qt\6.9.3\msvc2022_64\include\QtTest -external:W0
+  OBJECT_DIR = tests\CMakeFiles\tst_bluetooth_transfer.dir
+  OBJECT_FILE_DIR = tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\input
+  TARGET_COMPILE_PDB = tests\CMakeFiles\tst_bluetooth_transfer.dir\
+  TARGET_PDB = tests\tst_bluetooth_transfer.pdb
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target tst_bluetooth_transfer
@@ -1074,7 +1146,7 @@ build tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\ble\socket.cpp.obj:
 #############################################
 # Link the executable tests\tst_bluetooth_transfer.exe
 
-build tests\tst_bluetooth_transfer.exe: CXX_EXECUTABLE_LINKER__tst_bluetooth_transfer_Release tests\CMakeFiles\tst_bluetooth_transfer.dir\tst_bluetooth_transfer_autogen\mocs_compilation.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\tst_bluetooth_transfer.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\backend.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\clipboard_files.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\ble\bluetooth_transfer.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\ble\bluetooth_reconnect.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\ble\bluetooth_client.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\ble\bluetooth.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\ble\switch.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\ble\socket.cpp.obj | D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Quick.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Bluetooth.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Test.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlMeta.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlWorkerScript.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlModels.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Qml.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6OpenGL.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Gui.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Network.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Core.lib || tests\tst_bluetooth_transfer_autogen tests\tst_bluetooth_transfer_autogen_timestamp_deps tests\tst_bluetooth_transfer_qmlimportscan
+build tests\tst_bluetooth_transfer.exe: CXX_EXECUTABLE_LINKER__tst_bluetooth_transfer_Release tests\CMakeFiles\tst_bluetooth_transfer.dir\tst_bluetooth_transfer_autogen\mocs_compilation.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\tst_bluetooth_transfer.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\backend.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\clipboard_files.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\ble\bluetooth_transfer.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\ble\bluetooth_reconnect.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\ble\bluetooth_client.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\ble\bluetooth.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\ble\switch.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\ble\socket.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\input\remote_input.cpp.obj tests\CMakeFiles\tst_bluetooth_transfer.dir\__\backend\input\input_injector_win.cpp.obj | D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Quick.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Bluetooth.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Test.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlMeta.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlWorkerScript.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlModels.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Qml.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6OpenGL.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Gui.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Network.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Core.lib || tests\tst_bluetooth_transfer_autogen tests\tst_bluetooth_transfer_autogen_timestamp_deps tests\tst_bluetooth_transfer_qmlimportscan
   FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -MD
   LINK_FLAGS = /machine:x64 /INCREMENTAL:NO /subsystem:console
   LINK_LIBRARIES = D:\Qt\6.9.3\msvc2022_64\lib\Qt6Quick.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Bluetooth.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Test.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlMeta.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlWorkerScript.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6QmlModels.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Qml.lib  shell32.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6OpenGL.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Gui.lib  d3d11.lib  dxgi.lib  dxguid.lib  d3d12.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Network.lib  ws2_32.lib  runtimeobject.lib  user32.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Core.lib  mpr.lib  userenv.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib
@@ -1085,6 +1157,80 @@ build tests\tst_bluetooth_transfer.exe: CXX_EXECUTABLE_LINKER__tst_bluetooth_tra
   TARGET_FILE = tests\tst_bluetooth_transfer.exe
   TARGET_IMPLIB = tests\tst_bluetooth_transfer.lib
   TARGET_PDB = tests\tst_bluetooth_transfer.pdb
+
+# =============================================================================
+# Object build statements for EXECUTABLE target tst_remote_input
+
+
+#############################################
+# Order-only phony target for tst_remote_input
+
+build cmake_object_order_depends_target_tst_remote_input: phony || tests\tst_remote_input_autogen tests\tst_remote_input_autogen\mocs_compilation.cpp tests\tst_remote_input_autogen\timestamp tests\tst_remote_input_autogen_timestamp_deps
+
+build tests\CMakeFiles\tst_remote_input.dir\tst_remote_input_autogen\mocs_compilation.cpp.obj: CXX_COMPILER__tst_remote_input_unscanned_Release D$:\clipboard\build-msvc\tests\tst_remote_input_autogen\mocs_compilation.cpp || cmake_object_order_depends_target_tst_remote_input
+  DEFINES = -DQT_CORE_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\"D:/clipboard/build-msvc/tests\" -DQT_TESTCASE_SOURCEDIR=\"D:/clipboard/Clipboard/tests\" -DQT_TESTLIB_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD -Zc:__cplusplus -permissive- -utf-8
+  INCLUDES = -ID:\clipboard\build-msvc\tests\tst_remote_input_autogen\include -ID:\clipboard\Clipboard\tests\..\backend -ID:\clipboard\Clipboard\tests\..\backend\ble -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include -external:ID:\Qt\6.9.3\msvc2022_64\mkspecs\win32-msvc -external:ID:\Qt\6.9.3\msvc2022_64\include\QtNetwork -external:ID:\Qt\6.9.3\msvc2022_64\include\QtTest -external:W0
+  OBJECT_DIR = tests\CMakeFiles\tst_remote_input.dir
+  OBJECT_FILE_DIR = tests\CMakeFiles\tst_remote_input.dir\tst_remote_input_autogen
+  TARGET_COMPILE_PDB = tests\CMakeFiles\tst_remote_input.dir\
+  TARGET_PDB = tests\tst_remote_input.pdb
+
+build tests\CMakeFiles\tst_remote_input.dir\tst_remote_input.cpp.obj: CXX_COMPILER__tst_remote_input_unscanned_Release D$:\clipboard\Clipboard\tests\tst_remote_input.cpp || cmake_object_order_depends_target_tst_remote_input
+  DEFINES = -DQT_CORE_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\"D:/clipboard/build-msvc/tests\" -DQT_TESTCASE_SOURCEDIR=\"D:/clipboard/Clipboard/tests\" -DQT_TESTLIB_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD -Zc:__cplusplus -permissive- -utf-8
+  INCLUDES = -ID:\clipboard\build-msvc\tests\tst_remote_input_autogen\include -ID:\clipboard\Clipboard\tests\..\backend -ID:\clipboard\Clipboard\tests\..\backend\ble -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include -external:ID:\Qt\6.9.3\msvc2022_64\mkspecs\win32-msvc -external:ID:\Qt\6.9.3\msvc2022_64\include\QtNetwork -external:ID:\Qt\6.9.3\msvc2022_64\include\QtTest -external:W0
+  OBJECT_DIR = tests\CMakeFiles\tst_remote_input.dir
+  OBJECT_FILE_DIR = tests\CMakeFiles\tst_remote_input.dir
+  TARGET_COMPILE_PDB = tests\CMakeFiles\tst_remote_input.dir\
+  TARGET_PDB = tests\tst_remote_input.pdb
+
+build tests\CMakeFiles\tst_remote_input.dir\__\backend\input\remote_input.cpp.obj: CXX_COMPILER__tst_remote_input_unscanned_Release D$:\clipboard\Clipboard\backend\input\remote_input.cpp || cmake_object_order_depends_target_tst_remote_input
+  DEFINES = -DQT_CORE_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\"D:/clipboard/build-msvc/tests\" -DQT_TESTCASE_SOURCEDIR=\"D:/clipboard/Clipboard/tests\" -DQT_TESTLIB_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD -Zc:__cplusplus -permissive- -utf-8
+  INCLUDES = -ID:\clipboard\build-msvc\tests\tst_remote_input_autogen\include -ID:\clipboard\Clipboard\tests\..\backend -ID:\clipboard\Clipboard\tests\..\backend\ble -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include -external:ID:\Qt\6.9.3\msvc2022_64\mkspecs\win32-msvc -external:ID:\Qt\6.9.3\msvc2022_64\include\QtNetwork -external:ID:\Qt\6.9.3\msvc2022_64\include\QtTest -external:W0
+  OBJECT_DIR = tests\CMakeFiles\tst_remote_input.dir
+  OBJECT_FILE_DIR = tests\CMakeFiles\tst_remote_input.dir\__\backend\input
+  TARGET_COMPILE_PDB = tests\CMakeFiles\tst_remote_input.dir\
+  TARGET_PDB = tests\tst_remote_input.pdb
+
+build tests\CMakeFiles\tst_remote_input.dir\__\backend\ble\bluetooth_transfer.cpp.obj: CXX_COMPILER__tst_remote_input_unscanned_Release D$:\clipboard\Clipboard\backend\ble\bluetooth_transfer.cpp || cmake_object_order_depends_target_tst_remote_input
+  DEFINES = -DQT_CORE_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\"D:/clipboard/build-msvc/tests\" -DQT_TESTCASE_SOURCEDIR=\"D:/clipboard/Clipboard/tests\" -DQT_TESTLIB_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD -Zc:__cplusplus -permissive- -utf-8
+  INCLUDES = -ID:\clipboard\build-msvc\tests\tst_remote_input_autogen\include -ID:\clipboard\Clipboard\tests\..\backend -ID:\clipboard\Clipboard\tests\..\backend\ble -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include -external:ID:\Qt\6.9.3\msvc2022_64\mkspecs\win32-msvc -external:ID:\Qt\6.9.3\msvc2022_64\include\QtNetwork -external:ID:\Qt\6.9.3\msvc2022_64\include\QtTest -external:W0
+  OBJECT_DIR = tests\CMakeFiles\tst_remote_input.dir
+  OBJECT_FILE_DIR = tests\CMakeFiles\tst_remote_input.dir\__\backend\ble
+  TARGET_COMPILE_PDB = tests\CMakeFiles\tst_remote_input.dir\
+  TARGET_PDB = tests\tst_remote_input.pdb
+
+build tests\CMakeFiles\tst_remote_input.dir\__\backend\ble\socket.cpp.obj: CXX_COMPILER__tst_remote_input_unscanned_Release D$:\clipboard\Clipboard\backend\ble\socket.cpp || cmake_object_order_depends_target_tst_remote_input
+  DEFINES = -DQT_CORE_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\"D:/clipboard/build-msvc/tests\" -DQT_TESTCASE_SOURCEDIR=\"D:/clipboard/Clipboard/tests\" -DQT_TESTLIB_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD -Zc:__cplusplus -permissive- -utf-8
+  INCLUDES = -ID:\clipboard\build-msvc\tests\tst_remote_input_autogen\include -ID:\clipboard\Clipboard\tests\..\backend -ID:\clipboard\Clipboard\tests\..\backend\ble -external:ID:\Qt\6.9.3\msvc2022_64\include\QtCore -external:ID:\Qt\6.9.3\msvc2022_64\include -external:ID:\Qt\6.9.3\msvc2022_64\mkspecs\win32-msvc -external:ID:\Qt\6.9.3\msvc2022_64\include\QtNetwork -external:ID:\Qt\6.9.3\msvc2022_64\include\QtTest -external:W0
+  OBJECT_DIR = tests\CMakeFiles\tst_remote_input.dir
+  OBJECT_FILE_DIR = tests\CMakeFiles\tst_remote_input.dir\__\backend\ble
+  TARGET_COMPILE_PDB = tests\CMakeFiles\tst_remote_input.dir\
+  TARGET_PDB = tests\tst_remote_input.pdb
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target tst_remote_input
+
+
+#############################################
+# Link the executable tests\tst_remote_input.exe
+
+build tests\tst_remote_input.exe: CXX_EXECUTABLE_LINKER__tst_remote_input_Release tests\CMakeFiles\tst_remote_input.dir\tst_remote_input_autogen\mocs_compilation.cpp.obj tests\CMakeFiles\tst_remote_input.dir\tst_remote_input.cpp.obj tests\CMakeFiles\tst_remote_input.dir\__\backend\input\remote_input.cpp.obj tests\CMakeFiles\tst_remote_input.dir\__\backend\ble\bluetooth_transfer.cpp.obj tests\CMakeFiles\tst_remote_input.dir\__\backend\ble\socket.cpp.obj | D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Network.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Test.lib D$:\Qt\6.9.3\msvc2022_64\lib\Qt6Core.lib || tests\tst_remote_input_autogen tests\tst_remote_input_autogen_timestamp_deps
+  FLAGS = /DWIN32 /D_WINDOWS /GR /EHsc /O2 /Ob2 /DNDEBUG -MD
+  LINK_FLAGS = /machine:x64 /INCREMENTAL:NO /subsystem:console
+  LINK_LIBRARIES = D:\Qt\6.9.3\msvc2022_64\lib\Qt6Network.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Test.lib  ws2_32.lib  D:\Qt\6.9.3\msvc2022_64\lib\Qt6Core.lib  mpr.lib  userenv.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib
+  OBJECT_DIR = tests\CMakeFiles\tst_remote_input.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = tests\CMakeFiles\tst_remote_input.dir\
+  TARGET_FILE = tests\tst_remote_input.exe
+  TARGET_IMPLIB = tests\tst_remote_input.lib
+  TARGET_PDB = tests\tst_remote_input.pdb
 
 
 #############################################
@@ -1213,6 +1359,18 @@ build tests\tst_bluetooth_transfer_autogen: phony tests\CMakeFiles\tst_bluetooth
 
 
 #############################################
+# Utility command for tst_remote_input_autogen_timestamp_deps
+
+build tests\tst_remote_input_autogen_timestamp_deps: phony
+
+
+#############################################
+# Utility command for tst_remote_input_autogen
+
+build tests\tst_remote_input_autogen: phony tests\CMakeFiles\tst_remote_input_autogen tests\tst_remote_input_autogen\timestamp tests\tst_remote_input_autogen\mocs_compilation.cpp tests\tst_remote_input_autogen_timestamp_deps
+
+
+#############################################
 # Custom command for tests\tst_bluetooth_startup_autogen\timestamp
 
 build tests\tst_bluetooth_startup_autogen\timestamp tests\tst_bluetooth_startup_autogen\mocs_compilation.cpp | ${cmake_ninja_workdir}tests\tst_bluetooth_startup_autogen\timestamp ${cmake_ninja_workdir}tests\tst_bluetooth_startup_autogen\mocs_compilation.cpp: CUSTOM_COMMAND D$:\Qt\6.9.3\msvc2022_64\bin\moc.exe D$:\Qt\6.9.3\msvc2022_64\bin\uic.exe || tests\tst_bluetooth_startup_autogen_timestamp_deps tests\tst_bluetooth_startup_qmlimportscan
@@ -1226,7 +1384,7 @@ build tests\tst_bluetooth_startup_autogen\timestamp tests\tst_bluetooth_startup_
 #############################################
 # Custom command for tests\tst_bluetooth_startup_autogen\YCDLW3T4OG\qrc_resources.cpp
 
-build tests\tst_bluetooth_startup_autogen\YCDLW3T4OG\qrc_resources.cpp | ${cmake_ninja_workdir}tests\tst_bluetooth_startup_autogen\YCDLW3T4OG\qrc_resources.cpp: CUSTOM_COMMAND D$:\clipboard\Clipboard\resources.qrc tests\CMakeFiles\tst_bluetooth_startup_autogen.dir\AutoRcc_resources_YCDLW3T4OG_Info.json D$:\clipboard\Clipboard\ui\assets\notifications.svg D$:\clipboard\Clipboard\ui\assets\history.svg D$:\clipboard\Clipboard\ui\assets\bluetooth.svg D$:\clipboard\Clipboard\ui\assets\hotkeys.svg D$:\clipboard\Clipboard\ui\assets\privacy.svg D$:\clipboard\Clipboard\ui\assets\settings.svg D$:\clipboard\Clipboard\ui\assets\delete.svg D$:\clipboard\Clipboard\ui\assets\unpin.svg D$:\clipboard\Clipboard\ui\assets\clear.svg D$:\clipboard\Clipboard\ui\assets\back.svg D$:\clipboard\Clipboard\ui\assets\info.svg D$:\clipboard\Clipboard\ui\assets\pin.svg D$:\clipboard\Clipboard\ui\assets\app.png D$:\clipboard\Clipboard\ui\assets\tray_white.svg D$:\clipboard\Clipboard\ui\assets\tray.png D$:\clipboard\Clipboard\ui\assets\point.svg D$:\clipboard\Clipboard\ui\assets\tab.svg D$:\clipboard\Clipboard\ui\assets\appearance.svg D$:\clipboard\Clipboard\ui\assets\search.svg D$:\clipboard\Clipboard\ui\assets\more.svg D$:\clipboard\Clipboard\ui\assets\text.svg D$:\clipboard\Clipboard\ui\assets\tray_black.svg D$:\Qt\6.9.3\msvc2022_64\bin\rcc.exe D$:\Qt\6.9.3\msvc2022_64\bin\rcc.exe || tests\tst_bluetooth_startup_autogen tests\tst_bluetooth_startup_autogen_timestamp_deps tests\tst_bluetooth_startup_qmlimportscan
+build tests\tst_bluetooth_startup_autogen\YCDLW3T4OG\qrc_resources.cpp | ${cmake_ninja_workdir}tests\tst_bluetooth_startup_autogen\YCDLW3T4OG\qrc_resources.cpp: CUSTOM_COMMAND D$:\clipboard\Clipboard\resources.qrc tests\CMakeFiles\tst_bluetooth_startup_autogen.dir\AutoRcc_resources_YCDLW3T4OG_Info.json D$:\clipboard\Clipboard\ui\assets\notifications.svg D$:\clipboard\Clipboard\ui\assets\history.svg D$:\clipboard\Clipboard\ui\assets\bluetooth.svg D$:\clipboard\Clipboard\ui\assets\keyboard.svg D$:\clipboard\Clipboard\ui\assets\hotkeys.svg D$:\clipboard\Clipboard\ui\assets\privacy.svg D$:\clipboard\Clipboard\ui\assets\settings.svg D$:\clipboard\Clipboard\ui\assets\delete.svg D$:\clipboard\Clipboard\ui\assets\unpin.svg D$:\clipboard\Clipboard\ui\assets\backspace.svg D$:\clipboard\Clipboard\ui\assets\clear.svg D$:\clipboard\Clipboard\ui\assets\back.svg D$:\clipboard\Clipboard\ui\assets\info.svg D$:\clipboard\Clipboard\ui\assets\pin.svg D$:\clipboard\Clipboard\ui\assets\app.png D$:\clipboard\Clipboard\ui\assets\tray_white.svg D$:\clipboard\Clipboard\ui\assets\tray.png D$:\clipboard\Clipboard\ui\assets\point.svg D$:\clipboard\Clipboard\ui\assets\tab.svg D$:\clipboard\Clipboard\ui\assets\appearance.svg D$:\clipboard\Clipboard\ui\assets\search.svg D$:\clipboard\Clipboard\ui\assets\more.svg D$:\clipboard\Clipboard\ui\assets\text.svg D$:\clipboard\Clipboard\ui\assets\tray_black.svg D$:\clipboard\Clipboard\ui\assets\enter.svg D$:\Qt\6.9.3\msvc2022_64\bin\rcc.exe D$:\Qt\6.9.3\msvc2022_64\bin\rcc.exe || tests\tst_bluetooth_startup_autogen tests\tst_bluetooth_startup_autogen_timestamp_deps tests\tst_bluetooth_startup_qmlimportscan
   COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\clipboard\build-msvc\tests && C:\Strawberry\c\bin\cmake.exe -E cmake_autorcc D:/clipboard/build-msvc/tests/CMakeFiles/tst_bluetooth_startup_autogen.dir/AutoRcc_resources_YCDLW3T4OG_Info.json Release"
   DESC = Automatic RCC for ../resources.qrc
   restat = 1
@@ -1239,6 +1397,17 @@ build tests\tst_bluetooth_transfer_autogen\timestamp tests\tst_bluetooth_transfe
   COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\clipboard\build-msvc\tests && C:\Strawberry\c\bin\cmake.exe -E cmake_autogen D:/clipboard/build-msvc/tests/CMakeFiles/tst_bluetooth_transfer_autogen.dir/AutogenInfo.json Release && C:\Strawberry\c\bin\cmake.exe -E touch D:/clipboard/build-msvc/tests/tst_bluetooth_transfer_autogen/timestamp && C:\Strawberry\c\bin\cmake.exe -E cmake_transform_depfile Ninja gccdepfile D:/clipboard/Clipboard D:/clipboard/Clipboard/tests D:/clipboard/build-msvc D:/clipboard/build-msvc/tests D:/clipboard/build-msvc/tests/tst_bluetooth_transfer_autogen/deps D:/clipboard/build-msvc/CMakeFiles/d/a5fa978ed4c48b2e3a80999cb5e105dc25312018e3540ac230fd2f663244196e.d"
   DESC = Automatic MOC and UIC for target tst_bluetooth_transfer
   depfile = CMakeFiles\d\a5fa978ed4c48b2e3a80999cb5e105dc25312018e3540ac230fd2f663244196e.d
+  deps = gcc
+  restat = 1
+
+
+#############################################
+# Custom command for tests\tst_remote_input_autogen\timestamp
+
+build tests\tst_remote_input_autogen\timestamp tests\tst_remote_input_autogen\mocs_compilation.cpp | ${cmake_ninja_workdir}tests\tst_remote_input_autogen\timestamp ${cmake_ninja_workdir}tests\tst_remote_input_autogen\mocs_compilation.cpp: CUSTOM_COMMAND D$:\Qt\6.9.3\msvc2022_64\bin\moc.exe D$:\Qt\6.9.3\msvc2022_64\bin\uic.exe || tests\tst_remote_input_autogen_timestamp_deps
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\clipboard\build-msvc\tests && C:\Strawberry\c\bin\cmake.exe -E cmake_autogen D:/clipboard/build-msvc/tests/CMakeFiles/tst_remote_input_autogen.dir/AutogenInfo.json Release && C:\Strawberry\c\bin\cmake.exe -E touch D:/clipboard/build-msvc/tests/tst_remote_input_autogen/timestamp && C:\Strawberry\c\bin\cmake.exe -E cmake_transform_depfile Ninja gccdepfile D:/clipboard/Clipboard D:/clipboard/Clipboard/tests D:/clipboard/build-msvc D:/clipboard/build-msvc/tests D:/clipboard/build-msvc/tests/tst_remote_input_autogen/deps D:/clipboard/build-msvc/CMakeFiles/d/5506aec1f55667b231a74ef3f380885ed91d41da49d0044468798c578c85c057.d"
+  DESC = Automatic MOC and UIC for target tst_remote_input
+  depfile = CMakeFiles\d\5506aec1f55667b231a74ef3f380885ed91d41da49d0044468798c578c85c057.d
   deps = gcc
   restat = 1
 
@@ -1284,6 +1453,12 @@ build tests\CMakeFiles\tst_bluetooth_startup_autogen | ${cmake_ninja_workdir}tes
 
 build tests\CMakeFiles\tst_bluetooth_transfer_autogen | ${cmake_ninja_workdir}tests\CMakeFiles\tst_bluetooth_transfer_autogen: phony tests\tst_bluetooth_transfer_autogen\timestamp || tests\tst_bluetooth_transfer_autogen_timestamp_deps tests\tst_bluetooth_transfer_qmlimportscan
 
+
+#############################################
+# Phony custom command for tests\CMakeFiles\tst_remote_input_autogen
+
+build tests\CMakeFiles\tst_remote_input_autogen | ${cmake_ninja_workdir}tests\CMakeFiles\tst_remote_input_autogen: phony tests\tst_remote_input_autogen\timestamp || tests\tst_remote_input_autogen_timestamp_deps
+
 # =============================================================================
 # Target aliases.
 
@@ -1317,6 +1492,14 @@ build tst_bluetooth_transfer_autogen_timestamp_deps: phony tests\tst_bluetooth_t
 
 build tst_bluetooth_transfer_qmlimportscan: phony tests\tst_bluetooth_transfer_qmlimportscan
 
+build tst_remote_input: phony tests\tst_remote_input.exe
+
+build tst_remote_input.exe: phony tests\tst_remote_input.exe
+
+build tst_remote_input_autogen: phony tests\tst_remote_input_autogen
+
+build tst_remote_input_autogen_timestamp_deps: phony tests\tst_remote_input_autogen_timestamp_deps
+
 # =============================================================================
 # Folder targets.
 
@@ -1339,7 +1522,7 @@ build 3rdparty\QHotkey\all: phony 3rdparty\QHotkey\qhotkey.lib
 #############################################
 # Folder: D:/clipboard/build-msvc/tests
 
-build tests\all: phony tests\tst_bluetooth_startup.exe tests\tst_bluetooth_transfer.exe
+build tests\all: phony tests\tst_bluetooth_startup.exe tests\tst_bluetooth_transfer.exe tests\tst_remote_input.exe
 
 # =============================================================================
 # Built-in targets

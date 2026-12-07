@@ -518,4 +518,6 @@ D:/clipboard/build-msvc/tests/tst_bluetooth_transfer_autogen/include/tst_bluetoo
   D:/clipboard/Clipboard/backend/ble/ip.h \
   D:/clipboard/Clipboard/backend/ble/server.h \
   D:/clipboard/Clipboard/backend/ble/switch.h \
-  D:/clipboard/Clipboard/backend/clipboard_files.h
+  D:/clipboard/Clipboard/backend/clipboard_files.h \
+  D:/clipboard/Clipboard/backend/input/input_injector.h \
+  D:/clipboard/Clipboard/backend/input/remote_input.h

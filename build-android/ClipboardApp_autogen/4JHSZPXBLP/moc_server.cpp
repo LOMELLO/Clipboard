@@ -52,6 +52,8 @@ template <> constexpr inline auto UdpServer::qt_create_metaobjectdata<qt_meta_ta
         "newIps",
         "sayHello",
         "item",
+        "sendInput",
+        "closeInputSockets",
         "Connection"
     };
 
@@ -76,8 +78,14 @@ template <> constexpr inline auto UdpServer::qt_create_metaobjectdata<qt_meta_ta
         QtMocHelpers::SlotData<void(QVariantMap)>(12, 2, QMC::AccessPublic, QMetaType::Void, {{
             { 0x80000000 | 3, 13 },
         }}),
+        // Slot 'sendInput'
+        QtMocHelpers::SlotData<void(QVariantMap)>(14, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { 0x80000000 | 3, 13 },
+        }}),
+        // Slot 'closeInputSockets'
+        QtMocHelpers::SlotData<void()>(15, 2, QMC::AccessPublic, QMetaType::Void),
         // Slot 'Connection'
-        QtMocHelpers::SlotData<void()>(14, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(16, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -108,7 +116,9 @@ void UdpServer::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, v
         case 3: _t->stopServer(); break;
         case 4: _t->updateIps((*reinterpret_cast< std::add_pointer_t<QVariantList>>(_a[1]))); break;
         case 5: _t->sayHello((*reinterpret_cast< std::add_pointer_t<QVariantMap>>(_a[1]))); break;
-        case 6: _t->Connection(); break;
+        case 6: _t->sendInput((*reinterpret_cast< std::add_pointer_t<QVariantMap>>(_a[1]))); break;
+        case 7: _t->closeInputSockets(); break;
+        case 8: _t->Connection(); break;
         default: ;
         }
     }
@@ -139,14 +149,14 @@ int UdpServer::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 7)
+        if (_id < 9)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 7;
+        _id -= 9;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 7)
+        if (_id < 9)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 7;
+        _id -= 9;
     }
     return _id;
 }

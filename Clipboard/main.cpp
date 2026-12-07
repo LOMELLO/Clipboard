@@ -20,6 +20,7 @@
 #include "bluetooth.h"
 #include "bluetooth_client.h"
 #include "switch.h"
+#include "input/remote_keyboard.h"
 #include "QIcon"
 
 #ifndef Q_OS_ANDROID
@@ -110,8 +111,11 @@ int main(int argc, char *argv[]) {
     WindowEffects windowEffects;
     
     Backend backend(&bluetooth, serverInstance, &cli, &networkSwitch, &scanner);
+    // Keyboard tab (Android): sends what is typed to the computer
+    RemoteKeyboard remoteKeyboard(&networkSwitch, &bluetooth, &cli, serverInstance, &scanner);
 
     engine.rootContext()->setContextProperty("networkSwitch", &networkSwitch);
+    engine.rootContext()->setContextProperty("remoteKeyboard", &remoteKeyboard);
     engine.rootContext()->setContextProperty("networkScanner", &scanner);
     engine.rootContext()->setContextProperty("bluetoothClient", &cli);
     engine.rootContext()->setContextProperty("windowEffects", &windowEffects);

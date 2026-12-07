@@ -233,6 +233,10 @@ void BluetoothClient::sendMessage(const QString &message) {
     sendFrame(BluetoothProtocol::encodeText(message));
 }
 
+bool BluetoothClient::sendInputFrame(const QByteArray &frame) {
+    return isConnected() && m_transfer && m_transfer->sendFrame(frame, true);
+}
+
 void BluetoothClient::sendFrame(const QByteArray &frame) {
     if (isConnected() && m_transfer) m_transfer->sendFrame(frame);
 }

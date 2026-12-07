@@ -29,6 +29,8 @@ public:
 
     void sendMessage(const QString &message);
     void sendFrame(const QByteArray &frame);
+    // Remote keyboard input: no transfer status; false when the frame was not queued.
+    bool sendInputFrame(const QByteArray &frame);
     void stopClient();
     void reconnectToDevice(const QString &address);
     void setSavedDevice(const QString &address, const QString &name);

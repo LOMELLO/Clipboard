@@ -485,7 +485,7 @@ Page{
                             root.isPinned = !root.isPinned
                             topBar.state = ""
                         } else if (model.action === "settings") {
-                            bottomNav.currentTab = 1
+                            bottomNav.currentTab = bottomNav.settingsTab
                         } else if (model.action === "quit") {
                             Qt.quit()
                         }
@@ -533,7 +533,7 @@ Page{
                 }
                 
                 onClicked: {
-                    bottomNav.currentTab = 1
+                    bottomNav.currentTab = bottomNav.settingsTab
                 }
 
                 contentItem: RowLayout {
@@ -759,7 +759,7 @@ Page{
         sequences: ["Alt+S", "Alt+Ы"]
         context: Qt.ApplicationShortcut
         onActivated: {
-            bottomNav.currentTab = (bottomNav.currentTab === 1) ? 0 : 1
+            bottomNav.currentTab = (bottomNav.currentTab === bottomNav.settingsTab) ? bottomNav.historyTab : bottomNav.settingsTab
         }
     }
 

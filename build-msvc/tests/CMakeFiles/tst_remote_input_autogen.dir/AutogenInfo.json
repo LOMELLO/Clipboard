@@ -1,0 +1,125 @@
+{
+	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
+	"BUILD_DIR" : "D:/clipboard/build-msvc/tests/tst_remote_input_autogen",
+	"CMAKE_BINARY_DIR" : "D:/clipboard/build-msvc",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/clipboard/build-msvc/tests",
+	"CMAKE_CURRENT_SOURCE_DIR" : "D:/clipboard/Clipboard/tests",
+	"CMAKE_EXECUTABLE" : "C:/Strawberry/c/bin/cmake.exe",
+	"CMAKE_LIST_FILES" : 
+	[
+		"D:/clipboard/Clipboard/tests/CMakeLists.txt",
+		"D:/clipboard/build-msvc/tests/.qt/qml_imports/tst_bluetooth_startup_conf.cmake",
+		"D:/clipboard/build-msvc/tests/.qt/qml_imports/tst_bluetooth_transfer_conf.cmake",
+		"D:/clipboard/Clipboard/resources.qrc"
+	],
+	"CMAKE_SOURCE_DIR" : "D:/clipboard/Clipboard",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "D:/clipboard/build-msvc/tests/tst_remote_input_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "tst_remote_input_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"D:/clipboard/Clipboard/backend/ble/bluetooth_transfer.h",
+			"MU",
+			"VNPY2RNBEM/moc_bluetooth_transfer.cpp",
+			null
+		],
+		[
+			"D:/clipboard/Clipboard/backend/ble/server.h",
+			"MU",
+			"VNPY2RNBEM/moc_server.cpp",
+			null
+		],
+		[
+			"D:/clipboard/Clipboard/backend/input/remote_input.h",
+			"MU",
+			"HJN2HFOBTD/moc_remote_input.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "D:/clipboard/build-msvc/tests/tst_remote_input_autogen/include",
+	"MOC_COMPILATION_FILE" : "D:/clipboard/build-msvc/tests/tst_remote_input_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"QT_CORE_LIB",
+		"QT_NETWORK_LIB",
+		"QT_NO_DEBUG",
+		"QT_TESTCASE_BUILDDIR=\"D:/clipboard/build-msvc/tests\"",
+		"QT_TESTCASE_SOURCEDIR=\"D:/clipboard/Clipboard/tests\"",
+		"QT_TESTLIB_LIB",
+		"UNICODE",
+		"WIN32",
+		"WIN64",
+		"_ENABLE_EXTENDED_ALIGNED_STORAGE",
+		"_UNICODE",
+		"_WIN64"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"D:/clipboard/Clipboard/backend",
+		"D:/clipboard/Clipboard/backend/ble",
+		"D:/Qt/6.9.3/msvc2022_64/include/QtCore",
+		"D:/Qt/6.9.3/msvc2022_64/include",
+		"D:/Qt/6.9.3/msvc2022_64/mkspecs/win32-msvc",
+		"D:/Qt/6.9.3/msvc2022_64/include/QtNetwork",
+		"D:/Qt/6.9.3/msvc2022_64/include/QtTest"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT",
+		"Q_GADGET_EXPORT",
+		"Q_ENUM_NS"
+	],
+	"MOC_OPTIONS" : [ "-DWIN32", "--compiler-flavor=msvc" ],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : [],
+	"MOC_PREDEFS_FILE" : "",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : 
+	[
+		"D:/clipboard/build-msvc/tests/tst_bluetooth_startup_autogen/YCDLW3T4OG/qrc_resources.cpp",
+		"D:/clipboard/build-msvc/tests/tst_bluetooth_startup_autogen/mocs_compilation.cpp",
+		"D:/clipboard/build-msvc/tests/tst_bluetooth_transfer_autogen/mocs_compilation.cpp"
+	],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 8,
+	"PARSE_CACHE_FILE" : "D:/clipboard/build-msvc/tests/CMakeFiles/tst_remote_input_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "D:/Qt/6.9.3/msvc2022_64/bin/moc.exe",
+	"QT_UIC_EXECUTABLE" : "D:/Qt/6.9.3/msvc2022_64/bin/uic.exe",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 9,
+	"SETTINGS_FILE" : "D:/clipboard/build-msvc/tests/CMakeFiles/tst_remote_input_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"D:/clipboard/Clipboard/backend/ble/bluetooth_transfer.cpp",
+			"MU",
+			null
+		],
+		[ "D:/clipboard/Clipboard/backend/ble/socket.cpp", "MU", null ],
+		[ "D:/clipboard/Clipboard/backend/input/remote_input.cpp", "MU", null ],
+		[ "D:/clipboard/Clipboard/tests/tst_remote_input.cpp", "MU", null ]
+	],
+	"UIC_OPTIONS" : [],
+	"UIC_SEARCH_PATHS" : [],
+	"UIC_SKIP" : 
+	[
+		"D:/clipboard/build-msvc/tests/tst_bluetooth_startup_autogen/YCDLW3T4OG/qrc_resources.cpp",
+		"D:/clipboard/build-msvc/tests/tst_bluetooth_startup_autogen/mocs_compilation.cpp",
+		"D:/clipboard/build-msvc/tests/tst_bluetooth_transfer_autogen/mocs_compilation.cpp"
+	],
+	"UIC_UI_FILES" : [],
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

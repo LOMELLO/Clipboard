@@ -527,6 +527,10 @@ tst_bluetooth_transfer_autogen/timestamp: \
 	D:/clipboard/Clipboard/backend/ble/switch.h \
 	D:/clipboard/Clipboard/backend/clipboard_files.cpp \
 	D:/clipboard/Clipboard/backend/clipboard_files.h \
+	D:/clipboard/Clipboard/backend/input/input_injector.h \
+	D:/clipboard/Clipboard/backend/input/input_injector_win.cpp \
+	D:/clipboard/Clipboard/backend/input/remote_input.cpp \
+	D:/clipboard/Clipboard/backend/input/remote_input.h \
 	D:/clipboard/Clipboard/resources.qrc \
 	D:/clipboard/Clipboard/tests/CMakeLists.txt \
 	D:/clipboard/Clipboard/tests/tst_bluetooth_transfer.cpp \

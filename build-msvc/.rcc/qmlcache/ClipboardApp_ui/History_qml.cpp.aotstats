@@ -6,7 +6,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 43,
-                        "durationMicroseconds": 390,
+                        "durationMicroseconds": 451,
                         "errorMessage": "",
                         "functionName": "currentMode",
                         "line": 10
@@ -14,7 +14,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 5,
-                        "durationMicroseconds": 131,
+                        "durationMicroseconds": 55780,
                         "errorMessage": "Cannot retrieve a non-object type by ID: searchInput",
                         "functionName": "focusSearchInput",
                         "line": 640
@@ -22,7 +22,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 5,
-                        "durationMicroseconds": 479,
+                        "durationMicroseconds": 639,
                         "errorMessage": "Cannot retrieve a non-object type by ID: historyPage",
                         "functionName": "getRequiredHeight",
                         "line": 646
@@ -30,7 +30,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 5,
-                        "durationMicroseconds": 134,
+                        "durationMicroseconds": 215,
                         "errorMessage": "Cannot access value for name root",
                         "functionName": "triggerWindowResize",
                         "line": 676
@@ -46,7 +46,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 5,
-                        "durationMicroseconds": 176,
+                        "durationMicroseconds": 260,
                         "errorMessage": "",
                         "functionName": "resetMode",
                         "line": 703
@@ -54,7 +54,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 5,
-                        "durationMicroseconds": 503,
+                        "durationMicroseconds": 724,
                         "errorMessage": "Cannot access value for name settings",
                         "functionName": "enforceLimit",
                         "line": 707
@@ -78,7 +78,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 23,
-                        "durationMicroseconds": 100,
+                        "durationMicroseconds": 185,
                         "errorMessage": "",
                         "functionName": "fill",
                         "line": 13
@@ -126,7 +126,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 22,
-                        "durationMicroseconds": 160,
+                        "durationMicroseconds": 329,
                         "errorMessage": "",
                         "functionName": "visible",
                         "line": 31
@@ -134,7 +134,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 29,
-                        "durationMicroseconds": 71,
+                        "durationMicroseconds": 126,
                         "errorMessage": "Cannot retrieve a non-object type by ID: searchInput",
                         "functionName": "onStateChanged",
                         "line": 58
@@ -142,7 +142,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 47,
-                        "durationMicroseconds": 74,
+                        "durationMicroseconds": 154,
                         "errorMessage": "",
                         "functionName": "target",
                         "line": 52
@@ -150,7 +150,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 47,
-                        "durationMicroseconds": 52,
+                        "durationMicroseconds": 163,
                         "errorMessage": "",
                         "functionName": "target",
                         "line": 53
@@ -158,7 +158,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 47,
-                        "durationMicroseconds": 55,
+                        "durationMicroseconds": 304,
                         "errorMessage": "",
                         "functionName": "target",
                         "line": 54
@@ -166,7 +166,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 47,
-                        "durationMicroseconds": 46,
+                        "durationMicroseconds": 126,
                         "errorMessage": "",
                         "functionName": "target",
                         "line": 46
@@ -174,7 +174,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 47,
-                        "durationMicroseconds": 45,
+                        "durationMicroseconds": 125,
                         "errorMessage": "",
                         "functionName": "target",
                         "line": 47
@@ -182,7 +182,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 47,
-                        "durationMicroseconds": 44,
+                        "durationMicroseconds": 112,
                         "errorMessage": "",
                         "functionName": "target",
                         "line": 48
@@ -190,7 +190,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 47,
-                        "durationMicroseconds": 63,
+                        "durationMicroseconds": 258,
                         "errorMessage": "",
                         "functionName": "target",
                         "line": 40
@@ -198,7 +198,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 47,
-                        "durationMicroseconds": 47,
+                        "durationMicroseconds": 133,
                         "errorMessage": "",
                         "functionName": "target",
                         "line": 41
@@ -206,7 +206,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 47,
-                        "durationMicroseconds": 44,
+                        "durationMicroseconds": 237,
                         "errorMessage": "",
                         "functionName": "target",
                         "line": 42
@@ -214,7 +214,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 26,
-                        "durationMicroseconds": 117,
+                        "durationMicroseconds": 440,
                         "errorMessage": "",
                         "functionName": "enabled",
                         "line": 73
@@ -222,7 +222,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 28,
-                        "durationMicroseconds": 84,
+                        "durationMicroseconds": 215,
                         "errorMessage": "",
                         "functionName": "onClicked",
                         "line": 75
@@ -230,7 +230,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 28,
-                        "durationMicroseconds": 64,
+                        "durationMicroseconds": 152,
                         "errorMessage": "Cannot retrieve a non-object type by ID: searchInput",
                         "functionName": "color",
                         "line": 85
@@ -238,7 +238,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 29,
-                        "durationMicroseconds": 165,
+                        "durationMicroseconds": 472,
                         "errorMessage": "",
                         "functionName": "source",
                         "line": 86
@@ -246,7 +246,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 35,
-                        "durationMicroseconds": 37,
+                        "durationMicroseconds": 113,
                         "errorMessage": "",
                         "functionName": "fill",
                         "line": 80
@@ -326,7 +326,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 21,
-                        "durationMicroseconds": 84,
+                        "durationMicroseconds": 158,
                         "errorMessage": "function without return type annotation returns . This may prevent proper compilation to Cpp.",
                         "functionName": "getActiveList",
                         "line": 124
@@ -358,7 +358,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 37,
-                        "durationMicroseconds": 326,
+                        "durationMicroseconds": 1339,
                         "errorMessage": "Cannot load property currentIndex from call to method getActiveList, returning QVariant.",
                         "functionName": "onPressed",
                         "line": 133
@@ -366,7 +366,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 37,
-                        "durationMicroseconds": 47,
+                        "durationMicroseconds": 138,
                         "errorMessage": "",
                         "functionName": "onPressed",
                         "line": 133
@@ -374,7 +374,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 22,
-                        "durationMicroseconds": 402,
+                        "durationMicroseconds": 1110,
                         "errorMessage": "",
                         "functionName": "visible",
                         "line": 175
@@ -382,7 +382,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 20,
-                        "durationMicroseconds": 80,
+                        "durationMicroseconds": 232,
                         "errorMessage": "",
                         "functionName": "color",
                         "line": 180
@@ -390,7 +390,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 24,
-                        "durationMicroseconds": 50,
+                        "durationMicroseconds": 164,
                         "errorMessage": "",
                         "functionName": "model",
                         "line": 197
@@ -398,7 +398,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 33,
-                        "durationMicroseconds": 24,
+                        "durationMicroseconds": 54,
                         "errorMessage": "Cannot retrieve a non-object type by ID: historyPage",
                         "functionName": "onCountChanged",
                         "line": 201
@@ -406,7 +406,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 31,
-                        "durationMicroseconds": 39,
+                        "durationMicroseconds": 102,
                         "errorMessage": "",
                         "functionName": "fill",
                         "line": 194
@@ -430,7 +430,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 48,
-                        "durationMicroseconds": 63,
+                        "durationMicroseconds": 188,
                         "errorMessage": "",
                         "functionName": "highlighted",
                         "line": 209
@@ -438,7 +438,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 21,
-                        "durationMicroseconds": 31,
+                        "durationMicroseconds": 123,
                         "errorMessage": "Cannot retrieve a non-object type by ID: historyDelegate",
                         "functionName": "triggerAction",
                         "line": 211
@@ -454,7 +454,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 32,
-                        "durationMicroseconds": 301,
+                        "durationMicroseconds": 1071,
                         "errorMessage": "Cannot access value for name historyDelegate",
                         "functionName": "color",
                         "line": 214
@@ -462,7 +462,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 33,
-                        "durationMicroseconds": 120,
+                        "durationMicroseconds": 256,
                         "errorMessage": "Cannot access value for name Qt",
                         "functionName": "radius",
                         "line": 216
@@ -470,7 +470,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 39,
-                        "durationMicroseconds": 50,
+                        "durationMicroseconds": 137,
                         "errorMessage": "",
                         "functionName": "fill",
                         "line": 219
@@ -478,7 +478,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 37,
-                        "durationMicroseconds": 62,
+                        "durationMicroseconds": 151,
                         "errorMessage": "Cannot access value for name model",
                         "functionName": "source",
                         "line": 226
@@ -486,7 +486,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 36,
-                        "durationMicroseconds": 45,
+                        "durationMicroseconds": 102,
                         "errorMessage": "Cannot access value for name model",
                         "functionName": "color",
                         "line": 227
@@ -494,7 +494,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 47,
-                        "durationMicroseconds": 63,
+                        "durationMicroseconds": 205,
                         "errorMessage": "",
                         "functionName": "alignment",
                         "line": 233
@@ -502,7 +502,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 39,
-                        "durationMicroseconds": 26,
+                        "durationMicroseconds": 75,
                         "errorMessage": "Cannot access value for name model",
                         "functionName": "text",
                         "line": 237
@@ -510,7 +510,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 40,
-                        "durationMicroseconds": 81,
+                        "durationMicroseconds": 184,
                         "errorMessage": "",
                         "functionName": "color",
                         "line": 240
@@ -518,7 +518,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 40,
-                        "durationMicroseconds": 51,
+                        "durationMicroseconds": 123,
                         "errorMessage": "",
                         "functionName": "elide",
                         "line": 241
@@ -526,7 +526,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 46,
-                        "durationMicroseconds": 43,
+                        "durationMicroseconds": 131,
                         "errorMessage": "",
                         "functionName": "weight",
                         "line": 239
@@ -534,7 +534,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 39,
-                        "durationMicroseconds": 90,
+                        "durationMicroseconds": 146,
                         "errorMessage": "Cannot access value for name model",
                         "functionName": "text",
                         "line": 244
@@ -542,7 +542,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 40,
-                        "durationMicroseconds": 96,
+                        "durationMicroseconds": 160,
                         "errorMessage": "",
                         "functionName": "color",
                         "line": 246
@@ -550,7 +550,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 46,
-                        "durationMicroseconds": 50,
+                        "durationMicroseconds": 130,
                         "errorMessage": "",
                         "functionName": "weight",
                         "line": 247
@@ -558,7 +558,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 33,
-                        "durationMicroseconds": 231,
+                        "durationMicroseconds": 528,
                         "errorMessage": "",
                         "functionName": "boundsBehavior",
                         "line": 270
@@ -566,7 +566,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 37,
-                        "durationMicroseconds": 49,
+                        "durationMicroseconds": 115,
                         "errorMessage": "",
                         "functionName": "flickableDirection",
                         "line": 271
@@ -574,7 +574,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 34,
-                        "durationMicroseconds": 46,
+                        "durationMicroseconds": 121,
                         "errorMessage": "",
                         "functionName": "transformOrigin",
                         "line": 272
@@ -582,7 +582,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 33,
-                        "durationMicroseconds": 23,
+                        "durationMicroseconds": 55,
                         "errorMessage": "Cannot retrieve a non-object type by ID: historyPage",
                         "functionName": "onCountChanged",
                         "line": 275
@@ -590,7 +590,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 31,
-                        "durationMicroseconds": 49,
+                        "durationMicroseconds": 96,
                         "errorMessage": "",
                         "functionName": "fill",
                         "line": 266
@@ -614,7 +614,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 48,
-                        "durationMicroseconds": 88,
+                        "durationMicroseconds": 152,
                         "errorMessage": "",
                         "functionName": "highlighted",
                         "line": 285
@@ -622,7 +622,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 21,
-                        "durationMicroseconds": 28,
+                        "durationMicroseconds": 65,
                         "errorMessage": "Cannot retrieve a non-object type by ID: delegateLoader",
                         "functionName": "triggerAction",
                         "line": 286
@@ -638,7 +638,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 32,
-                        "durationMicroseconds": 311,
+                        "durationMicroseconds": 611,
                         "errorMessage": "Cannot access value for name delegateLoader",
                         "functionName": "color",
                         "line": 289
@@ -646,7 +646,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 33,
-                        "durationMicroseconds": 99,
+                        "durationMicroseconds": 225,
                         "errorMessage": "Cannot access value for name Qt",
                         "functionName": "radius",
                         "line": 291
@@ -654,7 +654,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 39,
-                        "durationMicroseconds": 55,
+                        "durationMicroseconds": 131,
                         "errorMessage": "",
                         "functionName": "fill",
                         "line": 294
@@ -662,7 +662,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 37,
-                        "durationMicroseconds": 59,
+                        "durationMicroseconds": 2339,
                         "errorMessage": "Cannot access value for name model",
                         "functionName": "source",
                         "line": 301
@@ -670,7 +670,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 36,
-                        "durationMicroseconds": 46,
+                        "durationMicroseconds": 173,
                         "errorMessage": "Cannot access value for name model",
                         "functionName": "color",
                         "line": 302
@@ -678,7 +678,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 48,
-                        "durationMicroseconds": 263,
+                        "durationMicroseconds": 607,
                         "errorMessage": "Cannot access value for name settings",
                         "functionName": "height",
                         "line": 297
@@ -686,7 +686,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 42,
-                        "durationMicroseconds": 180,
+                        "durationMicroseconds": 391,
                         "errorMessage": "Cannot access value for name settings",
                         "functionName": "visible",
                         "line": 311
@@ -694,7 +694,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 47,
-                        "durationMicroseconds": 52,
+                        "durationMicroseconds": 3123,
                         "errorMessage": "",
                         "functionName": "fill",
                         "line": 312
@@ -702,7 +702,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 43,
-                        "durationMicroseconds": 30,
+                        "durationMicroseconds": 106,
                         "errorMessage": "Cannot access value for name model",
                         "functionName": "text",
                         "line": 317
@@ -710,7 +710,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 44,
-                        "durationMicroseconds": 79,
+                        "durationMicroseconds": 205,
                         "errorMessage": "",
                         "functionName": "color",
                         "line": 320
@@ -718,7 +718,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 44,
-                        "durationMicroseconds": 57,
+                        "durationMicroseconds": 116,
                         "errorMessage": "",
                         "functionName": "elide",
                         "line": 321
@@ -726,7 +726,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 56,
-                        "durationMicroseconds": 50,
+                        "durationMicroseconds": 85,
                         "errorMessage": "",
                         "functionName": "verticalAlignment",
                         "line": 322
@@ -734,7 +734,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 50,
-                        "durationMicroseconds": 44,
+                        "durationMicroseconds": 124,
                         "errorMessage": "",
                         "functionName": "weight",
                         "line": 319
@@ -742,7 +742,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 43,
-                        "durationMicroseconds": 33,
+                        "durationMicroseconds": 79,
                         "errorMessage": "Cannot access value for name model",
                         "functionName": "text",
                         "line": 325
@@ -750,7 +750,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 44,
-                        "durationMicroseconds": 70,
+                        "durationMicroseconds": 168,
                         "errorMessage": "",
                         "functionName": "color",
                         "line": 327
@@ -758,7 +758,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 50,
-                        "durationMicroseconds": 41,
+                        "durationMicroseconds": 174,
                         "errorMessage": "",
                         "functionName": "weight",
                         "line": 328
@@ -766,7 +766,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 55,
-                        "durationMicroseconds": 62,
+                        "durationMicroseconds": 129,
                         "errorMessage": "",
                         "functionName": "alignment",
                         "line": 329
@@ -774,7 +774,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 42,
-                        "durationMicroseconds": 200,
+                        "durationMicroseconds": 384,
                         "errorMessage": "Cannot access value for name settings",
                         "functionName": "visible",
                         "line": 335
@@ -782,7 +782,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 47,
-                        "durationMicroseconds": 72,
+                        "durationMicroseconds": 165,
                         "errorMessage": "",
                         "functionName": "left",
                         "line": 336
@@ -790,7 +790,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 48,
-                        "durationMicroseconds": 59,
+                        "durationMicroseconds": 131,
                         "errorMessage": "",
                         "functionName": "right",
                         "line": 337
@@ -798,7 +798,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 57,
-                        "durationMicroseconds": 55,
+                        "durationMicroseconds": 135,
                         "errorMessage": "",
                         "functionName": "verticalCenter",
                         "line": 338
@@ -806,7 +806,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 43,
-                        "durationMicroseconds": 31,
+                        "durationMicroseconds": 75,
                         "errorMessage": "Cannot access value for name model",
                         "functionName": "text",
                         "line": 343
@@ -814,7 +814,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 44,
-                        "durationMicroseconds": 73,
+                        "durationMicroseconds": 150,
                         "errorMessage": "",
                         "functionName": "color",
                         "line": 346
@@ -822,7 +822,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 44,
-                        "durationMicroseconds": 83,
+                        "durationMicroseconds": 126,
                         "errorMessage": "",
                         "functionName": "elide",
                         "line": 347
@@ -830,7 +830,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 50,
-                        "durationMicroseconds": 53,
+                        "durationMicroseconds": 103,
                         "errorMessage": "",
                         "functionName": "weight",
                         "line": 345
@@ -838,7 +838,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 43,
-                        "durationMicroseconds": 71,
+                        "durationMicroseconds": 139,
                         "errorMessage": "Cannot access value for name model",
                         "functionName": "text",
                         "line": 350
@@ -846,7 +846,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 44,
-                        "durationMicroseconds": 72,
+                        "durationMicroseconds": 157,
                         "errorMessage": "",
                         "functionName": "color",
                         "line": 352
@@ -854,7 +854,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 50,
-                        "durationMicroseconds": 45,
+                        "durationMicroseconds": 108,
                         "errorMessage": "",
                         "functionName": "weight",
                         "line": 353
@@ -862,7 +862,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 52,
-                        "durationMicroseconds": 193,
+                        "durationMicroseconds": 359,
                         "errorMessage": "Cannot access value for name settings",
                         "functionName": "preferredWidth",
                         "line": 358
@@ -870,7 +870,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 29,
-                        "durationMicroseconds": 44,
+                        "durationMicroseconds": 98,
                         "errorMessage": "Cannot access value for name backend",
                         "functionName": "target",
                         "line": 370
@@ -886,7 +886,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 33,
-                        "durationMicroseconds": 236,
+                        "durationMicroseconds": 534,
                         "errorMessage": "",
                         "functionName": "boundsBehavior",
                         "line": 389
@@ -894,7 +894,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 33,
-                        "durationMicroseconds": 27,
+                        "durationMicroseconds": 53,
                         "errorMessage": "Cannot retrieve a non-object type by ID: historyPage",
                         "functionName": "onCountChanged",
                         "line": 391
@@ -902,7 +902,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 31,
-                        "durationMicroseconds": 101,
+                        "durationMicroseconds": 92,
                         "errorMessage": "",
                         "functionName": "fill",
                         "line": 383
@@ -926,7 +926,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 48,
-                        "durationMicroseconds": 78,
+                        "durationMicroseconds": 154,
                         "errorMessage": "",
                         "functionName": "highlighted",
                         "line": 405
@@ -934,7 +934,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 21,
-                        "durationMicroseconds": 33,
+                        "durationMicroseconds": 59,
                         "errorMessage": "Cannot retrieve a non-object type by ID: actionControl",
                         "functionName": "triggerAction",
                         "line": 406
@@ -950,7 +950,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 33,
-                        "durationMicroseconds": 317,
+                        "durationMicroseconds": 617,
                         "errorMessage": "Cannot access value for name actionControl",
                         "functionName": "color",
                         "line": 409
@@ -958,7 +958,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 33,
-                        "durationMicroseconds": 103,
+                        "durationMicroseconds": 222,
                         "errorMessage": "Cannot access value for name Qt",
                         "functionName": "radius",
                         "line": 411
@@ -966,7 +966,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 39,
-                        "durationMicroseconds": 18,
+                        "durationMicroseconds": 20,
                         "errorMessage": "Cannot access value for name parent",
                         "functionName": "fill",
                         "line": 416
@@ -974,7 +974,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 48,
-                        "durationMicroseconds": 189,
+                        "durationMicroseconds": 376,
                         "errorMessage": "Cannot access value for name Text",
                         "functionName": "verticalAlignment",
                         "line": 423
@@ -982,7 +982,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 37,
-                        "durationMicroseconds": 213,
+                        "durationMicroseconds": 463,
                         "errorMessage": "Cannot access value for name model",
                         "functionName": "source",
                         "line": 426
@@ -990,7 +990,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 36,
-                        "durationMicroseconds": 9,
+                        "durationMicroseconds": 24,
                         "errorMessage": "Cannot access value for name palette",
                         "functionName": "color",
                         "line": 427
@@ -998,7 +998,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 35,
-                        "durationMicroseconds": 258,
+                        "durationMicroseconds": 1644,
                         "errorMessage": "Cannot access value for name model",
                         "functionName": "text",
                         "line": 431
@@ -1006,7 +1006,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 36,
-                        "durationMicroseconds": 9,
+                        "durationMicroseconds": 33,
                         "errorMessage": "Cannot access value for name palette",
                         "functionName": "color",
                         "line": 434
@@ -1014,7 +1014,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 48,
-                        "durationMicroseconds": 201,
+                        "durationMicroseconds": 746,
                         "errorMessage": "Cannot access value for name Text",
                         "functionName": "verticalAlignment",
                         "line": 436
@@ -1022,7 +1022,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 42,
-                        "durationMicroseconds": 192,
+                        "durationMicroseconds": 479,
                         "errorMessage": "Cannot access value for name Font",
                         "functionName": "weight",
                         "line": 433
@@ -1030,7 +1030,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 47,
-                        "durationMicroseconds": 93,
+                        "durationMicroseconds": 333,
                         "errorMessage": "Cannot access value for name Qt",
                         "functionName": "alignment",
                         "line": 440
@@ -1038,7 +1038,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 48,
-                        "durationMicroseconds": 26,
+                        "durationMicroseconds": 82,
                         "errorMessage": "Cannot access value for name ctrlText",
                         "functionName": "implicitWidth",
                         "line": 443
@@ -1046,7 +1046,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 49,
-                        "durationMicroseconds": 21,
+                        "durationMicroseconds": 48,
                         "errorMessage": "Cannot access value for name ctrlText",
                         "functionName": "implicitHeight",
                         "line": 444
@@ -1054,7 +1054,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 47,
-                        "durationMicroseconds": 130,
+                        "durationMicroseconds": 305,
                         "errorMessage": "Cannot access value for name Qt",
                         "functionName": "color",
                         "line": 447
@@ -1094,7 +1094,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 48,
-                        "durationMicroseconds": 26,
+                        "durationMicroseconds": 75,
                         "errorMessage": "Cannot access value for name actionKeyText",
                         "functionName": "implicitWidth",
                         "line": 460
@@ -1102,7 +1102,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 49,
-                        "durationMicroseconds": 21,
+                        "durationMicroseconds": 46,
                         "errorMessage": "Cannot access value for name actionKeyText",
                         "functionName": "implicitHeight",
                         "line": 461
@@ -1110,7 +1110,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 47,
-                        "durationMicroseconds": 126,
+                        "durationMicroseconds": 376,
                         "errorMessage": "Cannot access value for name Qt",
                         "functionName": "color",
                         "line": 464
@@ -1206,7 +1206,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 22,
-                        "durationMicroseconds": 510,
+                        "durationMicroseconds": 1072,
                         "errorMessage": "",
                         "functionName": "visible",
                         "line": 509
@@ -1214,7 +1214,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 20,
-                        "durationMicroseconds": 107,
+                        "durationMicroseconds": 183,
                         "errorMessage": "",
                         "functionName": "color",
                         "line": 514
@@ -1222,7 +1222,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 22,
-                        "durationMicroseconds": 444,
+                        "durationMicroseconds": 870,
                         "errorMessage": "",
                         "functionName": "visible",
                         "line": 519
@@ -1230,7 +1230,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 31,
-                        "durationMicroseconds": 88,
+                        "durationMicroseconds": 139,
                         "errorMessage": "",
                         "functionName": "alignment",
                         "line": 522
@@ -1246,7 +1246,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 28,
-                        "durationMicroseconds": 191,
+                        "durationMicroseconds": 368,
                         "errorMessage": "Cannot access value for name settingsButton",
                         "functionName": "color",
                         "line": 530
@@ -1254,7 +1254,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 32,
-                        "durationMicroseconds": 11,
+                        "durationMicroseconds": 23,
                         "errorMessage": "Cannot access value for name palette",
                         "functionName": "color",
                         "line": 548
@@ -1302,7 +1302,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 28,
-                        "durationMicroseconds": 151,
+                        "durationMicroseconds": 343,
                         "errorMessage": "Cannot access value for name actionsButton",
                         "functionName": "color",
                         "line": 571
@@ -1334,7 +1334,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 43,
-                        "durationMicroseconds": 103,
+                        "durationMicroseconds": 237,
                         "errorMessage": "Cannot access value for name Qt",
                         "functionName": "alignment",
                         "line": 597
@@ -1342,7 +1342,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 44,
-                        "durationMicroseconds": 26,
+                        "durationMicroseconds": 65,
                         "errorMessage": "Cannot access value for name ctrlText",
                         "functionName": "implicitWidth",
                         "line": 600
@@ -1350,7 +1350,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 45,
-                        "durationMicroseconds": 19,
+                        "durationMicroseconds": 41,
                         "errorMessage": "Cannot access value for name ctrlText",
                         "functionName": "implicitHeight",
                         "line": 601
@@ -1358,7 +1358,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 43,
-                        "durationMicroseconds": 126,
+                        "durationMicroseconds": 448,
                         "errorMessage": "Cannot access value for name Qt",
                         "functionName": "color",
                         "line": 604
@@ -1398,7 +1398,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 44,
-                        "durationMicroseconds": 69,
+                        "durationMicroseconds": 88,
                         "errorMessage": "Cannot access value for name aText",
                         "functionName": "implicitWidth",
                         "line": 618
@@ -1406,7 +1406,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 45,
-                        "durationMicroseconds": 30,
+                        "durationMicroseconds": 48,
                         "errorMessage": "Cannot access value for name aText",
                         "functionName": "implicitHeight",
                         "line": 619
@@ -1414,7 +1414,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 43,
-                        "durationMicroseconds": 263,
+                        "durationMicroseconds": 369,
                         "errorMessage": "Cannot access value for name Qt",
                         "functionName": "color",
                         "line": 622
@@ -1446,7 +1446,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 22,
-                        "durationMicroseconds": 62,
+                        "durationMicroseconds": 72,
                         "errorMessage": "Cannot retrieve a non-object type by ID: historyPage",
                         "functionName": "onTriggered",
                         "line": 735
@@ -1454,7 +1454,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 20,
-                        "durationMicroseconds": 219,
+                        "durationMicroseconds": 266,
                         "errorMessage": "",
                         "functionName": "sequences",
                         "line": 740
@@ -1462,7 +1462,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 18,
-                        "durationMicroseconds": 166,
+                        "durationMicroseconds": 202,
                         "errorMessage": "",
                         "functionName": "context",
                         "line": 741
@@ -1470,7 +1470,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 22,
-                        "durationMicroseconds": 243,
+                        "durationMicroseconds": 236,
                         "errorMessage": "Cannot access value for name bottomNav",
                         "functionName": "onActivated",
                         "line": 742
@@ -1478,7 +1478,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 20,
-                        "durationMicroseconds": 173,
+                        "durationMicroseconds": 223,
                         "errorMessage": "",
                         "functionName": "sequences",
                         "line": 749
@@ -1486,7 +1486,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 18,
-                        "durationMicroseconds": 140,
+                        "durationMicroseconds": 255,
                         "errorMessage": "",
                         "functionName": "context",
                         "line": 750
@@ -1494,7 +1494,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 22,
-                        "durationMicroseconds": 156,
+                        "durationMicroseconds": 402,
                         "errorMessage": "Cannot access value for name backend",
                         "functionName": "onActivated",
                         "line": 751
@@ -1502,7 +1502,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 20,
-                        "durationMicroseconds": 157,
+                        "durationMicroseconds": 225,
                         "errorMessage": "",
                         "functionName": "sequences",
                         "line": 759
@@ -1510,7 +1510,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 18,
-                        "durationMicroseconds": 137,
+                        "durationMicroseconds": 175,
                         "errorMessage": "",
                         "functionName": "context",
                         "line": 760
@@ -1518,7 +1518,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 22,
-                        "durationMicroseconds": 237,
+                        "durationMicroseconds": 667,
                         "errorMessage": "Cannot access value for name bottomNav",
                         "functionName": "onActivated",
                         "line": 761
@@ -1526,7 +1526,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 20,
-                        "durationMicroseconds": 162,
+                        "durationMicroseconds": 222,
                         "errorMessage": "",
                         "functionName": "sequences",
                         "line": 767
@@ -1534,7 +1534,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 18,
-                        "durationMicroseconds": 136,
+                        "durationMicroseconds": 171,
                         "errorMessage": "",
                         "functionName": "context",
                         "line": 768
@@ -1542,7 +1542,7 @@
                     {
                         "codegenSuccessful": false,
                         "column": 22,
-                        "durationMicroseconds": 164,
+                        "durationMicroseconds": 178,
                         "errorMessage": "Cannot access value for name root",
                         "functionName": "onActivated",
                         "line": 769
@@ -1550,7 +1550,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 20,
-                        "durationMicroseconds": 155,
+                        "durationMicroseconds": 219,
                         "errorMessage": "",
                         "functionName": "sequences",
                         "line": 775
@@ -1558,7 +1558,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 18,
-                        "durationMicroseconds": 134,
+                        "durationMicroseconds": 159,
                         "errorMessage": "",
                         "functionName": "context",
                         "line": 776
@@ -1566,7 +1566,7 @@
                     {
                         "codegenSuccessful": true,
                         "column": 22,
-                        "durationMicroseconds": 138,
+                        "durationMicroseconds": 159,
                         "errorMessage": "",
                         "functionName": "onActivated",
                         "line": 777

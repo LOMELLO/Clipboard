@@ -1145,6 +1145,24 @@
 			null
 		],
 		[
+			"D:/clipboard/Clipboard/backend/input/input_injector.h",
+			"MU",
+			"QONHVX6ERD/moc_input_injector.cpp",
+			null
+		],
+		[
+			"D:/clipboard/Clipboard/backend/input/remote_input.h",
+			"MU",
+			"QONHVX6ERD/moc_remote_input.cpp",
+			null
+		],
+		[
+			"D:/clipboard/Clipboard/backend/input/remote_keyboard.h",
+			"MU",
+			"QONHVX6ERD/moc_remote_keyboard.cpp",
+			null
+		],
+		[
 			"D:/clipboard/Clipboard/backend/window_effects/WindowEffects.h",
 			"MU",
 			"LXZCOWZB6T/moc_WindowEffects.cpp",
@@ -1233,6 +1251,7 @@
 		"D:/clipboard/build-msvc/.qt/rcc/qrc_qmake_Clipboard.cpp",
 		"D:/clipboard/build-msvc/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp",
 		"D:/clipboard/build-msvc/.rcc/qmlcache/ClipboardApp_ui/History_qml.cpp",
+		"D:/clipboard/build-msvc/.rcc/qmlcache/ClipboardApp_ui/Keyboard_qml.cpp",
 		"D:/clipboard/build-msvc/.rcc/qmlcache/ClipboardApp_ui/Settings_qml.cpp",
 		"D:/clipboard/build-msvc/.rcc/qmlcache/ClipboardApp_ui/components/MobileBottomNav_qml.cpp",
 		"D:/clipboard/build-msvc/.rcc/qmlcache/ClipboardApp_ui/main_qml.cpp",
@@ -1267,6 +1286,17 @@
 		[ "D:/clipboard/Clipboard/backend/ble/switch.cpp", "MU", null ],
 		[ "D:/clipboard/Clipboard/backend/clipboard_files.cpp", "MU", null ],
 		[
+			"D:/clipboard/Clipboard/backend/input/input_injector_win.cpp",
+			"MU",
+			null
+		],
+		[ "D:/clipboard/Clipboard/backend/input/remote_input.cpp", "MU", null ],
+		[
+			"D:/clipboard/Clipboard/backend/input/remote_keyboard.cpp",
+			"MU",
+			null
+		],
+		[
 			"D:/clipboard/Clipboard/backend/window_effects/windoweffects_win.cpp",
 			"MU",
 			null
@@ -1281,6 +1311,7 @@
 		"D:/clipboard/build-msvc/.qt/rcc/qrc_qmake_Clipboard.cpp",
 		"D:/clipboard/build-msvc/.rcc/qmlcache/ClipboardApp_qmlcache_loader.cpp",
 		"D:/clipboard/build-msvc/.rcc/qmlcache/ClipboardApp_ui/History_qml.cpp",
+		"D:/clipboard/build-msvc/.rcc/qmlcache/ClipboardApp_ui/Keyboard_qml.cpp",
 		"D:/clipboard/build-msvc/.rcc/qmlcache/ClipboardApp_ui/Settings_qml.cpp",
 		"D:/clipboard/build-msvc/.rcc/qmlcache/ClipboardApp_ui/components/MobileBottomNav_qml.cpp",
 		"D:/clipboard/build-msvc/.rcc/qmlcache/ClipboardApp_ui/main_qml.cpp",
