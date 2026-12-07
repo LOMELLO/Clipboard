@@ -12,6 +12,9 @@
         <file>ui/assets/point.svg</file>
         <file>ui/assets/clear.svg</file>
         <file>ui/assets/settings.svg</file>
+        <file>ui/assets/keyboard.svg</file>
+        <file>ui/assets/backspace.svg</file>
+        <file>ui/assets/enter.svg</file>
         <file>ui/assets/tab.svg</file>
         <file>ui/assets/back.svg</file>
         <file>ui/assets/appearance.svg</file>

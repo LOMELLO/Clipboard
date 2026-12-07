@@ -224,7 +224,7 @@ Page{
                             smooth: true
                             mipmap: true
                             source: (model.type === "image") ? model.preview : "qrc:/ui/assets/text.svg"
-                            color: (model.type === "text") ? palette.windowText : "transparent"
+                            color: (model.type !== "image") ? palette.windowText : "transparent"
                         }
 
                         ColumnLayout {
@@ -252,7 +252,7 @@ Page{
                         }
                     }
                     onClicked: {
-                        let manualMap = { "type": model.type, "data": model.data }
+                        let manualMap = { "type": model.type, "data": model.data, "pathsJson": model.pathsJson || "" }
                         backend.copyToClip(manualMap)
                         if (Qt.platform.os !== "android"){
                             root.softClose()
@@ -299,7 +299,7 @@ Page{
                             smooth: true
                             mipmap: true
                             source: (model.type === "image") ? model.preview : "qrc:/ui/assets/text.svg"
-                            color: (model.type === "text") ? palette.windowText : "transparent"
+                            color: (model.type !== "image") ? palette.windowText : "transparent"
                         }
 
                         Item {
@@ -359,7 +359,7 @@ Page{
                         }
                     }
                     onClicked: {
-                        let manualMap = { "type": model.type, "data": model.data }
+                        let manualMap = { "type": model.type, "data": model.data, "pathsJson": model.pathsJson || "" }
                         backend.copyToClip(manualMap)
                         if (Qt.platform.os !== "android" && settings.defaultAction === 0){
                             root.softClose()
@@ -485,7 +485,7 @@ Page{
                             root.isPinned = !root.isPinned
                             topBar.state = ""
                         } else if (model.action === "settings") {
-                            bottomNav.currentTab = 1
+                            bottomNav.currentTab = bottomNav.settingsTab
                         } else if (model.action === "quit") {
                             Qt.quit()
                         }
@@ -533,7 +533,7 @@ Page{
                 }
                 
                 onClicked: {
-                    bottomNav.currentTab = 1
+                    bottomNav.currentTab = bottomNav.settingsTab
                 }
 
                 contentItem: RowLayout {
@@ -705,7 +705,8 @@ Page{
     }
 
     function enforceLimit() {
-        let limit = getLimitValue(settings.historyLimit);
+        // settings.historyLimit holds the number of items (10, 50, ...), 0 means "not set yet"
+        let limit = settings.historyLimit > 0 ? settings.historyLimit : 10;
         while (clipList.count > limit && limit > 0) {
             clipList.remove(clipList.count - 1);
         }
@@ -758,7 +759,7 @@ Page{
         sequences: ["Alt+S", "Alt+Ы"]
         context: Qt.ApplicationShortcut
         onActivated: {
-            bottomNav.currentTab = (bottomNav.currentTab === 1) ? 0 : 1
+            bottomNav.currentTab = (bottomNav.currentTab === bottomNav.settingsTab) ? bottomNav.historyTab : bottomNav.settingsTab
         }
     }
 

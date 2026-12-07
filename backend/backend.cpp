@@ -1,38 +1,40 @@
 #include "backend.h"
+#include "clipboard_files.h"
+#include "input/remote_input.h"
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <memory>
+#include <utility>
 
-Backend::Backend(BluetoothServer *bluetooth, UdpServer *server, BluetoothClient *cli, NetworkSwitch *m_networkSwitch, NetworkScanner *m_networkscanner , QObject *parent) : QObject(parent){
-    QString tempPath = QStandardPaths::writableLocation(QStandardPaths::TempLocation);
-    m_cacheDir = tempPath + "/ClipboardHistory_Cache";
+#ifdef Q_OS_ANDROID
+#include "android_clipboard.h"
+#endif
+
+Backend::Backend(BluetoothServer *bluetooth, UdpServer *server, BluetoothClient *cli, NetworkSwitch *networkSwitch, NetworkScanner *networkScanner, QObject *parent, const QString &cacheDir)
+    : QObject(parent), m_bluetooth(bluetooth), m_btClient(cli), m_networkSwitch(networkSwitch) {
+    Q_UNUSED(server);
+    Q_UNUSED(networkScanner);
+
+    m_cacheDir = cacheDir.isEmpty() ? QStandardPaths::writableLocation(QStandardPaths::CacheLocation) + "/clipboard-history" : cacheDir;
     QDir().mkpath(m_cacheDir);
 
     QClipboard *clipboard = QGuiApplication::clipboard();
     connect(clipboard, &QClipboard::dataChanged, this, &Backend::onClipboardChanged);
-    
+
     connect(&UdpServer::instance(), &UdpServer::dataReceived, this, &Backend::handleRemoteData);
 
-    connect(this, &Backend::itemAdded, [this, bluetooth, cli, m_networkSwitch](const QVariant &item) {
-        QVariantMap map = item.toMap();
-        
-        if (main_flag && m_networkSwitch && m_networkSwitch->currentMode() == NetworkSwitch::TransportMode::Wifi) {
-            UdpServer::instance().sayHello(map);
-        }
-
-        else if (main_flag && m_networkSwitch->currentMode() == NetworkSwitch::TransportMode::Bluetooth) {
-            
-            if (map["type"].toString() != "text") {
-                return;
-            }
-
-            QString textToSend = map["data"].toString(); 
-
-            if (cli && cli->isConnected()) {
-                cli->sendMessage(textToSend);
-            } 
-            else if (bluetooth && bluetooth->hasActiveConnections()) {
-                bluetooth->sendMessage(textToSend);
-            }
-        }
-    });
+    if (m_bluetooth) {
+        connect(m_bluetooth, &BluetoothServer::dataReceived, this, &Backend::handleRemoteData);
+        connect(m_bluetooth, QOverload<const QString &>::of(&BluetoothServer::clientConnected),
+                this, &Backend::sendPendingBluetooth);
+    }
+    if (m_btClient) {
+        connect(m_btClient, &BluetoothClient::dataReceived, this, &Backend::handleRemoteData);
+        connect(m_btClient, &BluetoothClient::connected, this, &Backend::sendPendingBluetooth);
+    }
+    if (m_networkSwitch) {
+        connect(m_networkSwitch, &NetworkSwitch::modeChanged, this, [this]() { m_pendingBluetoothFrame.clear(); });
+    }
 
     #ifdef Q_OS_MAC
     QTimer *timer = new QTimer(this);
@@ -58,41 +60,93 @@ Backend::~Backend(){
 }
 
 void Backend::handleRemoteData(QVariantMap data){
-    QClipboard *clipboard = QGuiApplication::clipboard();
-
-    const QString type = data["type"].toString();
-
-    if (type == "image") {
-        QByteArray rawData = data["img"].toByteArray();
-
-        QString hash = QCryptographicHash::hash(rawData, QCryptographicHash::Md5).toHex();
-        QString path = m_cacheDir + QString("/remote_%1.png").arg(hash);
-
-        QFile file(path);
-        if (file.open(QIODevice::WriteOnly)) {
-            file.write(rawData);
-            file.close();
-            clipboard->setImage(QImage(path));
-        }
-    } else if (type == "file") {
-        const QString fileName = data["file_name"].toString();
-        const QByteArray fileBytes = data["file_bytes"].toByteArray();
-        if (fileName.isEmpty() || fileBytes.isEmpty())
-            return;
-
-        const QString path = m_cacheDir + "/" + fileName;
-        QFile file(path);
-        if (file.open(QIODevice::WriteOnly)) {
-            file.write(fileBytes);
-            file.close();
-
-            QMimeData *mimeData = new QMimeData();
-            mimeData->setUrls({QUrl::fromLocalFile(path)});
-            clipboard->setMimeData(mimeData);
-        }
-    } else {
-        clipboard->setText(data["data"].toString());
+    const QString type = data.value("type").toString();
+    if (type == "input") {
+        // Remote keyboard: typed into the focused window, never into the clipboard or history.
+        // The same message may arrive over two connections: type it once.
+        if (!m_inputSequence.accept(data.value("session").toString(), data.value("seq").toLongLong())) return;
+        const QVariantList ops = data.value("ops").toList();
+        if (m_allowRemoteInput && RemoteInput::validate(ops)) m_inputInjector.apply(ops);
+        return;
     }
+
+    QClipboard *clipboard = QGuiApplication::clipboard();
+    auto mimeData = std::make_unique<QMimeData>();
+    QStringList paths;
+    if (type == "text") {
+        mimeData->setText(data.value("data").toString());
+    } else if (type == "image" || type == "file" || type == "files") {
+        const QVariantList files = type == "files" ? data.value("files").toList() : QVariantList{data};
+        if (files.isEmpty() || files.size() > BluetoothProtocol::MaxFiles) return;
+        QList<QUrl> urls;
+        for (const QVariant &value : files) {
+            const QVariantMap file = value.toMap();
+            const bool isImage = file.value("type").toString() == "image";
+            const QString key = isImage ? "img" : "file_bytes";
+            if ((!isImage && file.value("type").toString() != "file") || !file.contains(key)) return;
+            const QByteArray bytes = file.value(key).toByteArray();
+            if (isImage) {
+                const QImage image = QImage::fromData(bytes);
+                if (image.isNull()) return;
+                if (files.size() == 1) mimeData->setImageData(image);
+            }
+            const QString name = file.value("file_name", isImage ? "image.png" : "attachment").toString();
+            const QString path = ClipboardFiles::store(m_cacheDir, name, bytes);
+            if (path.isEmpty()) {
+                if (m_networkSwitch) m_networkSwitch->reportBluetoothTransfer(tr("Cannot save the received file."));
+                return;
+            }
+            paths.append(path);
+            urls.append(QUrl::fromLocalFile(path));
+        }
+        mimeData->setUrls(urls);
+    } else {
+        return;
+    }
+
+    m_lastRemoteHash = generateHash(mimeData.get());
+    m_pendingBluetoothFrame.clear();
+    // Add all types immediately: Android may not emit a clipboard signal in the background.
+    processMimeData(mimeData.get(), true);
+#ifdef Q_OS_ANDROID
+    AndroidClipboard::markOwnClipboardWrite();
+    if (!paths.isEmpty()) {
+        AndroidClipboard::setClipboardFiles(paths);
+        return;
+    }
+#endif
+    clipboard->setMimeData(mimeData.release());
+}
+
+void Backend::processExternalText(const QString &text){
+    if (text.trimmed().isEmpty()) return;
+
+    QMimeData mimeData;
+    mimeData.setText(text);
+    processMimeData(&mimeData, false);
+}
+
+void Backend::processExternalFiles(const QStringList &paths){
+    if (paths.isEmpty()) return;
+    QMimeData mimeData;
+    QList<QUrl> urls;
+    for (const QString &path : paths) urls.append(QUrl::fromLocalFile(path));
+    mimeData.setUrls(urls);
+    processMimeData(&mimeData, false);
+}
+
+QString Backend::backgroundSendStatus(){
+#ifdef Q_OS_ANDROID
+    const QString status = AndroidClipboard::backgroundStatus();
+    if (status == "auto")
+        return tr("Copied text, photos and small files are sent automatically, even when the app is in the background.");
+    if (status == "no-overlay")
+        return tr("Allow \"Display over other apps\" (on Xiaomi also \"Display pop-up windows while running in the background\") to send clipboard content automatically.");
+    return tr("In the background, tap \"Send clipboard\" in the notification or use Share → Clipboard sync. "
+              "Automatic sending needs the READ_LOGS permission, which can be given only over adb.");
+#else
+    return QString();
+#endif
 }
 
 void Backend::copyToClip(QVariant itemData){
@@ -100,13 +154,29 @@ void Backend::copyToClip(QVariant itemData){
     QClipboard *clipboard = QGuiApplication::clipboard();
     QString path = map["data"].toString();
 
-    if (map["type"].toString() == "image" && QFile::exists(path)) {
+    const QString type = map.value("type").toString();
+    if (type == "image" || type == "file" || type == "files") {
+        QStringList paths = type == "files" ? map.value("paths").toStringList() : QStringList{path};
+        if (type == "files" && paths.isEmpty()) {
+            const QJsonArray array = QJsonDocument::fromJson(map.value("pathsJson").toString().toUtf8()).array();
+            for (const QJsonValue &value : array) paths.append(value.toString());
+        }
+        if (paths.isEmpty()) return;
+        QList<QUrl> urls;
+        for (const QString &filePath : paths) {
+            if (!QFileInfo(filePath).isFile()) return;
+            urls.append(QUrl::fromLocalFile(filePath));
+        }
+#ifdef Q_OS_ANDROID
+        AndroidClipboard::setClipboardFiles(paths);
+        return;
+#endif
         QMimeData *mimeData = new QMimeData();
-        mimeData->setUrls({ QUrl::fromLocalFile(path) });
+        mimeData->setUrls(urls);
 
-        QImage img(path);
-        if (!img.isNull()) {
-            mimeData->setImageData(img);
+        if (type == "image") {
+            QImage img(path);
+            if (!img.isNull()) mimeData->setImageData(img);
         }
 
         clipboard->setMimeData(mimeData);
@@ -117,7 +187,6 @@ void Backend::copyToClip(QVariant itemData){
 }
 
 bool Backend::isDublicate(const QString &hash) {
-    if (hash.contains(m_cacheDir)) return true;
     for (const QVariant &v : m_history) {
         if (v.toMap()["hash"].toString() == hash) {
             return true;
@@ -127,35 +196,27 @@ bool Backend::isDublicate(const QString &hash) {
 }
 
 QString Backend::generateHash(const QMimeData *mimeData){
-    if (mimeData->hasUrls() && !mimeData->urls().first().toLocalFile().isEmpty()) {
-        QString path = mimeData->urls().first().toLocalFile();
-        QFileInfo fileInfo(path);
-        QString suffix = fileInfo.suffix().toLower();
-        QStringList imageExtensions = {"png", "jpg", "jpeg", "gif", "bmp", "ico", "webp"};
-        
-        if (imageExtensions.contains(suffix)) {
-            return path;
+    if (mimeData->hasUrls() && !mimeData->urls().isEmpty() && mimeData->urls().first().isLocalFile()) {
+        QCryptographicHash hash(QCryptographicHash::Sha256);
+        for (const QUrl &url : mimeData->urls()) {
+            const QFileInfo fileInfo(url.toLocalFile());
+            if (!url.isLocalFile() || !fileInfo.isFile()) return {};
+            const QString fingerprint = fileInfo.absoluteFilePath() + '\n' + QString::number(fileInfo.size())
+                + '\n' + QString::number(fileInfo.lastModified().toMSecsSinceEpoch()) + '\n';
+            hash.addData(fingerprint.toUtf8());
         }
-        if (fileInfo.isFile()) {
-            const QString fingerprint = path + QString::number(fileInfo.size())
-                + QString::number(fileInfo.lastModified().toSecsSinceEpoch());
-            return QCryptographicHash::hash(fingerprint.toUtf8(), QCryptographicHash::Md5).toHex();
-        }
-        return QString();
+        return QString::fromLatin1(hash.result().toHex());
     }
     
     if (mimeData->hasImage()) {
         QImage img = qvariant_cast<QImage>(mimeData->imageData());
         if (img.isNull()) return QString();
 
-        qint64 totalSize = img.sizeInBytes();
-        int sampleSize = qMin(totalSize, (qint64)4096);
-
-        QByteArray data;
-        data.append(reinterpret_cast<const char *>(&totalSize), sizeof(totalSize));
-        data.append(reinterpret_cast<const char *>(img.bits()), sampleSize);
-
-        return QCryptographicHash::hash(data, QCryptographicHash::Md5).toHex();
+        img = img.convertToFormat(QImage::Format_ARGB32);
+        QCryptographicHash hash(QCryptographicHash::Sha256);
+        hash.addData(QByteArray::number(img.width()) + 'x' + QByteArray::number(img.height()) + ':');
+        hash.addData(QByteArrayView(reinterpret_cast<const char *>(img.constBits()), img.sizeInBytes()));
+        return QString::fromLatin1(hash.result().toHex());
     }
     
     if (mimeData->hasText()) {
@@ -167,47 +228,55 @@ QString Backend::generateHash(const QMimeData *mimeData){
 
 void Backend::onClipboardChanged(){
     QClipboard *clipboard = QGuiApplication::clipboard();
-    const QMimeData *mimeData = clipboard->mimeData();
+#ifdef Q_OS_ANDROID
+    const QMimeData *mime = clipboard->mimeData();
+    if (mime && mime->hasUrls() && !mime->urls().isEmpty() && mime->urls().first().scheme() == "content") {
+        AndroidClipboard::readClipboardFiles();
+        return;
+    }
+#endif
+    processMimeData(clipboard->mimeData(), false);
+}
+
+void Backend::processMimeData(const QMimeData *mimeData, bool fromRemote){
+    if (!mimeData) return;
 
     QString hash = generateHash(mimeData);
     if (hash.isEmpty()) return;
-    if (isDublicate(hash)) return;
     QVariantMap item;
     item["hash"] = hash;
     item["time"] = QDateTime::currentDateTime().toString("HH:mm");
     item["full_datetime"] = QDateTime::currentDateTime().toString(Qt::ISODate);
+    item["pathsJson"] = QString();
     QByteArray data;
 
-    if (mimeData->hasUrls() && !mimeData->urls().first().toLocalFile().isEmpty()) {
-        if (m_excludeImages) return;
-        QString path = mimeData->urls().first().toLocalFile();
-        QFileInfo fileInfo(path);
-        if (!fileInfo.isFile()) return;
-
-        QString name = fileInfo.fileName();
-        QString suffix = fileInfo.suffix().toLower();
-        QStringList imageExtensions = {"png", "jpg", "jpeg", "gif", "bmp", "ico", "webp"};
-        item["type"] = imageExtensions.contains(suffix) ? "image" : "file";
-        item["data"] = path;
-        item["name"] = name;
-        item["preview"] = QUrl::fromLocalFile(path).toString();
+    if (mimeData->hasUrls() && !mimeData->urls().isEmpty() && mimeData->urls().first().isLocalFile()) {
+        QStringList paths;
+        QStringList names;
+        for (const QUrl &url : mimeData->urls()) {
+            if (m_excludeImages && ClipboardFiles::isImage(url.toLocalFile())) continue;
+            paths.append(url.toLocalFile());
+            names.append(QFileInfo(url.toLocalFile()).fileName());
+        }
+        if (paths.isEmpty()) return;
+        item["type"] = paths.size() > 1 ? "files" : (ClipboardFiles::isImage(paths.first()) ? "image" : "file");
+        item["paths"] = paths;
+        item["pathsJson"] = QString::fromUtf8(QJsonDocument(QJsonArray::fromStringList(paths)).toJson(QJsonDocument::Compact));
+        item["data"] = paths.first();
+        item["name"] = names.join(", ");
+        item["preview"] = QUrl::fromLocalFile(paths.first()).toString();
     }
 
     else if (mimeData->hasImage()){
         if (m_excludeImages) return;
-        QString name = QString("img_%1.png").arg(QDateTime::currentDateTime().toString("yyyyMMdd_HHmmss"));
-        QString path = m_cacheDir + "/" + name;
+        QString name = "image.png";
         QImage img = qvariant_cast<QImage>(mimeData->imageData());
 
         QBuffer buffer(&data);
         buffer.open(QIODevice::WriteOnly);
-        img.save(&buffer, "PNG");
-
-        QFile file(path);
-        if (file.open(QIODevice::WriteOnly)){
-            file.write(data);
-            file.close();
-        }
+        if (!img.save(&buffer, "PNG")) return;
+        const QString path = ClipboardFiles::store(m_cacheDir, name, data);
+        if (path.isEmpty()) return;
 
         item["type"] = "image";
         item["data"] = path;
@@ -224,35 +293,95 @@ void Backend::onClipboardChanged(){
         item["preview"] = text;
     }
 
-    if (m_saveClipboardHistory){
+    const bool fromOtherDevice = fromRemote
+        || hash == m_lastRemoteHash;
+    if (!fromOtherDevice) m_lastRemoteHash.clear();
+
+    if (m_saveClipboardHistory && !isDublicate(hash)){
         m_history.prepend(item);
         emit itemAdded(item);
 
-        while (m_history.size() > m_historyLimit)
+        while (m_history.size() > qMax(m_historyLimit, 1))
             m_history.removeLast();
+    }
+
+    if (!fromOtherDevice) {
+        broadcastItem(item);
     }
 
     enforceAutoClear();
 }
 
+void Backend::broadcastItem(const QVariantMap &item){
+    if (!main_flag || !m_deviceSynk || !m_networkSwitch) return;
+
+    if (m_networkSwitch->currentMode() == NetworkSwitch::TransportMode::Wifi) {
+        // UdpServer lives in its own thread; run sayHello there
+        QMetaObject::invokeMethod(&UdpServer::instance(), "sayHello", Qt::QueuedConnection, Q_ARG(QVariantMap, item));
+    }
+    else if (m_networkSwitch->currentMode() == NetworkSwitch::TransportMode::Bluetooth) {
+        QString error;
+        const QByteArray frame = BluetoothProtocol::encodeItem(item, &error);
+        if (frame.isEmpty()) {
+            m_pendingBluetoothFrame.clear();
+            m_networkSwitch->reportBluetoothTransfer(error);
+            return;
+        }
+        m_pendingBluetoothFrame = frame;
+        if (!m_networkSwitch->bluetoothConnected())
+            m_networkSwitch->reportBluetoothTransfer(tr("Clipboard is ready. Waiting for a Bluetooth connection..."));
+        sendPendingBluetooth();
+    }
+}
+
+void Backend::sendPendingBluetooth(){
+    if (m_pendingBluetoothFrame.isEmpty() || !main_flag || !m_deviceSynk || !m_networkSwitch
+            || !m_networkSwitch->bluetoothConnected()) return;
+    const QByteArray frame = std::exchange(m_pendingBluetoothFrame, {});
+    m_networkSwitch->reportBluetoothTransfer(tr("Sending clipboard over Bluetooth..."));
+    if (m_btClient && m_btClient->isConnected()) m_btClient->sendFrame(frame);
+    if (m_bluetooth && m_bluetooth->hasActiveConnections()) m_bluetooth->sendFrame(frame);
+}
+
 void Backend::clearHistory(){
     m_history.clear();
+    m_pendingBluetoothFrame.clear();
     QDir dir(m_cacheDir);
     if (dir.exists()){
         dir.removeRecursively();
     }
+    // The folder is needed again for the next copied image
+    QDir().mkpath(m_cacheDir);
 }
 
 QPoint Backend::getGlobalMousePos() {
     return QCursor::pos();
 }
 
+#if defined(Q_OS_LINUX)
+// Quotes a program path for the Exec key of a desktop entry: the path may contain spaces.
+static QString desktopEntryExec(const QString &path) {
+    QString quoted;
+    for (const QChar c : path) {
+        if (c == '\\') quoted += QStringLiteral("\\\\\\\\");
+        else if (c == '"' || c == '`' || c == '$') quoted += QStringLiteral("\\\\") + c;
+        else if (c == '%') quoted += QStringLiteral("%%");
+        else quoted += c;
+    }
+    return '"' + quoted + '"';
+}
+#endif
+
 void Backend::setLaunchAtStartup(bool enabled) {
     m_launchAtStartup = enabled;
+    applyLaunchAtStartup(enabled);
+}
+
+void Backend::applyLaunchAtStartup(bool enabled) {
     #if defined(Q_OS_WIN)
         QSettings settings("HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Run", QSettings::NativeFormat);
         if (enabled) {
-            settings.setValue(QCoreApplication::applicationName(), QDir::toNativeSeparators(QCoreApplication::applicationFilePath()));
+            settings.setValue(QCoreApplication::applicationName(), '"' + QDir::toNativeSeparators(QCoreApplication::applicationFilePath()) + '"');
         } else {
             settings.remove(QCoreApplication::applicationName());
         }
@@ -271,13 +400,16 @@ void Backend::setLaunchAtStartup(bool enabled) {
         QDir().mkpath(autostartDir);
         QString filePath = autostartDir + "/" + QCoreApplication::applicationName() + ".desktop";
         if (enabled) {
+            // An AppImage is mounted at a new path on every start, so point to the image file itself.
+            QString program = qEnvironmentVariable("APPIMAGE");
+            if (program.isEmpty()) program = QCoreApplication::applicationFilePath();
             QFile file(filePath);
             if (file.open(QIODevice::WriteOnly | QIODevice::Text)) {
                 QTextStream out(&file);
                 out << "[Desktop Entry]\n"
                     << "Type=Application\n"
                     << "Name=" << QCoreApplication::applicationName() << "\n"
-                    << "Exec=" << QCoreApplication::applicationFilePath() << "\n"
+                    << "Exec=" << desktopEntryExec(program) << "\n"
                     << "Hidden=false\n"
                     << "NoDisplay=false\n"
                     << "X-GNOME-Autostart-enabled=true\n";
@@ -289,7 +421,7 @@ void Backend::setLaunchAtStartup(bool enabled) {
 }
 
 void Backend::setHistoryLimit(int index) {
-    m_historyLimit = index;
+    m_historyLimit = qMax(index, 1);
 
     while (m_history.size() > m_historyLimit) {
         m_history.removeLast();
@@ -302,6 +434,7 @@ void Backend::setSaveClipboardHistory(bool enabled) {
 
 void Backend::setDeviceSync(bool enabled) {
     m_deviceSynk = enabled;
+    if (!enabled) m_pendingBluetoothFrame.clear();
 }
 
 void Backend::setAutoClear(int index) {
@@ -315,6 +448,18 @@ void Backend::setExcludeImages(bool enabled) {
 
 void Backend::setClearOnExit(bool enabled) {
     m_clearOnExit = enabled;
+}
+
+void Backend::setAllowRemoteInput(bool enabled) {
+    m_allowRemoteInput = enabled;
+}
+
+bool Backend::remoteInputSupported() const {
+    return InputInjector::isSupported();
+}
+
+QString Backend::remoteInputStatus() const {
+    return InputInjector::status();
 }
 
 void Backend::enforceAutoClear() {

@@ -20,6 +20,7 @@ Page {
     readonly property color pressColor: Qt.rgba(palette.windowText.r, palette.windowText.g, palette.windowText.b, 0.12)
     readonly property color borderColor: Qt.rgba(palette.windowText.r, palette.windowText.g, palette.windowText.b, 0.14)
     property alias settings: appSettings
+    readonly property int transportMode: typeof networkSwitch !== "undefined" ? networkSwitch.transportIndex : 1
 
     NativeCore.Settings {
         id: appSettings
@@ -31,6 +32,7 @@ Page {
         property int defaultAction: 0
 
         property bool deviceSync: true
+        property bool allowRemoteInput: false
         property int discoveryMode: 0
         property bool wifiOnly: true
         property bool requireConfirmation: true
@@ -59,6 +61,19 @@ Page {
         property bool sendDiagnostics: false
         property bool showTrayIcon: true
         property int versionIndex: 0
+    }
+
+    // Clipboard preferences are applied here; transport starts independently in C++.
+    Component.onCompleted: {
+        if (typeof backend !== "undefined") {
+            backend.setHistoryLimit(appSettings.historyLimit > 0 ? appSettings.historyLimit : 10)
+            backend.setSaveClipboardHistory(appSettings.saveClipboardHistory)
+            backend.setDeviceSync(appSettings.deviceSync)
+            backend.setAutoClear(appSettings.autoClear)
+            backend.setExcludeImages(appSettings.excludeImages)
+            backend.setClearOnExit(appSettings.clearOnExit)
+            backend.setAllowRemoteInput(appSettings.allowRemoteInput && backend.remoteInputSupported())
+        }
     }
 
     function applySearch(query) {
@@ -185,6 +200,7 @@ Page {
 
     component SettingToggle: Item {
         id: toggleRow
+        signal toggled(bool checked)
 
         property string title: ""
         property string description: ""
@@ -224,12 +240,14 @@ Page {
             Switch {
                 id: internalSwitch
                 Layout.alignment: Qt.AlignVCenter
+                onToggled: toggleRow.toggled(checked)
             }
         }
     }
 
     component SettingChoice: Item {
         id: choiceRow
+        signal activated(int index)
 
         property string title: ""
         property string description: ""
@@ -281,7 +299,7 @@ Page {
                     base: choiceRow.palette.base
                 }
 
-                onActivated: (index) => choiceRow.currentIndex = index
+                onActivated: (index) => choiceRow.activated(index)
 
                 Component.onCompleted: {
                     if (Qt.platform.os === "osx") {
@@ -570,12 +588,21 @@ Page {
         }
     }
 
-    component SettingsContent: ListView {
+    component SettingsContent: Flickable {
         id: contentRoot
         clip: true
+        contentWidth: width
+        contentHeight: contentColumn.implicitHeight
+        flickableDirection: Flickable.VerticalFlick
         boundsBehavior: (Qt.platform.os === "windows") ? Flickable.StopAtBounds : Flickable.DragAndOvershootBounds
 
+        ScrollBar.vertical: ScrollBar {
+            visible: !settingsPage.isAndroid
+            policy: contentRoot.contentHeight > contentRoot.height ? ScrollBar.AsNeeded : ScrollBar.AlwaysOff
+        }
+
         ColumnLayout {
+            id: contentColumn
             width: contentRoot.width
             spacing: 12
 
@@ -633,7 +660,7 @@ Page {
                 
                 SettingToggle { 
                     title: "Save clipboard history"
-                    description: "Keep copied text and images available in History."
+                    description: "Keep copied text, images and files available in History."
                     checked: appSettings.saveClipboardHistory
                     onCheckedChanged: {
                         appSettings.saveClipboardHistory = checked
@@ -700,7 +727,194 @@ Page {
                         if (typeof backend !== "undefined") backend.setDeviceSync(checked)
                     }
                 }
-                SettingChoice { 
+                SettingChoice {
+                    title: "Connection"
+                    description: "How this device talks to your other devices. Choose the same on all of them."
+                    values: ["Wi-Fi", "Bluetooth"]
+                    currentIndex: settingsPage.transportMode
+                    onActivated: (index) => {
+                        if (typeof networkSwitch !== "undefined") networkSwitch.setTransport(index)
+                    }
+                }
+                SettingToggle {
+                    title: "Bluetooth on startup"
+                    description: "Start Bluetooth and reconnect to the last device when Clipboard opens. When off, use the last selected connection type."
+                    checked: typeof networkSwitch !== "undefined" && networkSwitch.bluetoothOnStartup
+                    onToggled: (checked) => {
+                        if (typeof networkSwitch !== "undefined") networkSwitch.bluetoothOnStartup = checked
+                    }
+                }
+                // Remote keyboard: the phone's Keyboard tab types on this computer
+                SettingToggle {
+                    readonly property bool supported: typeof backend !== "undefined" && backend.remoteInputSupported()
+                    visible: !settingsPage.isAndroid
+                    enabled: supported
+                    title: "Typing from phone"
+                    description: (typeof backend !== "undefined" ? backend.remoteInputStatus() : "")
+                        + (supported ? " While this is on, devices in your Wi-Fi network can type here: use it only in networks you trust." : "")
+                    checked: supported && appSettings.allowRemoteInput
+                    onToggled: (checked) => {
+                        appSettings.allowRemoteInput = checked
+                        if (typeof backend !== "undefined") backend.setAllowRemoteInput(checked)
+                    }
+                }
+
+                // Wi-Fi: devices found on the local network
+                SectionTitle {
+                    text: "Wi-Fi"
+                    visible: settingsPage.transportMode === 0
+                }
+                RowLayout {
+                    Layout.fillWidth: true
+                    visible: settingsPage.transportMode === 0
+                    spacing: 12
+
+                    ColumnLayout {
+                        Layout.fillWidth: true
+                        spacing: 2
+
+                        Text {
+                            Layout.fillWidth: true
+                            readonly property var found: typeof networkScanner !== "undefined" ? networkScanner.devices : []
+                            text: found.length > 0
+                                  ? "Devices found: " + found.map(d => d.ip).join(", ")
+                                  : "No devices found yet"
+                            font.pixelSize: 14
+                            font.weight: Font.Medium
+                            color: palette.windowText
+                            wrapMode: Text.WordWrap
+                        }
+                        Text {
+                            Layout.fillWidth: true
+                            text: "Run Clipboard on the other device and use the same Wi-Fi network or phone hotspot. Turn off VPN. Search repeats every 5 seconds."
+                            font.pixelSize: 12
+                            color: palette.placeholderText
+                            wrapMode: Text.WordWrap
+                        }
+                    }
+
+                    Button {
+                        text: "Search"
+                        onClicked: if (typeof networkScanner !== "undefined") networkScanner.rescan()
+                    }
+                }
+
+                // Bluetooth: status, device list and connect buttons
+                SectionTitle {
+                    text: "Bluetooth"
+                    visible: settingsPage.transportMode === 1
+                }
+                RowLayout {
+                    Layout.fillWidth: true
+                    visible: settingsPage.transportMode === 1
+                    spacing: 12
+
+                    ColumnLayout {
+                        Layout.fillWidth: true
+                        spacing: 2
+
+                        Text {
+                            Layout.fillWidth: true
+                            text: typeof networkSwitch !== "undefined" ? networkSwitch.bluetoothStatus : ""
+                            font.pixelSize: 14
+                            font.weight: Font.Medium
+                            color: palette.windowText
+                            wrapMode: Text.WordWrap
+                        }
+                        Text {
+                            Layout.fillWidth: true
+                            text: "Pair the devices in system settings and connect once. Clipboard reconnects automatically. Bluetooth sends text, photos and up to 32 files (5 MB total per copy). Use the updated app on both devices; use Wi-Fi for larger files."
+                            font.pixelSize: 12
+                            color: palette.placeholderText
+                            wrapMode: Text.WordWrap
+                        }
+                    }
+
+                    Button {
+                        text: (typeof bluetoothClient !== "undefined" && bluetoothClient.discovering) ? "Searching..." : "Search"
+                        enabled: typeof bluetoothClient !== "undefined" && !bluetoothClient.discovering
+                        onClicked: if (typeof networkSwitch !== "undefined") networkSwitch.refreshBluetooth()
+                    }
+                }
+                Text {
+                    Layout.fillWidth: true
+                    visible: settingsPage.transportMode === 1 && text.length > 0
+                    text: typeof networkSwitch !== "undefined" ? networkSwitch.bluetoothTransferStatus : ""
+                    font.pixelSize: 12
+                    color: palette.windowText
+                    wrapMode: Text.WordWrap
+                }
+                Repeater {
+                    model: (settingsPage.transportMode === 1 && typeof bluetoothClient !== "undefined") ? bluetoothClient.devices : []
+
+                    delegate: RowLayout {
+                        id: deviceRow
+                        required property var modelData
+                        readonly property bool isCurrent: bluetoothClient.connectedAddress === deviceRow.modelData.address
+
+                        Layout.fillWidth: true
+                        Layout.leftMargin: 4
+                        spacing: 12
+
+                        ColumnLayout {
+                            Layout.fillWidth: true
+                            spacing: 1
+
+                            Text {
+                                Layout.fillWidth: true
+                                text: deviceRow.modelData.name
+                                font.pixelSize: 14
+                                font.weight: deviceRow.isCurrent ? Font.DemiBold : Font.Normal
+                                color: palette.windowText
+                                elide: Text.ElideRight
+                            }
+                            Text {
+                                Layout.fillWidth: true
+                                text: deviceRow.modelData.address + (deviceRow.modelData.paired ? " • paired" : "")
+                                font.pixelSize: 11
+                                color: palette.placeholderText
+                                elide: Text.ElideRight
+                            }
+                        }
+
+                        Button {
+                            text: deviceRow.isCurrent ? "Disconnect" : "Connect"
+                            enabled: !bluetoothClient.connecting
+                            onClicked: {
+                                if (deviceRow.isCurrent) bluetoothClient.disconnectFromDevice()
+                                else bluetoothClient.connectToDevice(deviceRow.modelData.address)
+                            }
+                        }
+                    }
+                }
+                Text {
+                    Layout.fillWidth: true
+                    visible: settingsPage.transportMode === 1 && typeof bluetoothClient !== "undefined"
+                             && bluetoothClient.devices.length === 0 && !bluetoothClient.discovering
+                    text: "No devices found. Turn on Bluetooth on both devices and press Search."
+                    font.pixelSize: 12
+                    color: palette.placeholderText
+                    wrapMode: Text.WordWrap
+                }
+
+                // Android: how copied text leaves the phone while the app is in the background
+                SectionTitle {
+                    text: "Background"
+                    visible: settingsPage.isAndroid
+                }
+                Text {
+                    Layout.fillWidth: true
+                    visible: settingsPage.isAndroid
+                    // Re-read every time the Devices page is opened
+                    text: (settingsPage.isAndroid && settingsPage.selectedIndex === 1 && typeof backend !== "undefined")
+                          ? backend.backgroundSendStatus() : ""
+                    font.pixelSize: 13
+                    color: palette.windowText
+                    wrapMode: Text.WordWrap
+                }
+
+                SectionTitle { text: "Other" }
+                SettingChoice {
                     title: "Discovery mode"
                     description: "How nearby devices can find this app."
                     values: ["Private", "Group only", "Visible"]
@@ -856,7 +1070,7 @@ Page {
                 }
                 SettingToggle { 
                     title: "Exclude images"
-                    description: "Store text only and ignore copied images."
+                    description: "Ignore copied images. Text and other files are still included."
                     checked: appSettings.excludeImages
                     onCheckedChanged: {
                         appSettings.excludeImages = checked

@@ -7,13 +7,21 @@ import QtQuick.Layouts
 Item {
     id: root
     
+    // Hidden while typing on the Keyboard tab, so the input field keeps the space above the keyboard
     visible: Qt.platform.os === "android" && settingsPage.mobileDetailOpen === false
+             && !(currentTab === keyboardTab && Qt.inputMethod.visible)
 
     anchors.bottom: parent.bottom
     anchors.horizontalCenter: parent.horizontalCenter
-    
+
     width: parent.width
     height: contentHolder.height + bottomSpacer.height
+
+    // Page indexes in the main SwipeView, in the order of the buttons
+    readonly property int historyTab: 0
+    readonly property int keyboardTab: 1
+    readonly property int settingsTab: 2
+    readonly property int tabCount: 3
 
     property bool searchMode: false
     property int currentTab: 0
@@ -115,12 +123,12 @@ Item {
 
             Rectangle {
                 id: lens
-                width: (pillContainer.width / 2) - 12
+                width: (pillContainer.width / root.tabCount) - 12
                 height: pillContainer.height - 12
                 radius: height / 2
                 color: Qt.rgba(palette.windowText.r, palette.windowText.g, palette.windowText.b, 0.06)
                 anchors.verticalCenter: parent.verticalCenter
-                x: root.currentTab === 0 ? 6 : (pillContainer.width / 2) + 6
+                x: root.currentTab * (pillContainer.width / root.tabCount) + 6
 
                 Behavior on x {
                     NumberAnimation { duration: 250; easing.type: Easing.OutCubic }
@@ -130,60 +138,43 @@ Item {
             Row {
                 anchors.fill: parent
 
-                MouseArea {
-                    width: parent.width / 2
-                    height: parent.height
-                    onClicked: root.navigate("History.qml")
+                Repeater {
+                    model: [
+                        { tab: root.historyTab, page: "History.qml", label: "History", icon: "qrc:/ui/assets/history.svg" },
+                        { tab: root.keyboardTab, page: "Keyboard.qml", label: "Keyboard", icon: "qrc:/ui/assets/keyboard.svg" },
+                        { tab: root.settingsTab, page: "Settings.qml", label: "Settings", icon: "qrc:/ui/assets/settings.svg" }
+                    ]
 
-                    Column {
-                        anchors.centerIn: parent
-                        spacing: 0
-                        
-                        IconImage {
-                            anchors.horizontalCenter: parent.horizontalCenter
-                            source: "qrc:/ui/assets/history.svg"
-                            sourceSize.width: 25
-                            sourceSize.height: 25
-                            color: root.currentTab === 0 ? palette.windowText : palette.placeholderText
-                            Behavior on color { ColorAnimation { duration: 150 } }
-                        }
-                        
-                        Text {
-                            anchors.horizontalCenter: parent.horizontalCenter
-                            text: "History"
-                            font.pixelSize: 12
-                            font.weight: Font.DemiBold
-                            color: root.currentTab === 0 ? palette.windowText : palette.placeholderText
-                            Behavior on color { ColorAnimation { duration: 150 } }
-                        }
-                    }
-                }
+                    delegate: MouseArea {
+                        id: tabButton
+                        required property var modelData
+                        readonly property bool selected: root.currentTab === modelData.tab
 
-                MouseArea {
-                    width: parent.width / 2
-                    height: parent.height
-                    onClicked: root.navigate("Settings.qml")
+                        width: parent.width / root.tabCount
+                        height: parent.height
+                        onClicked: root.navigate(modelData.page)
 
-                    Column {
-                        anchors.centerIn: parent
-                        spacing: 0
-                        
-                        IconImage {
-                            anchors.horizontalCenter: parent.horizontalCenter
-                            source: "qrc:/ui/assets/settings.svg"
-                            sourceSize.width: 25
-                            sourceSize.height: 25
-                            color: root.currentTab === 1 ? palette.windowText : palette.placeholderText
-                            Behavior on color { ColorAnimation { duration: 150 } }
-                        }
-                        
-                        Text {
-                            anchors.horizontalCenter: parent.horizontalCenter
-                            text: "Settings"
-                            font.pixelSize: 12
-                            font.weight: Font.DemiBold
-                            color: root.currentTab === 1 ? palette.windowText : palette.placeholderText
-                            Behavior on color { ColorAnimation { duration: 150 } }
+                        Column {
+                            anchors.centerIn: parent
+                            spacing: 0
+
+                            IconImage {
+                                anchors.horizontalCenter: parent.horizontalCenter
+                                source: tabButton.modelData.icon
+                                sourceSize.width: 25
+                                sourceSize.height: 25
+                                color: tabButton.selected ? palette.windowText : palette.placeholderText
+                                Behavior on color { ColorAnimation { duration: 150 } }
+                            }
+
+                            Text {
+                                anchors.horizontalCenter: parent.horizontalCenter
+                                text: tabButton.modelData.label
+                                font.pixelSize: 12
+                                font.weight: Font.DemiBold
+                                color: tabButton.selected ? palette.windowText : palette.placeholderText
+                                Behavior on color { ColorAnimation { duration: 150 } }
+                            }
                         }
                     }
                 }

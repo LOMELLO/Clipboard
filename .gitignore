@@ -24,3 +24,10 @@ qrc_*.cpp
 # Системные
 .DS_Store
 Thumbs.db
+# Релизные бинарники (публикуются в GitHub Releases)
+*.apk
+*.AppImage
+*.run
+*.sha256
+build-*/
+ClipboardApp/

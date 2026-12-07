@@ -19,19 +19,34 @@ bool BluetoothServer::hasActiveConnections() {
     return !clientSockets.isEmpty();
 }
 
+QStringList BluetoothServer::connectedNames() const {
+    QStringList names;
+    for (QBluetoothSocket *socket : clientSockets) {
+        const QString name = clientNames.value(socket);
+        names.append(name.isEmpty() ? socket->peerAddress().toString() : name);
+    }
+    return names;
+}
 
-void BluetoothServer::startServer(const QBluetoothAddress& localAdapter)
+bool BluetoothServer::startServer(const QBluetoothAddress& localAdapter)
 {
     if (rfcommServer)
-        return;
+        return true;
 
     rfcommServer = new QBluetoothServer(QBluetoothServiceInfo::RfcommProtocol, this);
     connect(rfcommServer, &QBluetoothServer::newConnection,
             this, QOverload<>::of(&BluetoothServer::clientConnected));
+    connect(rfcommServer, &QBluetoothServer::errorOccurred, this, [this](QBluetoothServer::Error error) {
+        emit errorOccurred(tr("Bluetooth server error %1").arg(int(error)));
+    });
+
     bool result = rfcommServer->listen(localAdapter);
     if (!result) {
-        qWarning() << "ERROR" << localAdapter.toString();
-        return;
+        qWarning() << "Bluetooth server: cannot listen on" << localAdapter.toString();
+        delete rfcommServer;
+        rfcommServer = nullptr;
+        emit errorOccurred(tr("Cannot start Bluetooth server. Is Bluetooth turned on?"));
+        return false;
     }
 
     QBluetoothServiceInfo::Sequence profileSequence;
@@ -48,10 +63,10 @@ void BluetoothServer::startServer(const QBluetoothAddress& localAdapter)
 
     serviceInfo.setAttribute(QBluetoothServiceInfo::ServiceClassIds, classId);
 
-    serviceInfo.setAttribute(QBluetoothServiceInfo::ServiceName, tr("Bt Chat Server"));
+    serviceInfo.setAttribute(QBluetoothServiceInfo::ServiceName, tr("Clipboard Sync"));
     serviceInfo.setAttribute(QBluetoothServiceInfo::ServiceDescription,
-                             tr("Example bluetooth chat server"));
-    serviceInfo.setAttribute(QBluetoothServiceInfo::ServiceProvider, tr("qt-project.org"));
+                             tr("Clipboard sync between devices"));
+    serviceInfo.setAttribute(QBluetoothServiceInfo::ServiceProvider, tr("ClipboardApp"));
 
     serviceInfo.setServiceUuid(QBluetoothUuid(serviceUuid));
 
@@ -71,17 +86,35 @@ void BluetoothServer::startServer(const QBluetoothAddress& localAdapter)
     serviceInfo.setAttribute(QBluetoothServiceInfo::ProtocolDescriptorList,
                              protocolDescriptorList);
 
-    serviceInfo.registerService(localAdapter);
+    if (!serviceInfo.registerService(localAdapter)) {
+        qWarning() << "Bluetooth server: cannot register service";
+        stopServer();
+        emit errorOccurred(tr("Cannot advertise the Clipboard Bluetooth service."));
+        return false;
+    }
 
-    qDebug() << "Server Bluetoth started";
+    qDebug() << "Bluetooth server started";
+    return true;
 }
 
 void BluetoothServer::stopServer()
 {
-    serviceInfo.unregisterService();
+    if (serviceInfo.isRegistered())
+        serviceInfo.unregisterService();
 
-    qDeleteAll(clientSockets);
+    // Disconnect first, so deleting the sockets does not call our slots
+    const QList<QBluetoothSocket *> sockets = clientSockets;
+    clientSockets.clear();
     clientNames.clear();
+    for (QBluetoothSocket *socket : sockets) {
+        if (auto *transfer = transfers.take(socket)) {
+            transfer->stop();
+            transfer->disconnect(this);
+        }
+        socket->disconnect(this);
+        socket->abort();
+        socket->deleteLater();
+    }
 
     delete rfcommServer;
     rfcommServer = nullptr;
@@ -89,13 +122,25 @@ void BluetoothServer::stopServer()
 
 void BluetoothServer::sendMessage(const QString &message)
 {
-    qDebug() << clientSockets, "sending packages bluetooth";
-    
-    QByteArray text = message.toUtf8() + '\n';
+    sendFrame(BluetoothProtocol::encodeText(message));
+}
 
-    for (QBluetoothSocket *socket : std::as_const(clientSockets)) {
-            socket->write(text);
+void BluetoothServer::sendFrame(const QByteArray &frame)
+{
+    const auto sockets = clientSockets;
+    for (QBluetoothSocket *socket : sockets) {
+        if (auto *transfer = transfers.value(socket)) transfer->sendFrame(frame);
     }
+}
+
+bool BluetoothServer::sendInputFrame(const QByteArray &frame)
+{
+    bool sent = false;
+    const auto sockets = clientSockets;
+    for (QBluetoothSocket *socket : sockets) {
+        if (auto *transfer = transfers.value(socket)) sent = transfer->sendFrame(frame, true) || sent;
+    }
+    return sent;
 }
 
 void BluetoothServer::clientConnected()
@@ -104,37 +149,38 @@ void BluetoothServer::clientConnected()
     if (!socket)
         return;
 
-    connect(socket, &QBluetoothSocket::readyRead, this, &BluetoothServer::readSocket);
+    auto *transfer = new BluetoothTransfer(socket, socket);
+    transfers[socket] = transfer;
+    connect(transfer, &BluetoothTransfer::itemReceived, this, [this, socket](const QVariantMap &item) {
+        emit dataReceived(item);
+        if (item.value("type").toString() == "text")
+            emit messageReceived(clientNames.value(socket), item.value("data").toString());
+    });
+    connect(transfer, &BluetoothTransfer::transferError, this, &BluetoothServer::transferError);
+    connect(transfer, &BluetoothTransfer::finished, this, &BluetoothServer::transferFinished);
     connect(socket, &QBluetoothSocket::disconnected, this, QOverload<>::of(&BluetoothServer::clientDisconnected));
     clientSockets.append(socket);
-    clientNames[socket] = socket->peerName();
-    emit clientConnected(socket->peerName());
+    const QString name = socket->peerName().isEmpty() ? socket->peerAddress().toString() : socket->peerName();
+    clientNames[socket] = name;
+    emit peerConnected(socket->peerAddress().toString(), name);
+    emit clientConnected(name);
 }
 
 void BluetoothServer::clientDisconnected()
 {
     QBluetoothSocket *socket = qobject_cast<QBluetoothSocket *>(sender());
-    if (!socket)
+    if (!socket || !clientSockets.contains(socket))
         return;
 
-    emit clientDisconnected(clientNames[socket]);
-
+    const QString name = clientNames.value(socket);
     clientSockets.removeOne(socket);
     clientNames.remove(socket);
-
-    socket->deleteLater();
-}
-
-void BluetoothServer::readSocket()
-{
-    QBluetoothSocket *socket = qobject_cast<QBluetoothSocket *>(sender());
-    if (!socket)
-        return;
-
-    while (socket->canReadLine()) {
-        QByteArray line = socket->readLine().trimmed();
-        emit messageReceived(clientNames[socket], QString::fromUtf8(line.constData(), line.length()));
+    if (auto *transfer = transfers.take(socket)) {
+        transfer->stop();
+        transfer->disconnect(this);
     }
-}
+    socket->deleteLater();
 
+    emit clientDisconnected(name);
+}
 
